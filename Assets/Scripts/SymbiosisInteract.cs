@@ -14,7 +14,6 @@ public class SymbiosisInteract : MonoBehaviour
     [SerializeField] private float speedDuration = 5f;
 
     private float currentTimer = 0f;
-    private static int bioEnergy = 0;
 
     [SerializeField] private Slider ScaleBar;
     [SerializeField] private float duration = 3;
@@ -26,8 +25,10 @@ public class SymbiosisInteract : MonoBehaviour
     {
         currentTimer = 0;
         UIInterface.gameObject.SetActive(false);
-        if (ScaleBar != null) ScaleBar.value = 0;
-
+        if (ScaleBar != null) {
+            ScaleBar.value = 0;
+            ScaleBar.gameObject.SetActive(false);
+        }
         if (playerScript == null && player != null)
         {
             playerScript = player.GetComponent<MovementScript>();
@@ -58,19 +59,23 @@ public class SymbiosisInteract : MonoBehaviour
         if (!completed && inRange && Input.GetKey(InteractButton))
         {
             currentTimer += Time.deltaTime;
+            ScaleBar.gameObject.SetActive(true);
 
             if (currentTimer >= duration)
             {
                 currentTimer = duration;
                 completed = true;
-                bioEnergy += 10;
                 OnHoldComplete();
             }
         }
         else
         {
             currentTimer = 0;
-            if (ScaleBar != null) ScaleBar.value = 0;
+            if (ScaleBar != null)
+            {
+                ScaleBar.value = 0;
+                ScaleBar.gameObject.SetActive(false);
+            }
         }
 
         float progress = currentTimer / duration;
@@ -85,13 +90,15 @@ public class SymbiosisInteract : MonoBehaviour
     {
         completed = false;
         UIInterface.gameObject.SetActive(false);
-        Debug.Log($"+10 Ѕио-Ёнергии! ќбщее кол-во состовл€ет: {bioEnergy}");
-        Destroy(objectFlora.gameObject);
-        if (ScaleBar != null) ScaleBar.value = 0f;
 
         if (playerScript != null)
         {
             playerScript.ApplySpeedMnozitel(speedMnozitel, speedDuration);
         }
+
+        float currentSpeed = playerScript.speed;
+        Debug.Log($"‘лора была подобрана: {currentSpeed}");
+        Destroy(objectFlora.gameObject);
+        if (ScaleBar != null) ScaleBar.value = 0f;
     }
 }
