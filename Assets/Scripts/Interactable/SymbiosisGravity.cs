@@ -1,0 +1,56 @@
+using UnityEngine;
+
+public class SymbiosisGravity : MonoBehaviour, IInteractable
+{
+    [SerializeField] private Transform objectFlora;
+
+    [SerializeField] private float floatGravity = -4f; // медленная гравитация
+    [SerializeField] private float fastFallGravity = -20f; // если улетел высоко
+    [SerializeField] private float heightJump = 3f; // на сколько метров вверх пускаем
+    [SerializeField] private float effectDuration = 5f; // Длительность
+    [SerializeField] private float holdDuration = 3f; // скок держвать
+
+    bool completed = false;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    public Transform GetTransform()
+    {
+        if (objectFlora != null)
+        {
+            return objectFlora;
+        }
+        else
+        {
+            return transform;
+        }
+    }
+
+    public float InteractionDuration => holdDuration;
+
+    public bool CanInteract()
+    {
+        return !completed && objectFlora != null;
+    }
+
+    public void OnInteractComplete(GameObject interactor)
+    {
+        completed = true;
+
+        if (interactor.TryGetComponent<MovementScript>(out var movement))
+        {
+            movement.ApplyGravityEffect(
+                floatGravity, fastFallGravity, heightJump, effectDuration);
+            Debug.Log($"Флора невесомости: гравитация {floatGravity} на {effectDuration}с");
+        }
+    }
+}
