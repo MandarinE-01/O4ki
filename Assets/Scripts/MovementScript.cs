@@ -4,22 +4,22 @@ using UnityEngine;
 
 public class MovementScript : MonoBehaviour
 {
-    public float speed = 1.6f; //Скорость игрока
-    CharacterController Controller;
-    public float jumpHeight = 1f; // Желаемая высота прыжка в метрах
-    [HideInInspector] public float gravity = -9.81f; // Гравитация для игрока
+    [field: SerializeField] public float speed { get; private set; } = 1.6f; //Скорость игрока
+    [SerializeField] private float jumpHeight = 1f; // Желаемая высота прыжка в метрах
+    [SerializeField] private float gravity = -9.81f; // Гравитация для игрока
     [SerializeField] private LayerMask groundMask;
 
-    public float rotationPlayer = 0.1f;
-    public Transform CameraMain; //Камера
+    [SerializeField] private float rotationPlayer = 0.1f;
+    [SerializeField] private Transform CameraMain; //Камера
 
-    Vector3 _velocity;
-    float _rotationVelocity;
-    float _baseSpeed;
-    float _baseGravity;
-    Coroutine _speedBoostRoutine;
-    Coroutine _gravityRoutine;
-    float groundCheckDistance = 0.15f;
+    private Vector3 _velocity;
+    private float _rotationVelocity;
+    private float _baseSpeed;
+    private float _baseGravity;
+    private Coroutine _speedBoostRoutine;
+    private Coroutine _gravityRoutine;
+    private float groundCheckDistance = 0.15f;
+    private CharacterController Controller;
 
     // Start is called before the first frame update
     void Start()
@@ -52,11 +52,10 @@ public class MovementScript : MonoBehaviour
 
         _velocity.y += gravity * Time.deltaTime;
         Controller.Move(_velocity * Time.deltaTime);
+        
+        Vector3 moveDir = new Vector3(x, 0f, z);
 
-        Vector3 inputDir = new Vector3(x, 0f, z);
-
-        //ЧАсть кода для поворота игрока
-        if (inputDir.magnitude > 0.01f && CameraMain != null)
+        if (moveDir.magnitude > 0.001f && CameraMain != null)
         {
             Vector3 camForward = CameraMain.forward;
             camForward.y = 0f;
@@ -66,16 +65,18 @@ public class MovementScript : MonoBehaviour
             camRight.y = 0f;
             camRight.Normalize();
 
-            Vector3 moveDir = (camForward * z + camRight * x).normalized;
+            moveDir = (camForward * z + camRight * x);
+            if (moveDir.magnitude > 1f) moveDir.Normalize();
 
-            float targetAngle = Mathf.Atan2(moveDir.x, moveDir.z) * Mathf.Rad2Deg;
+            Vector3 lookDir = moveDir.normalized;
+            float targetAngle = Mathf.Atan2(lookDir.x, lookDir.z) * Mathf.Rad2Deg;
 
             float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref _rotationVelocity, rotationPlayer);
 
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
-            Controller.Move(moveDir * speed * Time.deltaTime);
         }
 
+        Controller.Move(moveDir * speed * Time.deltaTime);
     }
 
     public void ApplySpeedMnozitel(float mnozitel, float duration)
