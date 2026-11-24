@@ -58,8 +58,7 @@ public class MovementScript : MonoBehaviour
 
         if (Controller.isGrounded && Input.GetKeyDown(KeyCode.Space))
         {
-            float effectiveGravity = gravity < 0f ? gravity : -9.81f;
-            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * effectiveGravity);
+            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * _baseGravity);
         }
 
         _velocity.y += gravity * Time.deltaTime;
@@ -124,10 +123,10 @@ public class MovementScript : MonoBehaviour
 
         while (elapsed < duration)
         {
-            if (transform.position.y > startY + heightThreshold)
-                gravity = fastFallGravity;
-            else
-                gravity = floatGravity;
+            bool isFalling = _velocity.y < 0f;
+            bool isAboveThreshold = transform.position.y > startY + heightThreshold;
+
+            gravity = (isFalling && isAboveThreshold) ? fastFallGravity : floatGravity;
 
             elapsed += Time.deltaTime;
             yield return null;

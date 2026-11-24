@@ -6,7 +6,7 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
 
     [SerializeField] private float floatGravity = -4f; // медленная гравитация
     [SerializeField] private float fastFallGravity = -20f; // если улетел высоко
-    [SerializeField] private float heightJump = 3f; // на сколько метров вверх пускаем
+    [SerializeField] private float heightLimit = 3f; // на сколько метров вверх пускаем т.е после чего игрок летит резко вниз
     [SerializeField] private float effectDuration = 5f; // Длительность
     [SerializeField] private float holdDuration = 3f; // скок держвать
 
@@ -49,7 +49,7 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
         if (interactor.TryGetComponent<MovementScript>(out var movement))
         {
             movement.ApplyGravityEffect(
-                floatGravity, fastFallGravity, heightJump, effectDuration);
+                floatGravity, fastFallGravity, heightLimit, effectDuration);
             Debug.Log($"Флора невесомости: гравитация {floatGravity} на {effectDuration}с");
         }
     }
