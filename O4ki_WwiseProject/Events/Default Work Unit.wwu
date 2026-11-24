@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{30E393FA-D07F-4C34-9840-1EA5BF70DB99}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{30E393FA-D07F-4C34-9840-1EA5BF70DB99}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Steps" ID="{9E00B9C0-14A9-4221-A939-26C3352FE6B3}">
+					<ChildrenList>
+						<Action Name="" ID="{1989874F-BC04-40F5-936C-436A70DF30EB}" ShortID="36822919">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Step Random Container" ID="{4432B336-86D5-4C4B-BEB1-E2632F87ECF2}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_JumpDown" ID="{AAEAC70E-1BDA-457A-9A2F-7B12C7CC4097}">
+					<ChildrenList>
+						<Action Name="" ID="{516DC22D-7BAB-4C78-BD42-2AC155A34DCF}" ShortID="1066723858">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="JumpDown" ID="{060251B6-0970-4D0D-B77A-EC6268D90E59}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_JumpUp" ID="{D622847B-6E69-42DA-9E09-EEE9F3380721}">
+					<ChildrenList>
+						<Action Name="" ID="{1C1C75BD-702B-4AB5-B742-8E4CF96FE672}" ShortID="135623234">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="JumpUp" ID="{0FC9E0D1-2BE1-4090-9794-AD631BC3BF38}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_UI_Button" ID="{18F62461-B4F9-4C05-A7AE-6E7472804E41}">
+					<ChildrenList>
+						<Action Name="" ID="{1F2CF1B4-20F5-4C94-A661-CF42D67E55D8}" ShortID="459724541">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UI_Button" ID="{8B099D8F-346B-4BBF-AC70-B587D7270208}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

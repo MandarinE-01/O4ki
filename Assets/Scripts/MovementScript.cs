@@ -4,13 +4,11 @@ using UnityEngine;
 
 public class MovementScript : MonoBehaviour
 {
-    [field: SerializeField] public float speed { get; private set; } = 1.6f; //Скорость игрока
-    [SerializeField] private float jumpHeight = 1f; // Желаемая высота прыжка в метрах
-    [SerializeField] private float gravity = -9.81f; // Гравитация для игрока
-    [SerializeField] private LayerMask groundMask;
-
+    [field: SerializeField] public float speed { get; private set; } = 1.6f;
+    [SerializeField] private float jumpHeight = 1f;
+    [SerializeField] private float gravity = -9.81f;
     [SerializeField] private float rotationPlayer = 0.1f;
-    [SerializeField] private Transform CameraMain; //Камера
+    [SerializeField] private Transform CameraMain;
 
     private Vector3 _velocity;
     private float _rotationVelocity;
@@ -21,10 +19,8 @@ public class MovementScript : MonoBehaviour
     private float groundCheckDistance = 0.15f;
     private CharacterController Controller;
 
-    // Start is called before the first frame update
     void Start()
     {
-        //Блокрируем курсор для управления камерой
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
@@ -33,26 +29,26 @@ public class MovementScript : MonoBehaviour
         _baseGravity = gravity;
     }
 
-    // Update is called once per frame
     void Update()
     {
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");
 
-        bool grounded = IsGrounded();
+        Vector3 sphereCenter = transform.position + Controller.center + Vector3.down * (Controller.height * 0.5f - Controller.radius + groundCheckDistance);
 
-        //Гравитация и прыжок
-        if (grounded && _velocity.y < 0f)
-            _velocity.y = -2f;
-
-        if (Input.GetKeyDown(KeyCode.Space) && grounded)
+        if (Controller.isGrounded && _velocity.y < 0f)
         {
-            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
+            _velocity.y = -2f;
+        }
+
+        if (Controller.isGrounded && Input.GetKeyDown(KeyCode.Space))
+        {
+            float effectiveGravity = gravity < 0f ? gravity : -9.81f;
+            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * effectiveGravity);
         }
 
         _velocity.y += gravity * Time.deltaTime;
-        Controller.Move(_velocity * Time.deltaTime);
-        
+
         Vector3 moveDir = new Vector3(x, 0f, z);
 
         if (moveDir.magnitude > 0.001f && CameraMain != null)
@@ -65,7 +61,7 @@ public class MovementScript : MonoBehaviour
             camRight.y = 0f;
             camRight.Normalize();
 
-            moveDir = (camForward * z + camRight * x);
+            moveDir = camForward * z + camRight * x;
             if (moveDir.magnitude > 1f) moveDir.Normalize();
 
             Vector3 lookDir = moveDir.normalized;
@@ -76,7 +72,8 @@ public class MovementScript : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
         }
 
-        Controller.Move(moveDir * speed * Time.deltaTime);
+        Vector3 totalVelocity = moveDir * speed + new Vector3(0f, _velocity.y, 0f);
+        Controller.Move(totalVelocity * Time.deltaTime);
     }
 
     public void ApplySpeedMnozitel(float mnozitel, float duration)
@@ -107,15 +104,15 @@ public class MovementScript : MonoBehaviour
 
     private IEnumerator GravityEffectCoroutine(float floatGravity, float fastFallGravity, float heightThreshold, float duration)
     {
-        float startY = transform.position.y; // точка отсчёта высоко/низко
+        float startY = transform.position.y;
         float elapsed = 0f;
 
         while (elapsed < duration)
         {
             if (transform.position.y > startY + heightThreshold)
-                gravity = fastFallGravity; // улетел слишком высоко то падает быстро
+                gravity = fastFallGravity;
             else
-                gravity = floatGravity; // Если же близко то медленно
+                gravity = floatGravity;
 
             elapsed += Time.deltaTime;
             yield return null;
@@ -123,13 +120,5 @@ public class MovementScript : MonoBehaviour
 
         gravity = _baseGravity;
         _gravityRoutine = null;
-    }
-
-    private bool IsGrounded()
-    {
-        Vector3 bottom = transform.position + Controller.center - Vector3.up * (Controller.height * 0.5f);
-
-        // Луч
-        return Physics.Raycast(bottom + Vector3.up * 0.05f, Vector3.down, groundCheckDistance + 0.05f, groundMask, QueryTriggerInteraction.Ignore);
     }
 }

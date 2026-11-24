@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3882297794",
+    "Type": "Event",
+    "GUID": "{AAEAC70E-1BDA-457A-9A2F-7B12C7CC4097}",
+    "Language": "SFX",
+    "Hash": "{843B3431-DA1B-590E-2E39-057C969FA4A0}",
+    "ObjectPath": "Play_JumpDown",
+    "ShortName": "Play_JumpDown",
+    "Path": "Event/Play_JumpDown.bnk",
+    "Media": [
+     {
+      "Id": "759950200",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "JumpDown.wav",
+      "Path": "Media/759950200.wem",
+      "CachePath": "56/{56F7AB46-5BC5-8AA1-0E23-B2D5DB0DB57D}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3882297794",
+      "Name": "Play_JumpDown",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_JumpDown",
+      "GUID": "{AAEAC70E-1BDA-457A-9A2F-7B12C7CC4097}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.54820585",
+      "DurationMax": "0.84544885",
+      "MediaRefs": [
+       {
+        "Id": "759950200"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{3617F2C3-84A4-409D-EA01-D1157D6B5406}"
+ }
+}
