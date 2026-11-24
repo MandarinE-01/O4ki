@@ -159,14 +159,6 @@ public class MovementScript : MonoBehaviour
 
         yield return new WaitForSeconds(dur);
 
-        if (!HasRoomAbove(_baseScale))
-        {
-            Debug.Log("Игрок застрял");
-            //Крч вот тут надо добавить либо переход на сцену о смерти либ чет еще придумать
-            _scaleRoutine = null;
-            yield break;
-        }
-
         Stime = 0f;
         startScale = transform.localScale;
         while (Stime < 1f)
@@ -176,6 +168,15 @@ public class MovementScript : MonoBehaviour
             yield return null;
         }
         transform.localScale = _baseScale;
+
+        if (!HasRoomAbove(_baseScale))
+        {
+            Debug.Log("Игрок застрял");
+            //Крч вот тут надо добавить либо переход на сцену о смерти либ чет еще придумать
+            _scaleRoutine = null;
+            yield break;
+        }
+
         _scaleRoutine = null;
     }
 
