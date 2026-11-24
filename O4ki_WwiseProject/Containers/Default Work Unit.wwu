@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="Default Work Unit" ID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="UI_Button" ID="{8B099D8F-346B-4BBF-AC70-B587D7270208}" ShortID="406892481">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="UI_Button" ID="{06C293BA-E9CC-43D0-B8D6-E1C37577CB92}">
+							<Language>SFX</Language>
+							<AudioFile>UI_Button.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="217188645"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="UI_Button" ID="{06C293BA-E9CC-43D0-B8D6-E1C37577CB92}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Segment Name="Music_MainMenu" ID="{1CA113FC-1D67-4447-A041-E82F391140AE}" ShortID="817706751">
+					<PropertyList>
+						<Property Name="EndPosition" Type="Real64" Value="107009.614512472"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Track Name="Music_MainMenu" ID="{DF82FD73-A3F9-4E6D-AE5D-FB13DD674401}" ShortID="351417452">
+							<ReferenceList>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<Transition Name="Root" ID="{CD8602B7-DE02-4231-A0DB-E51FB6EAA031}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList/>
+										</Transition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Music_MainMenu" ID="{8EF6A75E-084A-4CE7-B522-19383C2CDD87}">
+									<Language>SFX</Language>
+									<AudioFile>Music_MainMenu.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="272954228"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Sequences">
+									<TrackSequence Name="" ID="{1DC78B7B-925C-4564-BA3D-92B7C0A45E62}">
+										<ObjectLists>
+											<ObjectList Name="Clips">
+												<AudioClip Name="Music_MainMenu" ID="{E8B78826-30D9-4437-AA35-A0147550A5BE}">
+													<PropertyList>
+														<Property Name="EndTrimOffset" Type="Real64" Value="107009.614512472"/>
+														<Property Name="FadeInMode" Type="int16" Value="0"/>
+														<Property Name="FadeOutMode" Type="int16" Value="0"/>
+													</PropertyList>
+													<AudioSourceRef Name="Music_MainMenu" ID="{8EF6A75E-084A-4CE7-B522-19383C2CDD87}"/>
+												</AudioClip>
+											</ObjectList>
+										</ObjectLists>
+									</TrackSequence>
+								</ObjectList>
+							</ObjectLists>
+						</Track>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Cues">
+							<Cue Name="Entry Cue" ID="{B4ED735E-D75E-412D-B055-55888F898B0B}"/>
+							<Cue Name="Exit Cue" ID="{D203833E-DACD-47F2-8237-496BEC85B736}">
+								<PropertyList>
+									<Property Name="CueType" Type="int16" Value="1"/>
+									<Property Name="TimeMs" Type="Real64" Value="107009.614512472"/>
+								</PropertyList>
+							</Cue>
+						</ObjectList>
+					</ObjectLists>
+				</Segment>
+				<RandomSequenceContainer Name="Step Random Container" ID="{4432B336-86D5-4C4B-BEB1-E2632F87ECF2}" ShortID="148190161">
+					<PropertyList>
+						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{6AC0ABD2-21C4-4A16-9CDD-7852A3EED6EA}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="300"/>
+											<Property Name="Min" Type="Real64" Value="-275"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="4"/>
+						<Property Name="Volume" Type="Real64">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{A054D865-1F47-443C-9350-791213AAE2C8}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Min" Type="Real64" Value="-7"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="RockStep_06" ID="{2E17EDB5-0B47-4F27-8962-5D6F9D596720}" ShortID="22155704">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_06" ID="{E8B047B7-A22D-47DD-B837-5646C1BDA373}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_06.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="298630324"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_06" ID="{E8B047B7-A22D-47DD-B837-5646C1BDA373}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_03" ID="{8A01CBCA-FC0A-41EA-9E96-7B289D91EBEE}" ShortID="206508436">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_03" ID="{6FFCEE6A-2F44-4E5E-8C97-5336DAC75029}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_03.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="780637396"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_03" ID="{6FFCEE6A-2F44-4E5E-8C97-5336DAC75029}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_05" ID="{1A2CA476-41A7-4911-B657-443271E2A3B8}" ShortID="818845254">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_05" ID="{138D25FE-E374-4F1D-B218-64434D8C81BA}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_05.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="107779962"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_05" ID="{138D25FE-E374-4F1D-B218-64434D8C81BA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_08" ID="{40ECAB35-19D5-4693-868E-8877F6503159}" ShortID="899988418">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_08" ID="{0B7C372C-D6FE-482C-ADD8-08CAE05470FB}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_08.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="154479209"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_08" ID="{0B7C372C-D6FE-482C-ADD8-08CAE05470FB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_09" ID="{73AC6A26-ABD4-4191-9D3B-0C424753EFBB}" ShortID="58539643">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_09" ID="{89829589-9F7F-4FB3-A0B5-C25FDED4866C}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_09.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="250841191"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_09" ID="{89829589-9F7F-4FB3-A0B5-C25FDED4866C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_02" ID="{5B66FEAA-D61D-44F5-B7AB-2DAC111246C0}" ShortID="925441921">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_02" ID="{E45C0186-135E-4C16-A8D9-E6ECA77A9A58}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_02.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="437067103"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_02" ID="{E45C0186-135E-4C16-A8D9-E6ECA77A9A58}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_04" ID="{EF9723D8-44EF-44EC-8E42-308C9147D59A}" ShortID="288205530">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_04" ID="{A6701AF7-49C8-40E4-80A7-E6F760E0AD5C}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_04.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="189730377"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_04" ID="{A6701AF7-49C8-40E4-80A7-E6F760E0AD5C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_01" ID="{1B8B723C-116D-4FE1-A0D6-C3AC6431BF55}" ShortID="67677084">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_01" ID="{4F3EAEAE-7571-4D3A-9122-56FFA7966C2B}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="606021926"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_01" ID="{4F3EAEAE-7571-4D3A-9122-56FFA7966C2B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RockStep_07" ID="{79E62590-5EC1-4B3D-929E-BD1D5E0529F2}" ShortID="335418182">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RockStep_07" ID="{DE19D670-94AE-439B-BA55-FEFCD5987C50}">
+									<Language>SFX</Language>
+									<AudioFile>RockStep_07.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="332582034"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RockStep_07" ID="{DE19D670-94AE-439B-BA55-FEFCD5987C50}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<Sound Name="Ambient_Sci-Fi" ID="{5BE9D34C-4DE0-43C7-AC7F-D65250034FCC}" ShortID="918453696">
+					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Ambient_Sci-Fi" ID="{23C8FEA6-7AC4-4F98-A843-43AB84C72182}">
+							<Language>SFX</Language>
+							<AudioFile>Ambient_Sci-Fi.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="889631264"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Ambient_Sci-Fi" ID="{23C8FEA6-7AC4-4F98-A843-43AB84C72182}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Folder Name="Jump" ID="{80247645-ACA0-4220-9916-30AB3AE04383}" ShortID="564938554">
+					<ChildrenList>
+						<Sound Name="JumpUp" ID="{0FC9E0D1-2BE1-4090-9794-AD631BC3BF38}" ShortID="657607829">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{6C679DB7-7072-47B5-B9DD-9DF8F13466F9}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="300"/>
+													<Property Name="Min" Type="Real64" Value="-275"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="JumpUp" ID="{79EC93ED-6521-4D9F-AB44-2043E3256010}">
+									<Language>SFX</Language>
+									<AudioFile>JumpUp.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="50731165"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="JumpUp" ID="{79EC93ED-6521-4D9F-AB44-2043E3256010}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="JumpDown" ID="{060251B6-0970-4D0D-B77A-EC6268D90E59}" ShortID="458969311">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{97C9677A-890C-4D68-A23E-8D68DDCA8712}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="375"/>
+													<Property Name="Min" Type="Real64" Value="-375"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="JumpDown" ID="{D468F85A-B57A-4F4C-AEB4-A4180B9E0233}">
+									<Language>SFX</Language>
+									<AudioFile>JumpDown.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="759950200"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="JumpDown" ID="{D468F85A-B57A-4F4C-AEB4-A4180B9E0233}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

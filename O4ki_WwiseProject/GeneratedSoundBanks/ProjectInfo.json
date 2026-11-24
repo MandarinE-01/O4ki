@@ -1,0 +1,36 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "O4ki_WwiseProject",
+   "GUID": "{A4618F23-26B4-45FA-813E-42CA7F756F97}",
+   "Generator": "2026.1.4.9341"
+  },
+  "CacheRoot": "../.cache",
+  "Platforms": [
+   {
+    "Name": "Mac",
+    "GUID": "{9C6217D5-0000-0000-0000-000000000000}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "Mac"
+   },
+   {
+    "Name": "Windows",
+    "GUID": "{6E0CB257-0000-0000-0000-000000000000}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "Windows"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{77B7F7F4-94FD-4C75-90A5-24890DA07ACA}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{7EA0FDB4-E88C-1059-3615-D3F3524C3242}"
+ }
+}

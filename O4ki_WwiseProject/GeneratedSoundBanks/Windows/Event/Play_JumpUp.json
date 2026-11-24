@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "1733390305",
+    "Type": "Event",
+    "GUID": "{D622847B-6E69-42DA-9E09-EEE9F3380721}",
+    "Language": "SFX",
+    "Hash": "{F68ED1B1-FDBB-F764-8F5A-D401062CDEB7}",
+    "ObjectPath": "Play_JumpUp",
+    "ShortName": "Play_JumpUp",
+    "Path": "Event/Play_JumpUp.bnk",
+    "Media": [
+     {
+      "Id": "50731165",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "JumpUp.wav",
+      "Path": "Media/50731165.wem",
+      "CachePath": "43/{434455C5-9519-2D08-D678-F93643FC3DB6}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1733390305",
+      "Name": "Play_JumpUp",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_JumpUp",
+      "GUID": "{D622847B-6E69-42DA-9E09-EEE9F3380721}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.31557453",
+      "DurationMax": "0.43989137",
+      "MediaRefs": [
+       {
+        "Id": "50731165"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{C1F3392E-EEC5-9FA7-04D1-2A2A719C6ABA}"
+ }
+}
