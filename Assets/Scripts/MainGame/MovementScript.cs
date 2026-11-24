@@ -1,9 +1,13 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class MovementScript : MonoBehaviour
 {
+    public event Action OnJump;
+
+
     [field: SerializeField] public float speed { get; private set; } = 1.6f; //Скорость игрока
     [SerializeField] private float jumpHeight = 1f; // Желаемая высота прыжка в метрах
     [SerializeField] private float gravity = -9.81f; // Гравитация для игрока
@@ -14,6 +18,7 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private Transform CameraMain;
 
     private Vector3 _velocity;
+    private Vector2 _moveVelocity;
     private float _rotationVelocity;
     private float _baseSpeed;
     private float _baseGravity;
@@ -48,6 +53,7 @@ public class MovementScript : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && Controller.isGrounded)
         {
             _velocity.y = -2f;
+            OnJump?.Invoke();
         }
 
         if (Controller.isGrounded && Input.GetKeyDown(KeyCode.Space))
@@ -82,6 +88,7 @@ public class MovementScript : MonoBehaviour
 
         Vector3 totalVelocity = moveDir * speed + new Vector3(0f, _velocity.y, 0f);
         Controller.Move(totalVelocity * Time.deltaTime);
+        _moveVelocity = new Vector2(totalVelocity.x, totalVelocity.z);
     }
 
     public void ApplySpeedMnozitel(float mnozitel, float duration)
@@ -189,4 +196,7 @@ public class MovementScript : MonoBehaviour
 
         return !Physics.SphereCast(origin, radius, Vector3.up, out _, dist + 0.1f, PotolokMask, QueryTriggerInteraction.Ignore);
     }
+
+    public bool IsGrounded() => Controller.isGrounded;
+    public float GetVelocityMagnitube() => _moveVelocity.magnitude; 
 }
