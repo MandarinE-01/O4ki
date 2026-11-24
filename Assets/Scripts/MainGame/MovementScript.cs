@@ -161,13 +161,6 @@ public class MovementScript : MonoBehaviour
 
         Stime = 0f;
         startScale = transform.localScale;
-        while (Stime < 1f)
-        {
-            Stime += Time.deltaTime / 0.3f;
-            transform.localScale = Vector3.Lerp(startScale, _baseScale, Stime);
-            yield return null;
-        }
-        transform.localScale = _baseScale;
 
         if (!HasRoomAbove(_baseScale))
         {
@@ -177,6 +170,13 @@ public class MovementScript : MonoBehaviour
             yield break;
         }
 
+        while (Stime < 1f)
+        {
+            Stime += Time.deltaTime / 0.3f;
+            transform.localScale = Vector3.Lerp(startScale, _baseScale, Stime);
+            yield return null;
+        }
+        transform.localScale = _baseScale;
         _scaleRoutine = null;
     }
 
