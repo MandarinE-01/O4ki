@@ -8,6 +8,7 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private float jumpHeight = 1f; // Желаемая высота прыжка в метрах
     [SerializeField] private float gravity = -9.81f; // Гравитация для игрока
     [SerializeField] private LayerMask groundMask;
+    [SerializeField] private LayerMask PotolokMask;
 
     [SerializeField] private float rotationPlayer = 0.1f;
     [SerializeField] private Transform CameraMain; //Камера
@@ -20,6 +21,8 @@ public class MovementScript : MonoBehaviour
     private Coroutine _gravityRoutine;
     private float groundCheckDistance = 0.15f;
     private CharacterController Controller;
+    Coroutine _scaleRoutine;
+    Vector3 _baseScale;
 
     // Start is called before the first frame update
     void Start()
@@ -31,6 +34,7 @@ public class MovementScript : MonoBehaviour
         Controller = GetComponent<CharacterController>();
         _baseSpeed = speed;
         _baseGravity = gravity;
+        _baseScale = transform.localScale;
     }
 
     // Update is called once per frame
@@ -39,19 +43,20 @@ public class MovementScript : MonoBehaviour
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");
 
-        bool grounded = IsGrounded();
+        Vector3 sphereCenter = transform.position + Controller.center + Vector3.down * (Controller.height * 0.5f - Controller.radius + groundCheckDistance);
 
         //Гравитация и прыжок
-        if (grounded && _velocity.y < 0f)
+        if (Controller.isGrounded && _velocity.y < 0f)
+        {
             _velocity.y = -2f;
+        }
 
-        if (Input.GetKeyDown(KeyCode.Space) && grounded)
+        if (Input.GetKeyDown(KeyCode.Space) && Controller.isGrounded)
         {
             _velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
         }
 
         _velocity.y += gravity * Time.deltaTime;
-        Controller.Move(_velocity * Time.deltaTime);
         
         Vector3 moveDir = new Vector3(x, 0f, z);
 
@@ -65,7 +70,7 @@ public class MovementScript : MonoBehaviour
             camRight.y = 0f;
             camRight.Normalize();
 
-            moveDir = (camForward * z + camRight * x);
+            moveDir = camForward * z + camRight * x;
             if (moveDir.magnitude > 1f) moveDir.Normalize();
 
             Vector3 lookDir = moveDir.normalized;
@@ -76,7 +81,8 @@ public class MovementScript : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
         }
 
-        Controller.Move(moveDir * speed * Time.deltaTime);
+        Vector3 totalVelocity = moveDir * speed + new Vector3(0f, _velocity.y, 0f);
+        Controller.Move(totalVelocity * Time.deltaTime);
     }
 
     public void ApplySpeedMnozitel(float mnozitel, float duration)
@@ -125,11 +131,63 @@ public class MovementScript : MonoBehaviour
         _gravityRoutine = null;
     }
 
-    private bool IsGrounded()
+    public void ApplyScaleEffect(float Mnozitel, float duration)
     {
-        Vector3 bottom = transform.position + Controller.center - Vector3.up * (Controller.height * 0.5f);
+        if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
+        _scaleRoutine = StartCoroutine(ScaleCoroutine(Mnozitel, duration));
+    }
 
-        // Луч
-        return Physics.Raycast(bottom + Vector3.up * 0.05f, Vector3.down, groundCheckDistance + 0.05f, groundMask, QueryTriggerInteraction.Ignore);
+    private IEnumerator ScaleCoroutine(float mult, float dur)
+    {
+        Vector3 targetScale = _baseScale * mult;
+        Vector3 startScale = transform.localScale;
+        float Stime = 0f;
+
+        while (Stime < 1f)
+        {
+            Stime += Time.deltaTime / 0.3f; // 0.3 сек на анимацию сжатия
+            transform.localScale = Vector3.Lerp(startScale, targetScale, Stime);
+            yield return null;
+        }
+        transform.localScale = targetScale;
+
+        yield return new WaitForSeconds(dur);
+
+        if (!HasRoomAbove(_baseScale))
+        {
+            Debug.Log("Игрок застрял");
+            //Крч вот тут надо добавить либо переход на сцену о смерти либ чет еще придумать
+            _scaleRoutine = null;
+            yield break;
+        }
+
+        Stime = 0f;
+        startScale = transform.localScale;
+        while (Stime < 1f)
+        {
+            Stime += Time.deltaTime / 0.3f;
+            transform.localScale = Vector3.Lerp(startScale, _baseScale, Stime);
+            yield return null;
+        }
+        transform.localScale = _baseScale;
+        _scaleRoutine = null;
+    }
+
+    bool HasRoomAbove(Vector3 targetScale)
+    {
+        float currentHeadY = transform.position.y + (Controller.center.y + Controller.height * 0.5f) * transform.localScale.y;
+
+        float futureHeadY = transform.position.y + (Controller.center.y + Controller.height * 0.5f) * targetScale.y;
+
+        float dist = futureHeadY - currentHeadY;
+
+        float radius = Controller.radius * Mathf.Max(targetScale.x, targetScale.z) * 0.9f;
+
+        Vector3 origin = new Vector3(
+            transform.position.x,
+            currentHeadY - 0.05f,
+            transform.position.z);
+
+        return !Physics.SphereCast(origin, radius, Vector3.up, out _, dist + 0.1f, PotolokMask, QueryTriggerInteraction.Ignore);
     }
 }
