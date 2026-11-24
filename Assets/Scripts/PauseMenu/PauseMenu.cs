@@ -6,12 +6,6 @@ public class PauseMenu : MonoBehaviour
     public GameObject pauseMenuPanel;
     private bool isPaused = false;
 
-    void Awake()
-    {
-        // Делаем так, чтобы меню паузы не удалялось при переходе в другую сцену
-        DontDestroyOnLoad(gameObject);
-    }
-
     void Start()
     {
         pauseMenuPanel.SetActive(false);
@@ -20,11 +14,16 @@ public class PauseMenu : MonoBehaviour
 
     void Update()
     {
-        // Если мы находимся в сцене "MainMenu", Escape не работает
-        if (SceneManager.GetActiveScene().name == "MainMenu") return;
+        // ТЕСТ: проверяем, работает ли вообще скрипт
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            Debug.Log("Скрипт живой! Пробел нажат.");
+        }
 
+        // ТЕСТ: проверяем, ловит ли он Escape
         if (Input.GetKeyDown(KeyCode.Escape))
         {
+            Debug.Log("Escape нажат! Пытаюсь открыть меню...");
             if (isPaused) ResumeGame();
             else PauseGame();
         }
