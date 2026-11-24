@@ -159,6 +159,9 @@ public class MovementScript : MonoBehaviour
 
         yield return new WaitForSeconds(dur);
 
+        Stime = 0f;
+        startScale = transform.localScale;
+
         if (!HasRoomAbove(_baseScale))
         {
             Debug.Log("Игрок застрял");
@@ -167,8 +170,6 @@ public class MovementScript : MonoBehaviour
             yield break;
         }
 
-        Stime = 0f;
-        startScale = transform.localScale;
         while (Stime < 1f)
         {
             Stime += Time.deltaTime / 0.3f;
