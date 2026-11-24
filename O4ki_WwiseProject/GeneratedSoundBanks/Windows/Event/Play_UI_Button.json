@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "43599987",
+    "Type": "Event",
+    "GUID": "{18F62461-B4F9-4C05-A7AE-6E7472804E41}",
+    "Language": "SFX",
+    "Hash": "{49A3DE31-D22C-AD67-2CF3-0E108039C60A}",
+    "ObjectPath": "Play_UI_Button",
+    "ShortName": "Play_UI_Button",
+    "Path": "Event/Play_UI_Button.bnk",
+    "Media": [
+     {
+      "Id": "217188645",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "UI_Button.wav",
+      "Path": "Media/217188645.wem",
+      "CachePath": "DF/{DF802FF2-B796-24CA-B1F1-DD25259361BB}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "43599987",
+      "Name": "Play_UI_Button",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_UI_Button",
+      "GUID": "{18F62461-B4F9-4C05-A7AE-6E7472804E41}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.14564626",
+      "DurationMax": "0.14564626",
+      "MediaRefs": [
+       {
+        "Id": "217188645"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{75DB5EC1-6DD5-7A35-F3FD-CF60F8343B1E}"
+ }
+}

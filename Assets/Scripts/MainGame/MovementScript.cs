@@ -11,7 +11,7 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private LayerMask PotolokMask;
 
     [SerializeField] private float rotationPlayer = 0.1f;
-    [SerializeField] private Transform CameraMain; //Камера
+    [SerializeField] private Transform CameraMain;
 
     private Vector3 _velocity;
     private float _rotationVelocity;
@@ -19,15 +19,12 @@ public class MovementScript : MonoBehaviour
     private float _baseGravity;
     private Coroutine _speedBoostRoutine;
     private Coroutine _gravityRoutine;
-    private float groundCheckDistance = 0.15f;
     private CharacterController Controller;
     Coroutine _scaleRoutine;
     Vector3 _baseScale;
 
-    // Start is called before the first frame update
     void Start()
     {
-        //Блокрируем курсор для управления камерой
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
@@ -37,13 +34,10 @@ public class MovementScript : MonoBehaviour
         _baseScale = transform.localScale;
     }
 
-    // Update is called once per frame
     void Update()
     {
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");
-
-        Vector3 sphereCenter = transform.position + Controller.center + Vector3.down * (Controller.height * 0.5f - Controller.radius + groundCheckDistance);
 
         //Гравитация и прыжок
         if (Controller.isGrounded && _velocity.y < 0f)
@@ -53,11 +47,16 @@ public class MovementScript : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Space) && Controller.isGrounded)
         {
-            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
+            _velocity.y = -2f;
+        }
+
+        if (Controller.isGrounded && Input.GetKeyDown(KeyCode.Space))
+        {
+            float effectiveGravity = gravity < 0f ? gravity : -9.81f;
+            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * effectiveGravity);
         }
 
         _velocity.y += gravity * Time.deltaTime;
-        
         Vector3 moveDir = new Vector3(x, 0f, z);
 
         if (moveDir.magnitude > 0.001f && CameraMain != null)
@@ -113,15 +112,15 @@ public class MovementScript : MonoBehaviour
 
     private IEnumerator GravityEffectCoroutine(float floatGravity, float fastFallGravity, float heightThreshold, float duration)
     {
-        float startY = transform.position.y; // точка отсчёта высоко/низко
+        float startY = transform.position.y;
         float elapsed = 0f;
 
         while (elapsed < duration)
         {
             if (transform.position.y > startY + heightThreshold)
-                gravity = fastFallGravity; // улетел слишком высоко то падает быстро
+                gravity = fastFallGravity;
             else
-                gravity = floatGravity; // Если же близко то медленно
+                gravity = floatGravity;
 
             elapsed += Time.deltaTime;
             yield return null;
