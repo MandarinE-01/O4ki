@@ -15,6 +15,7 @@ namespace AK
     {
         static const AkUniqueID PLAY_JUMPDOWN = 3882297794U;
         static const AkUniqueID PLAY_JUMPUP = 1733390305U;
+        static const AkUniqueID PLAY_MUSIC_MAINMENU = 1566693136U;
         static const AkUniqueID PLAY_STEPS = 2600469463U;
         static const AkUniqueID PLAY_UI_BUTTON = 43599987U;
     } // namespace EVENTS
