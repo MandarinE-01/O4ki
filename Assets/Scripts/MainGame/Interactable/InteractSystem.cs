@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+
 public class InteractSystem : MonoBehaviour
 {
     public float interactDistance = 3f;
@@ -9,22 +10,25 @@ public class InteractSystem : MonoBehaviour
     public GameObject promptUI;   // Нажми E
     public Image progressBar;    // шкала удержания
 
+    public string symbiosTag = "Symbiosis";
+
     IInteractable _currentTarget;
     float _holdTimer = 0f;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
 
-    // Update is called once per frame
+    private IInteractable _latestTarget;
+    private bool isStartedSymbios = false;
+
     void Update()
     {
         _currentTarget = FindNearestInteractable();
 
         if (_currentTarget == null)
         {
+            if (isStartedSymbios)
+            {
+                StopSymbiosAudio();
+            }
             ResetUI();
             return;
         }
@@ -35,16 +39,28 @@ public class InteractSystem : MonoBehaviour
 
         if (Input.GetKey(interactButton))
         {
+            _latestTarget = _currentTarget;
+            if (!isStartedSymbios && IsTargetSymbios())
+            {
+                isStartedSymbios = true;
+                if (SoundManager.Instance != null)
+                {
+                    SoundManager.Instance.StartSymbiosis(_latestTarget.GetTransform().gameObject);
+                }
+            }
+
             if (duration <= 0f)
             {
                 if (Input.GetKeyDown(interactButton))
                 {
                     _currentTarget.OnInteractComplete(gameObject);
+
+                    if (isStartedSymbios) StopSymbiosAudio();
+
                     ResetUI();
                 }
                 return;
             }
-
 
             _holdTimer += Time.deltaTime;
 
@@ -57,11 +73,19 @@ public class InteractSystem : MonoBehaviour
             if (_holdTimer >= duration)
             {
                 _currentTarget.OnInteractComplete(gameObject);
+
+                if (isStartedSymbios) StopSymbiosAudio(); 
+
                 ResetUI();
             }
         }
         else
         {
+            if (isStartedSymbios)
+            {
+                StopSymbiosAudio();
+            }
+
             _holdTimer = 0f;
             if (progressBar != null)
             {
@@ -71,9 +95,27 @@ public class InteractSystem : MonoBehaviour
         }
     }
 
+    private bool IsTargetSymbios()
+    {
+        if (_currentTarget == null) return false;
+
+        Transform targetTransform = _currentTarget.GetTransform();
+        return targetTransform != null && targetTransform.CompareTag(symbiosTag);
+    }
+
+    private void StopSymbiosAudio()
+    {
+        isStartedSymbios = false;
+
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.StopSymbiosis(_latestTarget.GetTransform().gameObject);
+        }
+    }
+
     private IInteractable FindNearestInteractable()
     {
-        Collider[] hits = Physics.OverlapSphere(transform.position, interactDistance, interactableLayers); //Поиск ближайшего объекта
+        Collider[] hits = Physics.OverlapSphere(transform.position, interactDistance, interactableLayers);
 
         IInteractable nearest = null;
         float bestDist = float.MaxValue;

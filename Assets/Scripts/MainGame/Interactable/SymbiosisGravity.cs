@@ -13,18 +13,6 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
     bool completed = false;
     private MovementScript _subscribedMovement;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     public Transform GetTransform()
     {
         if (objectFlora != null)
@@ -47,6 +35,9 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
     public void OnInteractComplete(GameObject interactor)
     {
         completed = true;
+
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.SuccesfulSymbiosis(gameObject);
 
         if (interactor.TryGetComponent<MovementScript>(out var movement))
         {

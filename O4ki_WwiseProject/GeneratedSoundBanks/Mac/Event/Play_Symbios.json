@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3594432954",
+    "Type": "Event",
+    "GUID": "{E5E5A1F8-47FE-480F-AD86-22DFA32F2450}",
+    "Language": "SFX",
+    "Hash": "{3A0575BD-10A4-958A-EFC6-84D2CA83473D}",
+    "ObjectPath": "Play_Symbios",
+    "ShortName": "Play_Symbios",
+    "Path": "Event/Play_Symbios.bnk",
+    "Media": [
+     {
+      "Id": "335576736",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Symbios-001.wav",
+      "Path": "Media/335576736.wem",
+      "CachePath": "17/{17E7580C-54BD-4612-E3DA-01F9BB4C1B6E}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3594432954",
+      "Name": "Play_Symbios",
+      "ObjectPath": "\\Events\\Default Work Unit\\Symbios\\Play_Symbios",
+      "GUID": "{E5E5A1F8-47FE-480F-AD86-22DFA32F2450}",
+      "DurationType": "OneShot",
+      "DurationMin": "7.5",
+      "DurationMax": "7.5",
+      "MediaRefs": [
+       {
+        "Id": "335576736"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A924147B-64C1-32EB-03AB-2FC4A5AAA211}"
+ }
+}

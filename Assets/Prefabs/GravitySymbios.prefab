@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 2838671592724116762}
   m_Layer: 0
   m_Name: GravitySymbios
-  m_TagString: Untagged
+  m_TagString: Symbiosis
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -128,6 +128,6 @@ MonoBehaviour:
   objectFlora: {fileID: 4750445691075635298}
   floatGravity: -4
   fastFallGravity: -20
-  heightJump: 3
+  heightLimit: 3
   effectDuration: 10
   holdDuration: 1

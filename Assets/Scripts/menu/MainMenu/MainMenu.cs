@@ -2,14 +2,21 @@ using UnityEngine;
 
 public class MainMenu : MonoBehaviour
 {
+    [SerializeField] private string _nameScene;
+
+    private void Start()
+    {
+        SoundManager.Instance.PlayMenuMusic();
+    }
+
     public void PlayGame()
     {
         SoundManager.Instance.PlayUIButtonSound();
-        // Вызываем наш загрузчик и говорим ему загрузить сцену.
-        // Пока сцены игры нет, пишем "MainMenu", чтобы проверить затемнение.
+
+        SoundManager.Instance.StopMenuMusic();
         if (SceneLoader.Instance != null)
         {
-            SceneLoader.Instance.LoadScene("MainMenu");
+            SceneLoader.Instance.LoadScene(_nameScene);
         }
         else
         {

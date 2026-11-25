@@ -14,28 +14,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_JumpDown" ID="{AAEAC70E-1BDA-457A-9A2F-7B12C7CC4097}">
-					<ChildrenList>
-						<Action Name="" ID="{516DC22D-7BAB-4C78-BD42-2AC155A34DCF}" ShortID="1066723858">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="JumpDown" ID="{060251B6-0970-4D0D-B77A-EC6268D90E59}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_JumpUp" ID="{D622847B-6E69-42DA-9E09-EEE9F3380721}">
-					<ChildrenList>
-						<Action Name="" ID="{1C1C75BD-702B-4AB5-B742-8E4CF96FE672}" ShortID="135623234">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="JumpUp" ID="{0FC9E0D1-2BE1-4090-9794-AD631BC3BF38}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_UI_Button" ID="{18F62461-B4F9-4C05-A7AE-6E7472804E41}">
 					<ChildrenList>
 						<Action Name="" ID="{1F2CF1B4-20F5-4C94-A661-CF42D67E55D8}" ShortID="459724541">
@@ -47,6 +25,137 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Folder Name="Music" ID="{05FCDF8C-4B46-4C87-93C4-ECA2CDFA22C8}" ShortID="804885903">
+					<ChildrenList>
+						<Event Name="Stop_Music_MainMenu" ID="{743DB105-9721-4E58-8568-27F468E16B33}">
+							<ChildrenList>
+								<Action Name="" ID="{69AA9B42-7C04-4773-9542-C05405898AA6}" ShortID="542457793">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music Playlist Container" ID="{625DAB84-BCCC-47C1-A3BF-36C1167F6C1C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Music_MainMenu" ID="{93822B2B-C933-43CB-A570-E152D8F9AD76}">
+							<ChildrenList>
+								<Action Name="" ID="{2B0C0239-6B1C-4245-B889-E1B2EC8947A1}" ShortID="361640366">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music Playlist Container" ID="{625DAB84-BCCC-47C1-A3BF-36C1167F6C1C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Jump" ID="{77D45214-83E6-4862-98B6-988164B28022}" ShortID="875281681">
+					<ChildrenList>
+						<Event Name="Play_JumpDown" ID="{AAEAC70E-1BDA-457A-9A2F-7B12C7CC4097}">
+							<ChildrenList>
+								<Action Name="" ID="{516DC22D-7BAB-4C78-BD42-2AC155A34DCF}" ShortID="1066723858">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="JumpDown" ID="{060251B6-0970-4D0D-B77A-EC6268D90E59}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_JumpUp" ID="{D622847B-6E69-42DA-9E09-EEE9F3380721}">
+							<ChildrenList>
+								<Action Name="" ID="{1C1C75BD-702B-4AB5-B742-8E4CF96FE672}" ShortID="135623234">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="JumpUp" ID="{0FC9E0D1-2BE1-4090-9794-AD631BC3BF38}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Symbios" ID="{379DD72D-8C27-4025-A384-ED0166995168}" ShortID="818348129">
+					<ChildrenList>
+						<Event Name="Stop_Symbios" ID="{6E149608-4722-4AA1-AB9D-9B93D2B09C72}">
+							<ChildrenList>
+								<Action Name="" ID="{0B358651-1AFD-4EB3-9A09-EE947A20A7AC}" ShortID="641017454">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Symbios" ID="{4BB98CB3-26AC-4F45-B9D1-15E6AA8AD5ED}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Symbios_Succeful" ID="{5D438D5B-2C8E-419E-9A42-C150134C55C5}">
+							<ChildrenList>
+								<Action Name="" ID="{F46480D6-2131-4FAC-81AE-7DC65CCE5452}" ShortID="238300575">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Symbios_Succeful" ID="{8B49C82B-944C-4737-B3EB-BC854C97135F}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Symbios" ID="{E5E5A1F8-47FE-480F-AD86-22DFA32F2450}">
+							<ChildrenList>
+								<Action Name="" ID="{8D6DDD34-176D-4ED8-B73A-9BA3A1CC9324}" ShortID="495153398">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Symbios" ID="{4BB98CB3-26AC-4F45-B9D1-15E6AA8AD5ED}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Ambient" ID="{1B9CE1E8-BF35-46F3-AD14-047EE7037FD1}" ShortID="398539447">
+					<ChildrenList>
+						<Event Name="Play_Ambient" ID="{FD6C89DE-D02F-4E88-85C1-E521A586F4C9}">
+							<ChildrenList>
+								<Action Name="" ID="{8AE076B8-7F55-4D46-A89F-79664F4EC4D4}" ShortID="821804000">
+									<PropertyList>
+										<Property Name="FadeInCurve" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Ambient_Sci-Fi" ID="{5BE9D34C-4DE0-43C7-AC7F-D65250034FCC}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_Ambient" ID="{79EC83E8-1107-4761-9EB3-C965AA52F998}">
+							<ChildrenList>
+								<Action Name="" ID="{BAAEC71B-F072-4FED-922C-380A738F73EE}" ShortID="490097184">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeOutCurve" Type="int16" Value="6"/>
+										<Property Name="FadeTime" Type="Real64" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Ambient_Sci-Fi" ID="{5BE9D34C-4DE0-43C7-AC7F-D65250034FCC}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

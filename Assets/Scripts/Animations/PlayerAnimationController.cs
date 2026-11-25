@@ -1,9 +1,15 @@
+using System;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerAnimationController : MonoBehaviour
 {
+    public event Action OnFootstep;
+
+
+    [field: SerializeField] public MovementScript Movement { get; private set; }
     [SerializeField] private Animator animator;
-    [SerializeField] private MovementScript movement;
+    [SerializeField] private float minWeight = 0.5f;
 
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
     private static readonly int JumpHash = Animator.StringToHash("Jump");
@@ -18,22 +24,22 @@ public class PlayerAnimationController : MonoBehaviour
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
 
-        if (movement == null)
-            movement = GetComponent<MovementScript>();
+        if (Movement == null)
+            Movement = GetComponent<MovementScript>();
 
         if (animator != null)
             animator.applyRootMotion = false;
 
-        movement.OnJump += TriggerJump;
+        Movement.OnJump += TriggerJump;
     }
 
     private void Update()
     {
-        if (animator == null || movement == null)
+        if (animator == null || Movement == null)
             return;
 
-        animator.SetFloat(SpeedHash, movement.GetVelocityMagnitube());
-        animator.SetBool(IsGroundedHash, movement.IsGrounded());
+        animator.SetFloat(SpeedHash, Movement.GetVelocityMagnitube());
+        animator.SetBool(IsGroundedHash, Movement.IsGrounded());
     }
 
     public void TriggerJump()
@@ -61,5 +67,11 @@ public class PlayerAnimationController : MonoBehaviour
         IsDead = false;
         LockRotation = false;
         animator.ResetTrigger(DeathHash);
+    }
+
+    public void Footstep(AnimationEvent animationEvent)
+    {
+        if (animationEvent.animatorClipInfo.weight < minWeight) return;
+        OnFootstep?.Invoke();
     }
 }

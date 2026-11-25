@@ -8,9 +8,9 @@
    {
     "Id": "1566693136",
     "Type": "Event",
-    "GUID": "{46FAF115-E04C-4C03-BC57-E4EB1F5A813D}",
+    "GUID": "{93822B2B-C933-43CB-A570-E152D8F9AD76}",
     "Language": "SFX",
-    "Hash": "{8ECF2596-C329-83EC-56BC-95D604F629A0}",
+    "Hash": "{9BEB72B1-0FD6-FFF2-EFA8-C4DCA6BA148B}",
     "ObjectPath": "Play_Music_MainMenu",
     "ShortName": "Play_Music_MainMenu",
     "Path": "Event/Play_Music_MainMenu.bnk",
@@ -29,11 +29,9 @@
      {
       "Id": "1566693136",
       "Name": "Play_Music_MainMenu",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_Music_MainMenu",
-      "GUID": "{46FAF115-E04C-4C03-BC57-E4EB1F5A813D}",
-      "DurationType": "OneShot",
-      "DurationMin": "107.00962",
-      "DurationMax": "107.00962",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_Music_MainMenu",
+      "GUID": "{93822B2B-C933-43CB-A570-E152D8F9AD76}",
+      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "272954228"
@@ -43,6 +41,6 @@
     ]
    }
   ],
-  "FileHash": "{25F48D76-FC8C-587E-8D87-7B0FE2DA386B}"
+  "FileHash": "{B1F05223-DDF2-FAA8-8752-A0EF07C78717}"
  }
 }

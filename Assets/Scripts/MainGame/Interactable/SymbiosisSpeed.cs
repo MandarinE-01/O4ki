@@ -45,6 +45,9 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
     {
         completed = true;
 
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.SuccesfulSymbiosis(gameObject);
+
         if (interactor.TryGetComponent<MovementScript>(out var movement))
         {
             Subscribe(movement);

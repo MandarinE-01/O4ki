@@ -1,3 +1,3 @@
 Event	ID	Name			Wwise Object Path	Notes
-	3882297794	Play_JumpDown			\Default Work Unit\Play_JumpDown	
+	3882297794	Play_JumpDown			\Default Work Unit\Jump\Play_JumpDown	
 

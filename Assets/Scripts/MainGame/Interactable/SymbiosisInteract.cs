@@ -65,7 +65,6 @@ public class SymbiosisInteract : MonoBehaviour
             {
                 currentTimer = duration;
                 completed = true;
-                OnHoldComplete();
             }
         }
         else
@@ -84,21 +83,5 @@ public class SymbiosisInteract : MonoBehaviour
         {
             ScaleBar.value = progress;
         }
-    }
-
-    void OnHoldComplete()
-    {
-        completed = false;
-        UIInterface.gameObject.SetActive(false);
-
-        if (playerScript != null)
-        {
-            playerScript.ApplySpeedMnozitel(speedMnozitel, speedDuration);
-        }
-
-        float currentSpeed = playerScript.speed;
-        Debug.Log($"Флора была подобрана: {currentSpeed}");
-        Destroy(objectFlora.gameObject);
-        if (ScaleBar != null) ScaleBar.value = 0f;
     }
 }

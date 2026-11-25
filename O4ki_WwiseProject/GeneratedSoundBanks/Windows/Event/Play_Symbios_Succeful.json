@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2955961849",
+    "Type": "Event",
+    "GUID": "{5D438D5B-2C8E-419E-9A42-C150134C55C5}",
+    "Language": "SFX",
+    "Hash": "{3BC4B00F-1A9D-A0EA-6B28-DAE7C7A34923}",
+    "ObjectPath": "Play_Symbios_Succeful",
+    "ShortName": "Play_Symbios_Succeful",
+    "Path": "Event/Play_Symbios_Succeful.bnk",
+    "Media": [
+     {
+      "Id": "322321866",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Symbios-002.wav",
+      "Path": "Media/322321866.wem",
+      "CachePath": "89/{895F2B76-9375-1188-CAAF-4312008EC6E8}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2955961849",
+      "Name": "Play_Symbios_Succeful",
+      "ObjectPath": "\\Events\\Default Work Unit\\Symbios\\Play_Symbios_Succeful",
+      "GUID": "{5D438D5B-2C8E-419E-9A42-C150134C55C5}",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "322321866"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{9752AB84-B6F9-DA4C-2F21-4F72C9115932}"
+ }
+}

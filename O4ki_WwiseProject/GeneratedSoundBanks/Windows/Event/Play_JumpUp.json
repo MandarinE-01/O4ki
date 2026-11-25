@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{D622847B-6E69-42DA-9E09-EEE9F3380721}",
     "Language": "SFX",
-    "Hash": "{F68ED1B1-FDBB-F764-8F5A-D401062CDEB7}",
+    "Hash": "{C1AE26C9-F3A6-75C8-AC76-507F9AC7AD63}",
     "ObjectPath": "Play_JumpUp",
     "ShortName": "Play_JumpUp",
     "Path": "Event/Play_JumpUp.bnk",
@@ -22,14 +22,14 @@
       "Location": "Loose",
       "ShortName": "JumpUp.wav",
       "Path": "Media/50731165.wem",
-      "CachePath": "43/{434455C5-9519-2D08-D678-F93643FC3DB6}.wem"
+      "CachePath": "C0/{C033B75B-C053-5E16-74B8-512A18FCDA55}.wem"
      }
     ],
     "Events": [
      {
       "Id": "1733390305",
       "Name": "Play_JumpUp",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_JumpUp",
+      "ObjectPath": "\\Events\\Default Work Unit\\Jump\\Play_JumpUp",
       "GUID": "{D622847B-6E69-42DA-9E09-EEE9F3380721}",
       "DurationType": "OneShot",
       "DurationMin": "0.31557453",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{C1F3392E-EEC5-9FA7-04D1-2A2A719C6ABA}"
+  "FileHash": "{73EA062B-920C-8C49-EEBF-F80E5325EF05}"
  }
 }
