@@ -11,7 +11,6 @@ public class InteractSystem : MonoBehaviour
 
     IInteractable _currentTarget;
     float _holdTimer = 0f;
-    float releaseSpeedMultiplier = 0.2f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -74,8 +73,7 @@ public class InteractSystem : MonoBehaviour
 
     private IInteractable FindNearestInteractable()
     {
-        Collider[] hits = Physics.OverlapSphere(
-            transform.position, interactDistance, interactableLayers); //Поиск ближайшего объекта
+        Collider[] hits = Physics.OverlapSphere(transform.position, interactDistance, interactableLayers); //Поиск ближайшего объекта
 
         IInteractable nearest = null;
         float bestDist = float.MaxValue;

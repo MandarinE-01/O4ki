@@ -1,0 +1,212 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class MovementScript : MonoBehaviour
+{
+    public event Action OnJump;
+
+
+    [field: SerializeField] public float speed { get; private set; } = 1.6f; //Скорость игрока
+    [SerializeField] private float jumpHeight = 1f; // Желаемая высота прыжка в метрах
+    [SerializeField] private float gravity = -9.81f; // Гравитация для игрока
+    [SerializeField] private LayerMask groundMask;
+    [SerializeField] private LayerMask PotolokMask;
+
+    [SerializeField] private float rotationPlayer = 0.1f;
+    [SerializeField] private Transform CameraMain;
+
+    private Vector3 _velocity;
+    private Vector2 _moveVelocity;
+    private float _rotationVelocity;
+    private float _baseSpeed;
+    private float _baseGravity;
+    private Coroutine _speedBoostRoutine;
+    private Coroutine _gravityRoutine;
+    private CharacterController Controller;
+    Coroutine _scaleRoutine;
+    Vector3 _baseScale;
+    [SerializeField] DeathScreen DS;
+    bool _Dead;
+    [SerializeField] PlayerAnimationController PlayerAnimController;
+
+    void Start()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+
+        Controller = GetComponent<CharacterController>();
+        _baseSpeed = speed;
+        _baseGravity = gravity;
+        _baseScale = transform.localScale;
+    }
+
+    void Update()
+    {
+        if (_Dead) return;
+        float x = Input.GetAxis("Horizontal");
+        float z = Input.GetAxis("Vertical");
+
+        //Гравитация и прыжок
+        if (Controller.isGrounded && _velocity.y < 0f)
+        {
+            _velocity.y = -2f;
+        }
+
+        if (Input.GetKeyDown(KeyCode.Space) && Controller.isGrounded)
+        {
+            _velocity.y = -2f;
+            OnJump?.Invoke();
+        }
+
+        if (Controller.isGrounded && Input.GetKeyDown(KeyCode.Space))
+        {
+            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * _baseGravity);
+        }
+
+        _velocity.y += gravity * Time.deltaTime;
+        Vector3 moveDir = new Vector3(x, 0f, z);
+
+        if (moveDir.magnitude > 0.001f && CameraMain != null)
+        {
+            Vector3 camForward = CameraMain.forward;
+            camForward.y = 0f;
+            camForward.Normalize();
+
+            Vector3 camRight = CameraMain.right;
+            camRight.y = 0f;
+            camRight.Normalize();
+
+            moveDir = camForward * z + camRight * x;
+            if (moveDir.magnitude > 1f) moveDir.Normalize();
+
+            Vector3 lookDir = moveDir.normalized;
+            float targetAngle = Mathf.Atan2(lookDir.x, lookDir.z) * Mathf.Rad2Deg;
+
+            float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref _rotationVelocity, rotationPlayer);
+
+            transform.rotation = Quaternion.Euler(0f, angle, 0f);
+        }
+
+        Vector3 totalVelocity = moveDir * speed + new Vector3(0f, _velocity.y, 0f);
+        Controller.Move(totalVelocity * Time.deltaTime);
+        _moveVelocity = new Vector2(totalVelocity.x, totalVelocity.z);
+    }
+
+    public void ApplySpeedMnozitel(float mnozitel, float duration)
+    {
+        if (_speedBoostRoutine != null)
+        {
+            StopCoroutine(_speedBoostRoutine);
+        }
+        _speedBoostRoutine = StartCoroutine(SpeedBoostCoroutine(mnozitel, duration));
+    }
+
+    private IEnumerator SpeedBoostCoroutine(float mnozitel, float duration)
+    {
+        speed = _baseSpeed * mnozitel;
+        yield return new WaitForSeconds(duration);
+        speed = _baseSpeed;
+        _speedBoostRoutine = null;
+    }
+
+    public void ApplyGravityEffect(float floatGravity, float fastFallGravity, float heightThreshold, float duration)
+    {
+        if (_gravityRoutine != null)
+            StopCoroutine(_gravityRoutine);
+
+        _gravityRoutine = StartCoroutine(
+            GravityEffectCoroutine(floatGravity, fastFallGravity, heightThreshold, duration));
+    }
+
+    private IEnumerator GravityEffectCoroutine(float floatGravity, float fastFallGravity, float heightThreshold, float duration)
+    {
+        float startY = transform.position.y;
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            bool isFalling = _velocity.y < 0f;
+            bool isAboveThreshold = transform.position.y > startY + heightThreshold;
+
+            gravity = (isFalling && isAboveThreshold) ? fastFallGravity : floatGravity;
+
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+
+        gravity = _baseGravity;
+        _gravityRoutine = null;
+    }
+
+    public void ApplyScaleEffect(float Mnozitel, float duration)
+    {
+        if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
+        _scaleRoutine = StartCoroutine(ScaleCoroutine(Mnozitel, duration));
+    }
+
+    private IEnumerator ScaleCoroutine(float mult, float dur)
+    {
+        Vector3 targetScale = _baseScale * mult;
+        Vector3 startScale = transform.localScale;
+        float Stime = 0f;
+
+        while (Stime < 1f)
+        {
+            Stime += Time.deltaTime / 0.3f; // 0.3 сек на анимацию сжатия
+            transform.localScale = Vector3.Lerp(startScale, targetScale, Stime);
+            yield return null;
+        }
+        transform.localScale = targetScale;
+
+        yield return new WaitForSeconds(dur);
+
+        Stime = 0f;
+        startScale = transform.localScale;
+
+        if (!HasRoomAbove(_baseScale))
+        {
+            Debug.Log("Игрок застрял");
+            //Крч вот тут надо добавить либо переход на сцену о смерти либ чет еще придумать
+            if (DS != null)
+            {
+                _Dead = true;
+                DS.ShowDeathScreen();
+                PlayerAnimController.TriggerDeath();
+            }
+            _scaleRoutine = null;
+            yield break;
+        }
+
+        while (Stime < 1f)
+        {
+            Stime += Time.deltaTime / 0.3f;
+            transform.localScale = Vector3.Lerp(startScale, _baseScale, Stime);
+            yield return null;
+        }
+        transform.localScale = _baseScale;
+        _scaleRoutine = null;
+    }
+
+    bool HasRoomAbove(Vector3 targetScale)
+    {
+        float currentHeadY = transform.position.y + (Controller.center.y + Controller.height * 0.5f) * transform.localScale.y;
+
+        float futureHeadY = transform.position.y + (Controller.center.y + Controller.height * 0.5f) * targetScale.y;
+
+        float dist = futureHeadY - currentHeadY;
+
+        float radius = Controller.radius * Mathf.Max(targetScale.x, targetScale.z) * 0.9f;
+
+        Vector3 origin = new Vector3(
+            transform.position.x,
+            currentHeadY - 0.05f,
+            transform.position.z);
+
+        return !Physics.SphereCast(origin, radius, Vector3.up, out _, dist + 0.1f, PotolokMask, QueryTriggerInteraction.Ignore);
+    }
+
+    public bool IsGrounded() => Controller.isGrounded;
+    public float GetVelocityMagnitube() => _moveVelocity.magnitude; 
+}

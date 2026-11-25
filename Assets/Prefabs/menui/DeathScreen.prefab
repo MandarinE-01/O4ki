@@ -391,7 +391,7 @@ MonoBehaviour:
   darkBackground: {fileID: 8001336076415828840}
   buttonsContainer: {fileID: 9038062952051281772}
   deathText: {fileID: 9064389329942241176}
-  fadeSpeed: 1
+  fadeSpeed: 3
 --- !u!1 &5227386314279317495
 GameObject:
   m_ObjectHideFlags: 0
