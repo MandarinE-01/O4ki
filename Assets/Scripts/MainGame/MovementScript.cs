@@ -27,6 +27,9 @@ public class MovementScript : MonoBehaviour
     private CharacterController Controller;
     Coroutine _scaleRoutine;
     Vector3 _baseScale;
+    [SerializeField] DeathScreen DS;
+    bool _Dead;
+    [SerializeField] PlayerAnimationController PlayerAnimController;
 
     void Start()
     {
@@ -41,6 +44,7 @@ public class MovementScript : MonoBehaviour
 
     void Update()
     {
+        if (_Dead) return;
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");
 
@@ -165,6 +169,12 @@ public class MovementScript : MonoBehaviour
         {
             Debug.Log("Игрок застрял");
             //Крч вот тут надо добавить либо переход на сцену о смерти либ чет еще придумать
+            if (DS != null)
+            {
+                _Dead = true;
+                DS.ShowDeathScreen();
+                PlayerAnimController.TriggerDeath();
+            }
             _scaleRoutine = null;
             yield break;
         }

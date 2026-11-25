@@ -61,7 +61,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 281706430705420576}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.19739158, y: -0.0028818976, z: 0.0005802821, w: 0.98032033}
+  m_LocalRotation: {x: 0.19739152, y: -0.0028818862, z: 0.0005802796, w: 0.98032033}
   m_LocalPosition: {x: 0.39, y: 0.9000001, z: -0.77999973}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -363,7 +363,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1880546180511062642}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.19739158, y: -0.0028818976, z: 0.000580282, w: 0.98032033}
+  m_LocalRotation: {x: 0.19739154, y: -0.0028818862, z: 0.0005802797, w: 0.98032033}
   m_LocalPosition: {x: 0.39, y: 0.9000001, z: -0.77999973}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -950,7 +950,7 @@ Transform:
   m_GameObject: {fileID: 3760201551505428501}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.08, y: 1.368, z: -10.99}
+  m_LocalPosition: {x: -0.08, y: 1.368, z: -8.24}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1007,6 +1007,8 @@ MonoBehaviour:
     m_Bits: 128
   rotationPlayer: 0.1
   CameraMain: {fileID: 537903315075483689}
+  DS: {fileID: 0}
+  PlayerAnimController: {fileID: 0}
 --- !u!114 &2179186964380732808
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1490,6 +1492,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8405283653236800751}
   - component: {fileID: 9064184509370791098}
+  - component: {fileID: 3714128804109389375}
   m_Layer: 8
   m_Name: "\u0447\u0435\u0435\u043B"
   m_TagString: Player
@@ -1608,6 +1611,23 @@ SkinnedMeshRenderer:
     m_Center: {x: -0.040204883, y: -0.19405013, z: -0.050594077}
     m_Extent: {x: 0.32273424, y: 0.85219663, z: 0.23585321}
   m_DirtyAABB: 0
+--- !u!114 &3714128804109389375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6587584525406764902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75be6b42e87c06447ba8ff17527e85cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFade
+  cameraTransform: {fileID: 537903315075483689}
+  fadeStartDistance: 2
+  fadeEndDistance: 7
+  minAlpha: 0.544
+  fadeSpeed: 5
 --- !u!1 &6926133983659464124
 GameObject:
   m_ObjectHideFlags: 0

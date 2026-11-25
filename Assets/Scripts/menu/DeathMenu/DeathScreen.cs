@@ -27,11 +27,15 @@ public class DeathScreen : MonoBehaviour
 
     public void ShowDeathScreen()
     {
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
         StartCoroutine(FadeIn());
     }
 
     private IEnumerator FadeIn()
     {
+        Debug.Log("Затемнение");
         // Плавно затемняем экран
         float alpha = 0f;
         while (alpha < 1f)
