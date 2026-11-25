@@ -11,6 +11,8 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
     [SerializeField] private float holdDuration = 3f; // скок держвать
 
     bool completed = false;
+    private MovementScript _subscribedMovement;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -48,9 +50,37 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
 
         if (interactor.TryGetComponent<MovementScript>(out var movement))
         {
+            Subscribe(movement);
             movement.ApplyGravityEffect(
                 floatGravity, fastFallGravity, heightLimit, effectDuration);
             Debug.Log($"Флора невесомости: гравитация {floatGravity} на {effectDuration}с");
         }
+    }
+
+    private void Subscribe(MovementScript movement)
+    {
+        Unsubscribe();
+        _subscribedMovement = movement;
+        _subscribedMovement.OnGravityEffectEnded += HandleEffectEnded;
+    }
+
+    private void Unsubscribe()
+    {
+        if (_subscribedMovement != null)
+        {
+            _subscribedMovement.OnGravityEffectEnded -= HandleEffectEnded;
+            _subscribedMovement = null;
+        }
+    }
+
+    private void HandleEffectEnded()
+    {
+        completed = false;
+        Unsubscribe();
+    }
+
+    private void OnDestroy()
+    {
+        Unsubscribe();
     }
 }

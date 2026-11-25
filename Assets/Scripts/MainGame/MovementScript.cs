@@ -7,6 +7,9 @@ public class MovementScript : MonoBehaviour
 {
     public event Action OnJump;
 
+    public event Action OnSpeedEffectEnded;
+    public event Action OnGravityEffectEnded;
+    public event Action OnScaleEffectEnded;
 
     [field: SerializeField] public float speed { get; private set; } = 1.6f; //Скорость игрока
     [SerializeField] private float jumpHeight = 1f; // Желаемая высота прыжка в метрах
@@ -109,6 +112,7 @@ public class MovementScript : MonoBehaviour
         yield return new WaitForSeconds(duration);
         speed = _baseSpeed;
         _speedBoostRoutine = null;
+        OnSpeedEffectEnded?.Invoke();
     }
 
     public void ApplyGravityEffect(float floatGravity, float fastFallGravity, float heightThreshold, float duration)
@@ -138,6 +142,7 @@ public class MovementScript : MonoBehaviour
 
         gravity = _baseGravity;
         _gravityRoutine = null;
+        OnGravityEffectEnded?.Invoke();
     }
 
     public void ApplyScaleEffect(float Mnozitel, float duration)
@@ -186,7 +191,8 @@ public class MovementScript : MonoBehaviour
             yield return null;
         }
         transform.localScale = _baseScale;
-        _scaleRoutine = null;
+        _scaleRoutine = null; 
+        OnScaleEffectEnded?.Invoke();
     }
 
     bool HasRoomAbove(Vector3 targetScale)

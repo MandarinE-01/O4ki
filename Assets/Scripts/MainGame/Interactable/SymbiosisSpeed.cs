@@ -7,7 +7,8 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
     [SerializeField] private float speedDuration = 5f;
     [SerializeField] private float duration = 3f;
 
-    bool completed = false;
+    bool completed = false; 
+    MovementScript _subscribedMovement;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -46,8 +47,36 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
 
         if (interactor.TryGetComponent<MovementScript>(out var movement))
         {
+            Subscribe(movement);
             movement.ApplySpeedMnozitel(speedMnozitel, speedDuration);
             Debug.Log($"Флора использована. Скорость: {movement.speed}");
         }
+    }
+
+    private void Subscribe(MovementScript movement)
+    {
+        Unsubscribe();
+        _subscribedMovement = movement;
+        _subscribedMovement.OnSpeedEffectEnded += HandleEffectEnded;
+    }
+
+    private void Unsubscribe()
+    {
+        if (_subscribedMovement != null)
+        {
+            _subscribedMovement.OnSpeedEffectEnded -= HandleEffectEnded;
+            _subscribedMovement = null;
+        }
+    }
+
+    private void HandleEffectEnded()
+    {
+        completed = false;
+        Unsubscribe();
+    }
+
+    private void OnDestroy()
+    {
+        Unsubscribe();
     }
 }
