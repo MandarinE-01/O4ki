@@ -23727,34 +23727,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.021063223
-      objectReference: {fileID: 0}
-    - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.01
-      objectReference: {fileID: 0}
-    - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -1.0398836
-      objectReference: {fileID: 0}
-    - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.970126
-      objectReference: {fileID: 0}
-    - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.24239044
-      objectReference: {fileID: 0}
-    - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.009824126
-      objectReference: {fileID: 0}
-    - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0.002454603
-      objectReference: {fileID: 0}
     - target: {fileID: 2179186964380732808, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: promptUI
       value: 
@@ -23766,66 +23738,6 @@ PrefabInstance:
     - target: {fileID: 3760201551505428501, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_Name
       value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 5507418695383915776, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.021063223
-      objectReference: {fileID: 0}
-    - target: {fileID: 5507418695383915776, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.01
-      objectReference: {fileID: 0}
-    - target: {fileID: 5507418695383915776, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -1.0398836
-      objectReference: {fileID: 0}
-    - target: {fileID: 5507418695383915776, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.970126
-      objectReference: {fileID: 0}
-    - target: {fileID: 5507418695383915776, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.24239042
-      objectReference: {fileID: 0}
-    - target: {fileID: 5507418695383915776, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.009824124
-      objectReference: {fileID: 0}
-    - target: {fileID: 5507418695383915776, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0.0024546024
-      objectReference: {fileID: 0}
-    - target: {fileID: 6376416555444915968, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: TargetOffset.x
-      value: 0.39
-      objectReference: {fileID: 0}
-    - target: {fileID: 6376416555444915968, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: TargetOffset.y
-      value: 1.01
-      objectReference: {fileID: 0}
-    - target: {fileID: 6376416555444915968, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: TargetOffset.z
-      value: 0.13
-      objectReference: {fileID: 0}
-    - target: {fileID: 6376416555444915968, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: RecenteringTarget
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 6376416555444915968, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: VerticalAxis.Center
-      value: 17.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 6376416555444915968, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: HorizontalAxis.Value
-      value: 19.36
-      objectReference: {fileID: 0}
-    - target: {fileID: 7061963580573871954, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: Composition.ScreenPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7061963580573871954, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: Composition.ScreenPosition.y
-      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 7124024971170920607, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_LocalPosition.x
@@ -23871,39 +23783,11 @@ PrefabInstance:
       propertyPath: DS
       value: 
       objectReference: {fileID: 1660496556}
-    - target: {fileID: 7618635325699910302, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: gravity
-      value: -9.81
-      objectReference: {fileID: 0}
-    - target: {fileID: 7618635325699910302, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: minFallSpeed
-      value: 10.08
-      objectReference: {fileID: 0}
-    - target: {fileID: 7618635325699910302, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: PlayerAnimController
-      value: 
-      objectReference: {fileID: 8376917535825210640}
-    - target: {fileID: 7618635325699910302, guid: 606cc81175ac398469545205a036fc41, type: 3}
-      propertyPath: dieDuringGravityEffect
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 3714128804109389375, guid: 606cc81175ac398469545205a036fc41, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 606cc81175ac398469545205a036fc41, type: 3}
---- !u!114 &8376917535825210640 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3377050427691798463, guid: 606cc81175ac398469545205a036fc41, type: 3}
-  m_PrefabInstance: {fileID: 8376917535825210639}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: affd78a44cad0c64280af016274c8819, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimationController
 --- !u!1001 &8727066362321416426
 PrefabInstance:
   m_ObjectHideFlags: 0
