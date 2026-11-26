@@ -9,6 +9,92 @@
 							<ObjectRef Name="System" ID="{AF74EA70-B987-4E77-8596-BA1733E04B78}" WorkUnitID="{6AAA71D9-AAD1-4167-B8C5-720022A0AD4A}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="SFX" ID="{EEDCE58A-2188-449E-AEA1-E862A825F00E}">
+							<ChildrenList>
+								<Bus Name="SFX_Speaker" ID="{092A57AB-1351-45F6-9B46-E7493BA53220}">
+									<PropertyList>
+										<Property Name="BusVolume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{CEB2B64C-A1B7-4B7A-9C4D-FCEB2C2024C4}" ShortID="252037120">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Parametric EQ (Custom)" ID="{8FA3351A-7B49-41CD-8FAD-6AB21D53FD1D}" ShortID="455947096" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																<PropertyList>
+																	<Property Name="FrequencyBand1" Type="Real32" Value="289.0244"/>
+																	<Property Name="FrequencyBand2" Type="Real32" Value="1502.882"/>
+																	<Property Name="GainBand1" Type="Real32" Value="-5.846154"/>
+																	<Property Name="GainBand2" Type="Real32" Value="-8.769231"/>
+																	<Property Name="QFactorBand2" Type="Real32" Value="0.4"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+											<EffectSlot Name="" ID="{A746A8CE-F5A0-40ED-95DE-418436ED0735}" ShortID="689203132">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Compressor (Custom)" ID="{CD99AFAD-A386-4EBF-8050-9934A3C5A11E}" ShortID="893002905" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+																<PropertyList>
+																	<Property Name="AttackTime" Type="Real32" Value="0.62"/>
+																	<Property Name="OutputGain" Type="Real32" Value="-3"/>
+																	<Property Name="Ratio" Type="Real32" Value="9.4"/>
+																	<Property Name="ReleaseTime" Type="Real32" Value="0.93"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+											<EffectSlot Name="" ID="{ECD3834D-C752-40AF-89AC-3E25145B76AE}" ShortID="816624847">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+														<ObjectRef Name="New_Guitar_Distortion" ID="{54D0BD8D-F778-4830-95B7-FDCA4105C734}" WorkUnitID="{A00FD07A-82A2-4C68-9123-D5AA89EE6BC6}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+											<EffectSlot Name="" ID="{FA4035D6-10FA-4941-98A9-E9FE81553E21}" ShortID="400784536">
+												<PropertyList>
+													<Property Name="Bypass" Type="bool" Value="True"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<ObjectRef Name="New_RoomVerb" ID="{F9EE667A-1258-44DC-97C6-31BE08725875}" WorkUnitID="{A00FD07A-82A2-4C68-9123-D5AA89EE6BC6}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+											<EffectSlot Name="" ID="{31176BA5-EA6A-42BB-9643-441C87413773}" ShortID="745907736">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="RoomVerb (Custom)" ID="{053EDD60-38D3-4F83-92AD-83F1B7E67723}" ShortID="388158871" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+																<PropertyList>
+																	<Property Name="Density" Type="Real32" Value="100"/>
+																	<Property Name="ERPattern" Type="int32" Value="22"/>
+																	<Property Name="HFDamping" Type="Real32" Value="3.25"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
+								</Bus>
+							</ChildrenList>
+						</Bus>
+						<Bus Name="Music" ID="{B0CFD9A7-6A15-45B0-8B17-E70092911FF9}"/>
+						<Bus Name="UI" ID="{7084AA72-694F-4116-B848-ABDF3A3A06E9}"/>
+					</ChildrenList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

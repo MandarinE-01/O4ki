@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{5D438D5B-2C8E-419E-9A42-C150134C55C5}",
     "Language": "SFX",
-    "Hash": "{44EE9B85-96E7-B76F-392E-B1BED47D81F7}",
+    "Hash": "{8CC9760D-4B3F-6AAE-1EEC-EB528774CC4C}",
     "ObjectPath": "Play_Symbios_Succeful",
     "ShortName": "Play_Symbios_Succeful",
     "Path": "Event/Play_Symbios_Succeful.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{35893EA8-2777-3643-8F8C-3356C4616F66}"
+  "FileHash": "{1BE0F4EF-925F-533E-3FBB-A5B21AA589FA}"
  }
 }

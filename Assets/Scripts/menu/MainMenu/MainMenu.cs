@@ -1,8 +1,12 @@
+using System.Collections;
 using UnityEngine;
 
 public class MainMenu : MonoBehaviour
 {
-    [SerializeField] private string _nameScene;
+    [Header("Настройки")]
+    [SerializeField] private string _nameScene; // Имя сцены для загрузки
+    [SerializeField] private GameObject _startButton;
+    public float glitchDuration = 1.5f; // Длительность эффекта
 
     private void Start()
     {
@@ -12,16 +16,23 @@ public class MainMenu : MonoBehaviour
     public void PlayGame()
     {
         SoundManager.Instance.PlayUIButtonSound();
+        StartCoroutine(PlaySequence());
+    }
 
+    private IEnumerator PlaySequence()
+    {
         SoundManager.Instance.StopMenuMusic();
         if (SceneLoader.Instance != null)
         {
             SceneLoader.Instance.LoadScene(_nameScene);
         }
-        else
+
+        TextGlitch glitch = _startButton.GetComponent<TextGlitch>();
+        if (glitch != null)
         {
-            Debug.LogError("SceneLoader не найден на сцене! Добавь его.");
+            StartCoroutine(glitch.Scramble(glitchDuration));
         }
+        yield return new WaitForSecondsRealtime(0.2f);
     }
 
     public void OpenCredits()

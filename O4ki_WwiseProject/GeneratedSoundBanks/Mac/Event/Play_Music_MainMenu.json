@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{93822B2B-C933-43CB-A570-E152D8F9AD76}",
     "Language": "SFX",
-    "Hash": "{51768EB2-EE89-1BCD-E0A0-B63742ED1D39}",
+    "Hash": "{6F0504E0-36D8-2F58-8AD7-4DA6403EDF25}",
     "ObjectPath": "Play_Music_MainMenu",
     "ShortName": "Play_Music_MainMenu",
     "Path": "Event/Play_Music_MainMenu.bnk",
@@ -41,6 +41,6 @@
     ]
    }
   ],
-  "FileHash": "{4546DC1D-8193-33C9-E877-55BBF50D0960}"
+  "FileHash": "{955607BB-C55B-68B6-55DB-6F1E14798990}"
  }
 }

@@ -1,5 +1,16 @@
 Audio Bus	ID	Name			Wwise Object Path	Notes
+	393239870	SFX			\Default Work Unit\Main Audio Bus\SFX	
+	1551306167	UI			\Default Work Unit\Main Audio Bus\UI	
 	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
+	3130665660	SFX_Speaker			\Default Work Unit\Main Audio Bus\SFX\SFX_Speaker	
+	3991942870	Music			\Default Work Unit\Main Audio Bus\Music	
+
+Effect plug-ins	ID	Name	Type				Notes
+	388158871	RoomVerb (Custom)	Wwise RoomVerb			
+	455947096	Parametric EQ (Custom)	Wwise Parametric EQ			
+	893002905	Compressor (Custom)	Wwise Compressor			
+	1259256166	New_RoomVerb	Wwise RoomVerb			
+	3435419520	New_Guitar_Distortion	Wwise Guitar Distortion			
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

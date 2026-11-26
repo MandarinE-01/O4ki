@@ -19,6 +19,7 @@ public class MovementScript : MonoBehaviour
 
     [SerializeField] private float rotationPlayer = 0.1f;
     [SerializeField] private Transform CameraMain;
+    public bool IsLandingLocked => _landingLockTimer > 0f;
 
     private Vector3 _velocity;
     private Vector2 _moveVelocity;
@@ -36,6 +37,9 @@ public class MovementScript : MonoBehaviour
     [SerializeField] float minFallSpeed = 10f;
     [SerializeField] bool dieDuringGravityEffect = false;
     bool _wasGrounded = false;
+    [SerializeField] float landingStopDuration = 1f;
+    float _landingLockTimer = 0f;
+    [SerializeField] float minFallSpeedForStop = 1f;
 
     void Start()
     {
@@ -51,22 +55,42 @@ public class MovementScript : MonoBehaviour
     void Update()
     {
         if (_Dead) return;
+
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");
 
         float impactVelocity = _velocity.y;
         bool isGroundedNow = Controller.isGrounded;
 
-        if (isGroundedNow && !_wasGrounded && impactVelocity < -minFallSpeed)
+        if (isGroundedNow && !_wasGrounded)
         {
-            if (dieDuringGravityEffect || _gravityRoutine == null)
+            bool isDeadly = impactVelocity < -minFallSpeed;
+            bool isMedium = impactVelocity < -minFallSpeedForStop;
+            bool canDie = dieDuringGravityEffect || _gravityRoutine == null;
+
+            Debug.Log($"Приземление: velocity={impactVelocity:F1}, " +
+                      $"isDeadly={isDeadly}, isMedium={isMedium}, canDie={canDie}");
+
+            if (isDeadly && canDie)
             {
                 Die($"Упал с высоты");
                 return;
             }
-        }
 
+            if (isMedium)
+            {
+                _landingLockTimer = landingStopDuration;
+                Debug.Log($"СТОП на {landingStopDuration}с");
+            }
+        }
         _wasGrounded = isGroundedNow;
+
+        if (_landingLockTimer > 0f)
+        {
+            _landingLockTimer -= Time.deltaTime;
+            x = 0f;
+            z = 0f;
+        }
 
         //Гравитация и прыжок
         if (Controller.isGrounded && _velocity.y < 0f)
@@ -74,16 +98,17 @@ public class MovementScript : MonoBehaviour
             _velocity.y = -2f;
         }
 
-        if (Input.GetKeyDown(KeyCode.Space) && Controller.isGrounded)
+        if (Input.GetKeyDown(KeyCode.Space) && Controller.isGrounded && _landingLockTimer <= 0f)
         {
-            _velocity.y = -2f;
+            _velocity.y = Mathf.Sqrt(jumpHeight * -2f * _baseGravity);
+            //_velocity.y = -2f;
             OnJump?.Invoke();
         }
 
-        if (Controller.isGrounded && Input.GetKeyDown(KeyCode.Space))
+        /*if (Controller.isGrounded && Input.GetKeyDown(KeyCode.Space))
         {
             _velocity.y = Mathf.Sqrt(jumpHeight * -2f * _baseGravity);
-        }
+        }*/
 
         _velocity.y += gravity * Time.deltaTime;
         Vector3 moveDir = new Vector3(x, 0f, z);
@@ -189,13 +214,10 @@ public class MovementScript : MonoBehaviour
 
         if (!HasRoomAbove(_baseScale))
         {
-            Debug.Log("Игрок застрял");
             //Крч вот тут надо добавить либо переход на сцену о смерти либ чет еще придумать
             if (DS != null)
             {
-                _Dead = true;
-                DS.ShowDeathScreen();
-                PlayerAnimController.TriggerDeath();
+                Die("Игрок застрял");
             }
             _scaleRoutine = null;
             yield break;
@@ -242,6 +264,7 @@ public class MovementScript : MonoBehaviour
 
         if (DS != null)
             DS.ShowDeathScreen();
+        if (PlayerAnimController != null) PlayerAnimController.TriggerDeath();
     }
 
     public bool IsGrounded() => Controller.isGrounded;
