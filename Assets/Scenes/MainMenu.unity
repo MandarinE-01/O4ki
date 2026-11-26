@@ -1057,8 +1057,9 @@ GameObject:
   - component: {fileID: 918292647}
   - component: {fileID: 918292646}
   - component: {fileID: 918292645}
+  - component: {fileID: 918292648}
   m_Layer: 5
-  m_Name: PlayButton
+  m_Name: StartButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1178,6 +1179,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 918292643}
   m_CullTransparentMesh: 1
+--- !u!114 &918292648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 918292643}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b2e32d35f6b8b64aab5adf53122b2da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextGlitch
+  buttonText: {fileID: 1424879795}
 --- !u!1 &922853938
 GameObject:
   m_ObjectHideFlags: 0
@@ -2321,6 +2335,14 @@ PrefabInstance:
     - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
       propertyPath: _nameScene
       value: SampleScene
+      objectReference: {fileID: 0}
+    - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
+      propertyPath: _fadeScreen
+      value: 
+      objectReference: {fileID: 1891539114}
+    - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
+      propertyPath: glitchDuration
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
