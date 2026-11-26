@@ -33,6 +33,9 @@ public class MovementScript : MonoBehaviour
     [SerializeField] DeathScreen DS;
     bool _Dead;
     [SerializeField] PlayerAnimationController PlayerAnimController;
+    [SerializeField] float minFallSpeed = 10f;
+    [SerializeField] bool dieDuringGravityEffect = false;
+    bool _wasGrounded = false;
 
     void Start()
     {
@@ -50,6 +53,20 @@ public class MovementScript : MonoBehaviour
         if (_Dead) return;
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");
+
+        float impactVelocity = _velocity.y;
+        bool isGroundedNow = Controller.isGrounded;
+
+        if (isGroundedNow && !_wasGrounded && impactVelocity < -minFallSpeed)
+        {
+            if (dieDuringGravityEffect || _gravityRoutine == null)
+            {
+                Die($"Упал с высоты");
+                return;
+            }
+        }
+
+        _wasGrounded = isGroundedNow;
 
         //Гравитация и прыжок
         if (Controller.isGrounded && _velocity.y < 0f)
@@ -211,6 +228,20 @@ public class MovementScript : MonoBehaviour
             transform.position.z);
 
         return !Physics.SphereCast(origin, radius, Vector3.up, out _, dist + 0.1f, PotolokMask, QueryTriggerInteraction.Ignore);
+    }
+
+    private void Die(string reason)
+    {
+        if (_Dead) return;
+        _Dead = true;
+
+        Debug.Log($"Игрок погиб: {reason}");
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
+        if (DS != null)
+            DS.ShowDeathScreen();
     }
 
     public bool IsGrounded() => Controller.isGrounded;
