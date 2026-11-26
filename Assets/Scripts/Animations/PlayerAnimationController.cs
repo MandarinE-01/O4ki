@@ -38,7 +38,10 @@ public class PlayerAnimationController : MonoBehaviour
         if (animator == null || Movement == null)
             return;
 
-        animator.SetFloat(SpeedHash, Movement.GetVelocityMagnitube());
+        float speed = Movement.GetVelocityMagnitube();
+        if (Movement.IsLandingLocked) speed = 0f;
+
+        animator.SetFloat(SpeedHash, speed);
         animator.SetBool(IsGroundedHash, Movement.IsGrounded());
     }
 

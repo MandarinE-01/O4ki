@@ -61,7 +61,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 281706430705420576}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.24239044, y: 0.009824126, z: -0.002454603, w: 0.970126}
+  m_LocalRotation: {x: 0.2423911, y: 0.009824156, z: -0.0024546178, w: 0.9701258}
   m_LocalPosition: {x: -0.021063223, y: 1.01, z: -1.0398836}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -363,7 +363,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1880546180511062642}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.24239042, y: 0.009824124, z: -0.0024546024, w: 0.970126}
+  m_LocalRotation: {x: 0.24239077, y: 0.009824123, z: -0.0024546054, w: 0.97012585}
   m_LocalPosition: {x: -0.021063223, y: 1.01, z: -1.0398836}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -950,7 +950,7 @@ Transform:
   m_GameObject: {fileID: 3760201551505428501}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.08, y: 1.868, z: -8.24}
+  m_LocalPosition: {x: -0.08, y: 1.868, z: -13.74}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1009,8 +1009,10 @@ MonoBehaviour:
   CameraMain: {fileID: 537903315075483689}
   DS: {fileID: 0}
   PlayerAnimController: {fileID: 3377050427691798463}
-  minFallSpeed: 10.08
+  minFallSpeed: 20.5
   dieDuringGravityEffect: 1
+  landingStopDuration: 0.67
+  minFallSpeedForStop: 2.18
 --- !u!114 &2179186964380732808
 MonoBehaviour:
   m_ObjectHideFlags: 0
