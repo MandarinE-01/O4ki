@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{5D438D5B-2C8E-419E-9A42-C150134C55C5}",
     "Language": "SFX",
-    "Hash": "{3BC4B00F-1A9D-A0EA-6B28-DAE7C7A34923}",
+    "Hash": "{44EE9B85-96E7-B76F-392E-B1BED47D81F7}",
     "ObjectPath": "Play_Symbios_Succeful",
     "ShortName": "Play_Symbios_Succeful",
     "Path": "Event/Play_Symbios_Succeful.bnk",
@@ -22,7 +22,7 @@
       "Location": "Loose",
       "ShortName": "Symbios-002.wav",
       "Path": "Media/322321866.wem",
-      "CachePath": "89/{895F2B76-9375-1188-CAAF-4312008EC6E8}.wem"
+      "CachePath": "3C/{3C61CF01-DCA4-F42F-A0F9-428CDFC58A89}.wem"
      }
     ],
     "Events": [
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{9752AB84-B6F9-DA4C-2F21-4F72C9115932}"
+  "FileHash": "{35893EA8-2777-3643-8F8C-3356C4616F66}"
  }
 }
