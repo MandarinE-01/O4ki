@@ -5,9 +5,10 @@
 			<ChildrenList>
 				<Sound Name="UI_Button" ID="{8B099D8F-346B-4BBF-AC70-B587D7270208}" ShortID="406892481">
 					<PropertyList>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="False"/>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
-								<Value>-5</Value>
+								<Value>-9</Value>
 							</ValueList>
 						</Property>
 					</PropertyList>
@@ -277,6 +278,7 @@
 				<Sound Name="Ambient_Sci-Fi" ID="{5BE9D34C-4DE0-43C7-AC7F-D65250034FCC}" ShortID="918453696">
 					<PropertyList>
 						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="False"/>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
@@ -399,6 +401,9 @@
 					</ChildrenList>
 				</Folder>
 				<MusicPlaylistContainer Name="Music Playlist Container" ID="{625DAB84-BCCC-47C1-A3BF-36C1167F6C1C}" ShortID="26793020">
+					<PropertyList>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="False"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
@@ -547,6 +552,7 @@
 					<ChildrenList>
 						<Sound Name="Symbios_Succeful" ID="{8B49C82B-944C-4737-B3EB-BC854C97135F}" ShortID="13227011">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
 										<Value>-9</Value>
@@ -563,6 +569,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="Symbios-002" ID="{7FF40194-83F4-4B94-B6E8-966818B02150}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.05642"/>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Symbios-002.wav</AudioFile>
 									<MediaIDList>
@@ -576,6 +587,7 @@
 						</Sound>
 						<Sound Name="Symbios" ID="{4BB98CB3-26AC-4F45-B9D1-15E6AA8AD5ED}" ShortID="15020462">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
 										<Value>-11</Value>
@@ -599,6 +611,9 @@
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
+							<PositioningInfo>
+								<Position Name="" ID="{524A68DD-5616-410D-8CAB-A18CDD303199}"/>
+							</PositioningInfo>
 							<ActiveSourceList>
 								<ActiveSource Name="Symbios-001" ID="{1B9ABEB4-C4FE-438A-90AA-EB234B647AC0}" Platform="Linked"/>
 							</ActiveSourceList>

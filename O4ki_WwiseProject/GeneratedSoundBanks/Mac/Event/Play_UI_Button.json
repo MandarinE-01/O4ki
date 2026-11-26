@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{18F62461-B4F9-4C05-A7AE-6E7472804E41}",
     "Language": "SFX",
-    "Hash": "{820AEA34-2CA1-1434-C070-1F59292771D7}",
+    "Hash": "{50446176-02E3-8BD3-9AF1-F1C50A911730}",
     "ObjectPath": "Play_UI_Button",
     "ShortName": "Play_UI_Button",
     "Path": "Event/Play_UI_Button.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{38B7A8ED-047C-BEC4-7F6A-056242B046E9}"
+  "FileHash": "{7DDBB7FD-99C3-ECB1-E0F4-DE52E795277D}"
  }
 }
