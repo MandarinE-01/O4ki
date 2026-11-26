@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{E5E5A1F8-47FE-480F-AD86-22DFA32F2450}",
     "Language": "SFX",
-    "Hash": "{04D507EC-D9D8-CD0C-2FE1-D9C17F2AB2DD}",
+    "Hash": "{7BA238E0-2168-961B-4095-12415C3F840D}",
     "ObjectPath": "Play_Symbios",
     "ShortName": "Play_Symbios",
     "Path": "Event/Play_Symbios.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{F895DD2A-74F6-C50C-2364-C51841CFA106}"
+  "FileHash": "{DA29A06A-853F-CE4D-AB52-5BE18F027347}"
  }
 }

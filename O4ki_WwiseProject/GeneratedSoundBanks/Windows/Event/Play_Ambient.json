@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{FD6C89DE-D02F-4E88-85C1-E521A586F4C9}",
     "Language": "SFX",
-    "Hash": "{18F57CF1-2735-A38D-DE5D-36409FC8756F}",
+    "Hash": "{159902BD-88AE-D744-DD8F-B34AC7E8057D}",
     "ObjectPath": "Play_Ambient",
     "ShortName": "Play_Ambient",
     "Path": "Event/Play_Ambient.bnk",
@@ -41,6 +41,6 @@
     ]
    }
   ],
-  "FileHash": "{8990FEB0-DE4D-DFFB-2C6A-021579B5E2E9}"
+  "FileHash": "{628B4F09-BE41-4422-E9A3-E4E03D9F916F}"
  }
 }
