@@ -10,7 +10,7 @@ public class SoundPlayer : MonoBehaviour
         if (SoundManager.Instance == null) Debug.LogError("Запусти игру через меню!");
 
         _playerAnimationController.OnFootstep += PlaySoundFootstep;
-        _playerAnimationController.Movement.OnJump += PlaySoundJumpUp;
+        MovementScript.Instance.OnJump += PlaySoundJumpUp;
     }
     public void PlaySoundFootstep()
     {

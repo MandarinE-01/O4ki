@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "408341197",
+    "Type": "Event",
+    "GUID": "{022DAF06-FD17-4E78-9D5C-AD97B3278DDD}",
+    "Language": "SFX",
+    "Hash": "{4265FA99-D646-AD70-EC5B-F1E1CCB25A5F}",
+    "ObjectPath": "Play_Broken_Bones",
+    "ShortName": "Play_Broken_Bones",
+    "Path": "Event/Play_Broken_Bones.bnk",
+    "Media": [
+     {
+      "Id": "735840025",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Broken_Bones.wav",
+      "Path": "Media/735840025.wem",
+      "CachePath": "14/{14F51417-E0A9-2490-F4AB-5D5D701B563D}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "408341197",
+      "Name": "Play_Broken_Bones",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Broken_Bones",
+      "GUID": "{022DAF06-FD17-4E78-9D5C-AD97B3278DDD}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.60416",
+      "DurationMax": "0.60416",
+      "MediaRefs": [
+       {
+        "Id": "735840025"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{F5677888-4C36-3E26-D3EE-E184EBF57D14}"
+ }
+}

@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}" SchemaVersion="139">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="FallSpeed" ID="{8D9C5A71-329C-424E-BD3B-8CEA88A8DE40}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="40"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

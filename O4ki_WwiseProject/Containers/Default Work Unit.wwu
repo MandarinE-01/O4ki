@@ -576,8 +576,11 @@
 						</RandomSequenceContainer>
 						<PropertyContainer Name="SFX_Speaker" ID="{67F29D03-CD7F-4ED6-AEA6-AF4DB95D481C}" ShortID="247644020">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
 								<Property Name="OverrideEffect" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
+								<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="73"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -635,8 +638,193 @@
 										<ActiveSource Name="SIMBIOZ_VOICE" ID="{202137BE-6BD4-46CD-BE5B-91C4C7A811E8}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
+								<Sound Name="ALARM" ID="{2F254950-CD27-4643-85FD-B169544CE5D3}" ShortID="65822075">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFX_Speaker" ID="{092A57AB-1351-45F6-9B46-E7493BA53220}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ALARM" ID="{BCDD50C7-52BD-4518-9C1E-5089599B91E7}">
+											<Language>SFX</Language>
+											<AudioFile>ALARM.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="614081959"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ALARM" ID="{BCDD50C7-52BD-4518-9C1E-5089599B91E7}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
 						</PropertyContainer>
+						<Sound Name="Wind" ID="{23A60F3B-E9A4-4B90-B1AB-ABBCE92C8E0C}" ShortID="46482834">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="104952__glaneur-de-sons__vent-wind-1" ID="{4ADFD526-D184-4E51-9411-F32241D82FC9}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>104952__glaneur-de-sons__vent-wind-1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="467150756"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<RTPC Name="" ID="{20459947-6EA4-4874-8C7E-C4C584E71D47}" ShortID="45061765">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Volume"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="FallSpeed" ID="{8D9C5A71-329C-424E-BD3B-8CEA88A8DE40}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{B6658440-50A2-461C-8F3E-2C149784EA64}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-200</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>2.21679</XPos>
+																<YPos>-200</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>40</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{87216909-8B4D-4BE9-93FD-C5A51D54AFD0}" ShortID="1025226487">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Pitch"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="FallSpeed" ID="{8D9C5A71-329C-424E-BD3B-8CEA88A8DE40}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{402CB514-6520-45F2-9E5D-9D93E4CFF980}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>40</XPos>
+																<YPos>300</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{0AA16B83-A503-48C7-8364-B198817CC1E4}" ShortID="574811024">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="FallSpeed" ID="{8D9C5A71-329C-424E-BD3B-8CEA88A8DE40}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{E0D99655-D48A-4C6C-BFD3-03879E257DBF}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-65</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>40</XPos>
+																<YPos>6</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="104952__glaneur-de-sons__vent-wind-1" ID="{4ADFD526-D184-4E51-9411-F32241D82FC9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Broken_Bones" ID="{92CD7F00-C254-444A-8CA8-3AF0551B04D3}" ShortID="562174530">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-11</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Broken_Bones" ID="{50409C7C-DFEB-47EB-9121-28F0DB8D4D1A}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.08623"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.1438"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.49921"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.10337"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Broken_Bones.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="735840025"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Broken_Bones" ID="{50409C7C-DFEB-47EB-9121-28F0DB8D4D1A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</PropertyContainer>
 				<PropertyContainer Name="UI_Mixer" ID="{E5D26748-B791-4CF1-8406-9D9F2035BE1F}" ShortID="32459655">

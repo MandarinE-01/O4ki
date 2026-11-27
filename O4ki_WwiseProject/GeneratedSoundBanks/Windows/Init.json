@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{666513D9-2360-2704-B495-EE3AB0FF7CAD}",
+    "Hash": "{0E23691E-949E-0FDF-6077-C0F1CEB265B5}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -130,9 +130,20 @@
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Music",
       "GUID": "{B0CFD9A7-6A15-45B0-8B17-E70092911FF9}"
      }
+    ],
+    "GameParameters": [
+     {
+      "Id": "58042747",
+      "Name": "FallSpeed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\FallSpeed",
+      "GUID": "{8D9C5A71-329C-424E-BD3B-8CEA88A8DE40}",
+      "Min": "0",
+      "Max": "40",
+      "DefaultValue": "0"
+     }
     ]
    }
   ],
-  "FileHash": "{86E26139-2D72-C342-CA88-02F761ADF2B1}"
+  "FileHash": "{6727A0B3-483A-90D2-8667-1C590B2498C2}"
  }
 }

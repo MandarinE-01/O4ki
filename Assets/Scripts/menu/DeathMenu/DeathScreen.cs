@@ -13,8 +13,13 @@ public class DeathScreen : MonoBehaviour
     [Header("Настройки")]
     public float fadeSpeed = 1f;
 
+    private MovementScript movementScript;
+
     void Start()
     {
+        movementScript = MovementScript.Instance;
+        movementScript.OnDie += ShowDeathScreen;
+
         // При старте игры прячем кнопки И текст
         buttonsContainer.SetActive(false);
         deathText.SetActive(false); // Прячем текст
@@ -61,6 +66,7 @@ public class DeathScreen : MonoBehaviour
         Time.timeScale = 1f;
         if (SceneLoader.Instance != null)
         {
+            SoundManager.Instance.StopAmbient();
             SceneLoader.Instance.LoadScene("MainMenu");
         }
     }

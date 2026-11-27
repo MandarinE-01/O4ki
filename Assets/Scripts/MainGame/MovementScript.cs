@@ -5,11 +5,14 @@ using UnityEngine;
 
 public class MovementScript : MonoBehaviour
 {
-    public event Action OnJump;
+    public static MovementScript Instance { get; private set; }
 
+
+    public event Action OnJump;
     public event Action OnSpeedEffectEnded;
     public event Action OnGravityEffectEnded;
     public event Action OnScaleEffectEnded;
+    public event Action OnDie;
 
     [field: SerializeField] public float speed { get; private set; } = 1.6f; //Скорость игрока
     [SerializeField] private float jumpHeight = 1f; // Желаемая высота прыжка в метрах
@@ -19,8 +22,14 @@ public class MovementScript : MonoBehaviour
 
     [SerializeField] private float rotationPlayer = 0.1f;
     [SerializeField] private Transform CameraMain;
-    public bool IsLandingLocked => _landingLockTimer > 0f;
+    [SerializeField] PlayerAnimationController PlayerAnimController;
+    [SerializeField] float minFallSpeed = 10f;
+    [SerializeField] bool dieDuringGravityEffect = false;
+    [SerializeField] float landingStopDuration = 1f;
+    [SerializeField] float minFallSpeedForStop = 1f;
 
+    bool _wasGrounded = false;
+    float _landingLockTimer = 0f;
     private Vector3 _velocity;
     private Vector2 _moveVelocity;
     private float _rotationVelocity;
@@ -31,15 +40,19 @@ public class MovementScript : MonoBehaviour
     private CharacterController Controller;
     Coroutine _scaleRoutine;
     Vector3 _baseScale;
-    [SerializeField] DeathScreen DS;
     bool _Dead;
-    [SerializeField] PlayerAnimationController PlayerAnimController;
-    [SerializeField] float minFallSpeed = 10f;
-    [SerializeField] bool dieDuringGravityEffect = false;
-    bool _wasGrounded = false;
-    [SerializeField] float landingStopDuration = 1f;
-    float _landingLockTimer = 0f;
-    [SerializeField] float minFallSpeedForStop = 1f;
+
+    public bool IsLandingLocked => _landingLockTimer > 0f;
+
+    private void Awake()
+    {
+        if(Instance != null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
+    }
 
     void Start()
     {
@@ -64,6 +77,8 @@ public class MovementScript : MonoBehaviour
 
         if (isGroundedNow && !_wasGrounded)
         {
+            SoundManager.Instance.StopWind(gameObject);
+
             bool isDeadly = impactVelocity < -minFallSpeed;
             bool isMedium = impactVelocity < -minFallSpeedForStop;
             bool canDie = dieDuringGravityEffect || _gravityRoutine == null;
@@ -83,6 +98,11 @@ public class MovementScript : MonoBehaviour
                 Debug.Log($"СТОП на {landingStopDuration}с");
             }
         }
+        else if(!isGroundedNow && _wasGrounded)
+        {
+            SoundManager.Instance.PlayWind(gameObject);
+        }
+        SoundManager.Instance.SetFallSpeed(-_velocity.y);
         _wasGrounded = isGroundedNow;
 
         if (_landingLockTimer > 0f)
@@ -111,6 +131,7 @@ public class MovementScript : MonoBehaviour
         }*/
 
         _velocity.y += gravity * Time.deltaTime;
+
         Vector3 moveDir = new Vector3(x, 0f, z);
 
         if (moveDir.magnitude > 0.001f && CameraMain != null)
@@ -214,11 +235,7 @@ public class MovementScript : MonoBehaviour
 
         if (!HasRoomAbove(_baseScale))
         {
-            //Крч вот тут надо добавить либо переход на сцену о смерти либ чет еще придумать
-            if (DS != null)
-            {
-                Die("Игрок застрял");
-            }
+            Die("Игрок застрял");
             _scaleRoutine = null;
             yield break;
         }
@@ -262,8 +279,8 @@ public class MovementScript : MonoBehaviour
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
-        if (DS != null)
-            DS.ShowDeathScreen();
+        OnDie?.Invoke();
+        SoundManager.Instance.PlayDie(gameObject);
         if (PlayerAnimController != null) PlayerAnimController.TriggerDeath();
     }
 

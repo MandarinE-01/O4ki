@@ -7,7 +7,6 @@ public class PlayerAnimationController : MonoBehaviour
     public event Action OnFootstep;
 
 
-    [field: SerializeField] public MovementScript Movement { get; private set; }
     [SerializeField] private Animator animator;
     [SerializeField] private float minWeight = 0.5f;
 
@@ -19,30 +18,31 @@ public class PlayerAnimationController : MonoBehaviour
     public bool IsDead { get; private set; }
     public bool LockRotation { get; set; }
 
-    private void Awake()
+    private MovementScript movementScript;
+
+    private void Start()
     {
+        movementScript = MovementScript.Instance;
+
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
-
-        if (Movement == null)
-            Movement = GetComponent<MovementScript>();
 
         if (animator != null)
             animator.applyRootMotion = false;
 
-        Movement.OnJump += TriggerJump;
+        movementScript.OnJump += TriggerJump;
     }
 
     private void Update()
     {
-        if (animator == null || Movement == null)
+        if (animator == null || movementScript == null)
             return;
 
-        float speed = Movement.GetVelocityMagnitube();
-        if (Movement.IsLandingLocked) speed = 0f;
+        float speed = movementScript.GetVelocityMagnitube();
+        if (movementScript.IsLandingLocked) speed = 0f;
 
         animator.SetFloat(SpeedHash, speed);
-        animator.SetBool(IsGroundedHash, Movement.IsGrounded());
+        animator.SetBool(IsGroundedHash, movementScript.IsGrounded());
     }
 
     public void TriggerJump()

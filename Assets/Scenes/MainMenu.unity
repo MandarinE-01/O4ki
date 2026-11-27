@@ -2145,7 +2145,7 @@ MonoBehaviour:
   _deathEvent:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: 567d58a0979eeb0429fe6a1b7f41d129, type: 2}
   _symbiosisLoopEvent:
     idInternal: 0
     valueGuidInternal: 
@@ -2190,6 +2190,18 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 287aa42c3b8070040b63734a3282fd70, type: 2}
+  _windPlayEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: c40caa50b88fad84c850f1d0a341919a, type: 2}
+  _windStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9db4c4623f41c4f46b89d9953116b421, type: 2}
+  _fallSpeedRtpc:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 2aacea5f65d284f4db17d5d6c323434c, type: 2}
 --- !u!4 &1745054383
 Transform:
   m_ObjectHideFlags: 0
@@ -2340,6 +2352,10 @@ PrefabInstance:
       propertyPath: _fadeScreen
       value: 
       objectReference: {fileID: 1891539114}
+    - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
+      propertyPath: _startButton
+      value: 
+      objectReference: {fileID: 918292643}
     - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
       propertyPath: glitchDuration
       value: 1

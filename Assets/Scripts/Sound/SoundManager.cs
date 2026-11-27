@@ -25,7 +25,12 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AK.Wwise.Event _ambientStopEvent;
 
     [Header("UI")]
-    [SerializeField] private AK.Wwise.Event _uiButton;
+    [SerializeField] private AK.Wwise.Event _uiButton; 
+
+    [Header("Wind")]
+    [SerializeField] private AK.Wwise.Event _windPlayEvent;
+    [SerializeField] private AK.Wwise.Event _windStopEvent;
+    [SerializeField] private AK.Wwise.RTPC _fallSpeedRtpc;
 
     void Awake()
     {
@@ -44,9 +49,9 @@ public class SoundManager : MonoBehaviour
         _footstepEvent.Post(source);
     }
 
-    public void PlayDeath()
+    public void PlayDie(GameObject source)
     {
-        _deathEvent.Post(gameObject);
+        _deathEvent.Post(source);
     }
 
     public void StartSymbiosis(GameObject source)
@@ -97,5 +102,20 @@ public class SoundManager : MonoBehaviour
     public void PlayJumpDown(GameObject source)
     {
         _jumpDownEvent.Post(source);
+    }
+    public void PlayWind(GameObject source)
+    {
+        _windPlayEvent.Post(source);
+    }
+
+    public void StopWind(GameObject source)
+    {
+        _windStopEvent.Post(source);
+    }
+
+    public void SetFallSpeed(float speed)
+    {
+        _fallSpeedRtpc.SetGlobalValue(speed);
+        Debug.Log(_fallSpeedRtpc.GetGlobalValue());
     }
 }

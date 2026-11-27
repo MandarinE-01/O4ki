@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{4E4F5689-F24D-4A76-971A-0CA4020F55DF}" SchemaVersion="139">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{4E4F5689-F24D-4A76-971A-0CA4020F55DF}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{4E4F5689-F24D-4A76-971A-0CA4020F55DF}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{436DCAA4-7475-45B8-8907-192B230C3755}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Ambient_Sci-Fi" ID="{5BE9D34C-4DE0-43C7-AC7F-D65250034FCC}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SIMBIOZ_VOICE" ID="{750990D6-2357-4D24-9108-D19233428CE8}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Music Box" ID="{6CCCA502-9DE5-4063-BA9D-D6A58B5EAFD0}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="ALARM" ID="{2F254950-CD27-4643-85FD-B169544CE5D3}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>
