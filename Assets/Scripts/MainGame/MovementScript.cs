@@ -44,6 +44,10 @@ public class MovementScript : MonoBehaviour
     bool _Dead;
     float _airPeakY;
 
+    float _speedEffectEndTime, _speedEffectDuration;
+    float _gravityEffectEndTime, _gravityEffectDuration;
+    float _scaleEffectEndTime, _scaleEffectDuration;
+
     private void Awake()
     {
         if(Instance != null)
@@ -170,6 +174,10 @@ public class MovementScript : MonoBehaviour
         {
             StopCoroutine(_speedBoostRoutine);
         }
+
+        _speedEffectDuration = duration;
+        _speedEffectEndTime = Time.time + duration;
+
         _speedBoostRoutine = StartCoroutine(SpeedBoostCoroutine(mnozitel, duration));
     }
 
@@ -178,6 +186,7 @@ public class MovementScript : MonoBehaviour
         speed = _baseSpeed * mnozitel;
         yield return new WaitForSeconds(duration);
         speed = _baseSpeed;
+        _speedEffectDuration = 0f;
         _speedBoostRoutine = null;
         OnSpeedEffectEnded?.Invoke();
     }
@@ -186,6 +195,9 @@ public class MovementScript : MonoBehaviour
     {
         if (_gravityRoutine != null)
             StopCoroutine(_gravityRoutine);
+
+        _gravityEffectDuration = duration;
+        _gravityEffectEndTime = Time.time + duration;
 
         _gravityRoutine = StartCoroutine(
             GravityEffectCoroutine(floatGravity, fastFallGravity, heightThreshold, duration));
@@ -208,6 +220,7 @@ public class MovementScript : MonoBehaviour
         }
 
         gravity = _baseGravity;
+        _gravityEffectDuration = 0f;
         _gravityRoutine = null;
         OnGravityEffectEnded?.Invoke();
     }
@@ -215,6 +228,9 @@ public class MovementScript : MonoBehaviour
     public void ApplyScaleEffect(float Mnozitel, float duration)
     {
         if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
+
+        _scaleEffectDuration = 0f;
+
         _scaleRoutine = StartCoroutine(ScaleCoroutine(Mnozitel, duration));
     }
 
@@ -234,6 +250,7 @@ public class MovementScript : MonoBehaviour
 
         yield return new WaitForSeconds(dur);
 
+        _scaleEffectDuration = 0f;
         Stime = 0f;
         startScale = transform.localScale;
 
@@ -289,5 +306,32 @@ public class MovementScript : MonoBehaviour
     }
 
     public bool IsGrounded() => Controller.isGrounded;
-    public float GetVelocityMagnitube() => _moveVelocity.magnitude; 
+    public float GetVelocityMagnitube() => _moveVelocity.magnitude;
+
+    public float SpeedEffectProgress
+    {
+        get
+        {
+            if (_speedEffectDuration <= 0f) return 0f;
+            return Mathf.Clamp01((_speedEffectEndTime - Time.time) / _speedEffectDuration);
+        }
+    }
+
+    public float GravityEffectProgress
+    {
+        get
+        {
+            if (_gravityEffectDuration <= 0f) return 0f;
+            return Mathf.Clamp01((_gravityEffectEndTime - Time.time) / _gravityEffectDuration);
+        }
+    }
+
+    public float ScaleEffectProgress
+    {
+        get
+        {
+            if (_scaleEffectDuration <= 0f) return 0f;
+            return Mathf.Clamp01((_scaleEffectEndTime - Time.time) / _scaleEffectDuration);
+        }
+    }
 }
