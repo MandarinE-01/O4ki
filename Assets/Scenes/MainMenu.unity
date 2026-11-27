@@ -1331,7 +1331,7 @@ MonoBehaviour:
   masterVolumeRTPC:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: d41f2f198f1c8e4488eafb68a8b01f4d, type: 2}
 --- !u!114 &1057044664 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}

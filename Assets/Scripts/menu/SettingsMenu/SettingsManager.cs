@@ -30,7 +30,6 @@ public class SettingsManager : MonoBehaviour
         // Загружаем сохранения. По умолчанию ставим 50 (для Wwise это часто 0-100)
         MasterVolume = PlayerPrefs.GetFloat("Volume", 50f);
         Sensitivity = PlayerPrefs.GetFloat("Sensitivity", 1f);
-
         ApplySettings();
     }
 
@@ -52,6 +51,7 @@ public class SettingsManager : MonoBehaviour
         // Применяем громкость через Wwise
         if (masterVolumeRTPC != null)
         {
+            Debug.Log(masterVolumeRTPC.GetGlobalValue());
             masterVolumeRTPC.SetGlobalValue(MasterVolume);
         }
         else

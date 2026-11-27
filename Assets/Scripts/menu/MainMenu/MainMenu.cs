@@ -52,6 +52,7 @@ public class MainMenu : MonoBehaviour
 
     private IEnumerator PlaySequence()
     {
+        if (SoundManager.Instance != null) SoundManager.Instance.StopMenuMusic();
         TextGlitch glitch = GameObject.Find("StartButton").GetComponent<TextGlitch>();
         if (glitch != null)
         {

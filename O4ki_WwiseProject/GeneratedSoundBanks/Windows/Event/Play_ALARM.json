@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{3476D43D-4BD0-4DA0-B29F-3CEA28F0A49A}",
     "Language": "SFX",
-    "Hash": "{C867C6D3-4E99-6D0D-1CD0-233C94E7CC02}",
+    "Hash": "{FD86117A-5BCE-7169-2613-5785A0B530D2}",
     "ObjectPath": "Play_ALARM",
     "ShortName": "Play_ALARM",
     "Path": "Event/Play_ALARM.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{665CFB81-5CE9-8A9B-13B8-2DF86AACA0D9}"
+  "FileHash": "{B39DF8CE-036D-6234-5C97-AA290E48E551}"
  }
 }
