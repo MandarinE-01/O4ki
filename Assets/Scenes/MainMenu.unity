@@ -1328,6 +1328,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 123932e3e43839e4089cb29432da6b80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingsManager
+  masterVolumeRTPC:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
 --- !u!114 &1057044664 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
@@ -2385,6 +2389,10 @@ PrefabInstance:
     - target: {fileID: 4694422607096545295, guid: 1a1743d8eb6fc7149abfccc46174f5de, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4774141513700797704, guid: 1a1743d8eb6fc7149abfccc46174f5de, type: 3}
+      propertyPath: m_MaxValue
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 7920396090629216464, guid: 1a1743d8eb6fc7149abfccc46174f5de, type: 3}
       propertyPath: m_Pivot.x

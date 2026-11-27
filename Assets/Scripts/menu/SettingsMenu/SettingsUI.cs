@@ -9,7 +9,6 @@ public class SettingsUI : MonoBehaviour
 
     void Start()
     {
-        // При открытии меню ставим ползунки на текущие значения
         if (SettingsManager.Instance != null)
         {
             volumeSlider.value = SettingsManager.Instance.MasterVolume;
@@ -17,23 +16,29 @@ public class SettingsUI : MonoBehaviour
         }
 
         // Подписываем ползунки на изменение значений
-        volumeSlider.onValueChanged.AddListener(OnVolumeChanged);
+        volumeSlider.onValueChanged.AddListener(OnVolumeSliderChanged);
         sensitivitySlider.onValueChanged.AddListener(OnSensitivityChanged);
     }
 
-    private void OnVolumeChanged(float value)
+    // Этот метод из кода твоего друга, но адаптированный под нашу систему сохранений
+    public void OnVolumeSliderChanged(float newValue)
     {
-        SettingsManager.Instance.SetVolume(value);
+        if (SettingsManager.Instance != null)
+        {
+            SettingsManager.Instance.SetVolume(newValue);
+        }
     }
 
     private void OnSensitivityChanged(float value)
     {
-        SettingsManager.Instance.SetSensitivity(value);
+        if (SettingsManager.Instance != null)
+        {
+            SettingsManager.Instance.SetSensitivity(value);
+        }
     }
 
-    // Метод для кнопки "Назад"
     public void CloseSettings()
     {
-        gameObject.SetActive(false); // Просто выключаем панель
+        gameObject.SetActive(false);
     }
 }

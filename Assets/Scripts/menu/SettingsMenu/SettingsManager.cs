@@ -4,13 +4,15 @@ public class SettingsManager : MonoBehaviour
 {
     public static SettingsManager Instance;
 
-    // Текущие значения
+    [Header("Wwise Настройки")]
+    // Твой друг дал этот тип. Сюда мы перетащим RTPC из Wwise Picker
+    [SerializeField] private AK.Wwise.RTPC masterVolumeRTPC;
+
     public float MasterVolume { get; private set; }
     public float Sensitivity { get; private set; }
 
     private void Awake()
     {
-        // Делаем этот объект вечным
         if (Instance == null)
         {
             Instance = this;
@@ -25,8 +27,8 @@ public class SettingsManager : MonoBehaviour
 
     private void LoadSettings()
     {
-        // Загружаем сохраненные настройки (если их нет, ставим стандартные)
-        MasterVolume = PlayerPrefs.GetFloat("Volume", 0.8f);
+        // Загружаем сохранения. По умолчанию ставим 50 (для Wwise это часто 0-100)
+        MasterVolume = PlayerPrefs.GetFloat("Volume", 50f);
         Sensitivity = PlayerPrefs.GetFloat("Sensitivity", 1f);
 
         ApplySettings();
@@ -47,7 +49,14 @@ public class SettingsManager : MonoBehaviour
 
     private void ApplySettings()
     {
-        // Применяем громкость ко всем звукам игры
-        AudioListener.volume = MasterVolume;
+        // Применяем громкость через Wwise
+        if (masterVolumeRTPC != null)
+        {
+            masterVolumeRTPC.SetGlobalValue(MasterVolume);
+        }
+        else
+        {
+            Debug.LogWarning("Wwise RTPC не привязан в SettingsManager!");
+        }
     }
 }
