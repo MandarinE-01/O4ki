@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{0BE52A4E-E22A-402F-87E5-F27802B98604}",
+    "Hash": "{0F9AC30B-3139-F056-35C3-568984E394D3}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -140,10 +140,46 @@
       "Min": "0",
       "Max": "40",
       "DefaultValue": "0"
+     },
+     {
+      "Id": "988953028",
+      "Name": "SFXVolume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\SFXVolume",
+      "GUID": "{84230E5C-904B-4CD9-9E42-99990AC199BA}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2346531308",
+      "Name": "MusicVolume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\MusicVolume",
+      "GUID": "{E0EE4DA8-54DC-43E2-9C48-3844F704126A}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2918011349",
+      "Name": "MasterVolume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\MasterVolume",
+      "GUID": "{F6D59782-F773-4621-823D-6883A4039CE1}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "3415057477",
+      "Name": "UIVolume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\UIVolume",
+      "GUID": "{77E6DD0E-2429-4196-BD59-4D43B3E898CE}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
      }
     ]
    }
   ],
-  "FileHash": "{F801E63A-470E-CC4B-8A87-86D42C1D5F18}"
+  "FileHash": "{88612BB0-BBFA-F87E-0CB9-614D7516D343}"
  }
 }
