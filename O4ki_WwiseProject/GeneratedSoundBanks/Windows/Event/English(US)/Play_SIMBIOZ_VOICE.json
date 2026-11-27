@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3429482700",
+    "Type": "Event",
+    "GUID": "{33D5610B-BBA3-4E1F-99E6-5EE3658B5FE7}",
+    "Language": "English(US)",
+    "Hash": "{708DA576-5DD2-9A5F-E3D0-DA5154922044}",
+    "ObjectPath": "Play_SIMBIOZ_VOICE",
+    "ShortName": "Play_SIMBIOZ_VOICE",
+    "Path": "Event/English(US)/Play_SIMBIOZ_VOICE.bnk",
+    "Media": [
+     {
+      "Id": "292585391",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SIMBIOZ_VOICE.wav",
+      "Path": "Media/English(US)/292585391.wem",
+      "CachePath": "9B/{9BBD10AF-70BE-DC1F-D281-9E01273E10F5}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3429482700",
+      "Name": "Play_SIMBIOZ_VOICE",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SIMBIOZ_VOICE",
+      "GUID": "{33D5610B-BBA3-4E1F-99E6-5EE3658B5FE7}",
+      "DurationType": "OneShot",
+      "DurationMin": "64.032135",
+      "DurationMax": "64.032135",
+      "MediaRefs": [
+       {
+        "Id": "292585391"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{1D6A81C1-5C37-390A-B377-763BC840C747}"
+ }
+}

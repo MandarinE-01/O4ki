@@ -2346,7 +2346,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
       propertyPath: _nameScene
-      value: SampleScene
+      value: BeginScene
       objectReference: {fileID: 0}
     - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
       propertyPath: _fadeScreen
@@ -2358,7 +2358,7 @@ PrefabInstance:
       objectReference: {fileID: 918292643}
     - target: {fileID: 8914862936399551200, guid: 705051de008cb8546a17f1d362041daf, type: 3}
       propertyPath: glitchDuration
-      value: 1
+      value: 0.49
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

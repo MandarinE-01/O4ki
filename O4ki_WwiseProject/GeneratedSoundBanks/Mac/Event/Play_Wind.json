@@ -29,7 +29,7 @@
      {
       "Id": "1020223172",
       "Name": "Play_Wind",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_Wind",
+      "ObjectPath": "\\Events\\Default Work Unit\\Wind\\Play_Wind",
       "GUID": "{6F194FDD-1389-4E08-9267-87B63ACEB87F}",
       "DurationType": "OneShot",
       "DurationMin": "122.96533",
@@ -54,6 +54,6 @@
     ]
    }
   ],
-  "FileHash": "{9D0D5C16-4E5E-157A-F810-9404C855E298}"
+  "FileHash": "{0472634F-884B-9B48-950E-BC8A5B4F60AB}"
  }
 }

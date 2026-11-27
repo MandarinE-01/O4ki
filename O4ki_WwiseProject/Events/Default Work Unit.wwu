@@ -156,39 +156,76 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
-				<Event Name="Play_Wind" ID="{6F194FDD-1389-4E08-9267-87B63ACEB87F}">
-					<ChildrenList>
-						<Action Name="" ID="{6A9E0FD3-4895-48B2-9D5A-18F01888BEC3}" ShortID="970578072">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="Wind" ID="{23A60F3B-E9A4-4B90-B1AB-ABBCE92C8E0C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Stop_Wind" ID="{A6A2B1C4-3684-4EC4-9F37-ACDA3FCD6C08}">
-					<ChildrenList>
-						<Action Name="" ID="{316EE322-7909-4CE0-8FD7-54E07F5BC715}" ShortID="405662468">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-								<Property Name="FadeOutCurve" Type="int16" Value="1"/>
-								<Property Name="FadeTime" Type="Real64" Value="1"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="Wind" ID="{23A60F3B-E9A4-4B90-B1AB-ABBCE92C8E0C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_Broken_Bones" ID="{022DAF06-FD17-4E78-9D5C-AD97B3278DDD}">
 					<ChildrenList>
 						<Action Name="" ID="{0AA2B94B-4150-476F-B73D-8ACFB34C6F95}" ShortID="461622076">
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Broken_Bones" ID="{92CD7F00-C254-444A-8CA8-3AF0551B04D3}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="Wind" ID="{6FEAF162-3A0B-4155-8814-793385060A86}" ShortID="322967">
+					<ChildrenList>
+						<Event Name="Stop_Wind" ID="{A6A2B1C4-3684-4EC4-9F37-ACDA3FCD6C08}">
+							<ChildrenList>
+								<Action Name="" ID="{316EE322-7909-4CE0-8FD7-54E07F5BC715}" ShortID="405662468">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Wind" ID="{23A60F3B-E9A4-4B90-B1AB-ABBCE92C8E0C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Wind" ID="{6F194FDD-1389-4E08-9267-87B63ACEB87F}">
+							<ChildrenList>
+								<Action Name="" ID="{6A9E0FD3-4895-48B2-9D5A-18F01888BEC3}" ShortID="970578072">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Wind" ID="{23A60F3B-E9A4-4B90-B1AB-ABBCE92C8E0C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Event Name="Play_ALARM" ID="{3476D43D-4BD0-4DA0-B29F-3CEA28F0A49A}">
+					<ChildrenList>
+						<Action Name="" ID="{99C21D5C-96C4-4B20-A58D-B2A01B0754B2}" ShortID="631068900">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ALARM" ID="{2F254950-CD27-4643-85FD-B169544CE5D3}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Music_Box" ID="{2AA86C10-4674-42D2-A469-331556930DD8}">
+					<ChildrenList>
+						<Action Name="" ID="{E7942B6E-EC01-42A1-B48F-0D2D3B61D792}" ShortID="252833597">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music Box" ID="{6CCCA502-9DE5-4063-BA9D-D6A58B5EAFD0}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SIMBIOZ_VOICE" ID="{33D5610B-BBA3-4E1F-99E6-5EE3658B5FE7}">
+					<ChildrenList>
+						<Action Name="" ID="{8F9CC800-688D-4ADE-8AF9-1CB95B8385F8}" ShortID="646964536">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SIMBIOZ_VOICE" ID="{750990D6-2357-4D24-9108-D19233428CE8}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

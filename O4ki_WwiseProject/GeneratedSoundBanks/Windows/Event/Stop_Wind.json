@@ -18,7 +18,7 @@
      {
       "Id": "3173136834",
       "Name": "Stop_Wind",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Wind",
+      "ObjectPath": "\\Events\\Default Work Unit\\Wind\\Stop_Wind",
       "GUID": "{A6A2B1C4-3684-4EC4-9F37-ACDA3FCD6C08}",
       "MaxAttenuation": "0",
       "DurationType": "OneShot",
@@ -28,6 +28,6 @@
     ]
    }
   ],
-  "FileHash": "{3CC76E68-340A-43B3-7E95-6FE246FA43E5}"
+  "FileHash": "{4AC79DB3-B06B-219E-BC3D-6605306CF124}"
  }
 }

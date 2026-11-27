@@ -17,16 +17,16 @@ MonoBehaviour:
     m_OverrideState: 0
     m_Value: {r: 0, g: 0, b: 0, a: 1}
   center:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0.308
+    m_Value: 0.25
   smoothness:
-    m_OverrideState: 0
-    m_Value: 0.2
+    m_OverrideState: 1
+    m_Value: 1
   rounded:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 0
 --- !u!114 &-1733216737062280840
 MonoBehaviour:
@@ -40,19 +40,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b2db86121404754db890f4c8dfe81b2, type: 3}
   m_Name: Bloom
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.Bloom
-  active: 0
+  active: 1
   skipIterations:
     m_OverrideState: 1
     m_Value: 1
   threshold:
     m_OverrideState: 1
-    m_Value: 0.53
+    m_Value: 0.6
   intensity:
     m_OverrideState: 1
-    m_Value: 13.4
+    m_Value: 1.1
   scatter:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0.316
   clamp:
     m_OverrideState: 1
     m_Value: 65472
@@ -64,7 +64,7 @@ MonoBehaviour:
     m_Value: 0
   filter:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 1
   downscale:
     m_OverrideState: 0
     m_Value: 0
@@ -111,13 +111,13 @@ MonoBehaviour:
   active: 1
   lift:
     m_OverrideState: 1
-    m_Value: {x: 0.9924815, y: 0.9849619, z: 1, w: -0.01724138}
+    m_Value: {x: 0.9924815, y: 0.9849619, z: 1, w: -0.041425142}
   gamma:
     m_OverrideState: 1
     m_Value: {x: 1, y: 1, z: 1, w: 0.10344828}
   gain:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 1, z: 1, w: 0.12068965}
+    m_Value: {x: 1, y: 1, z: 1, w: 0.23911259}
 --- !u!114 &704068990903959746
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -139,7 +139,7 @@ MonoBehaviour:
     m_Value: 8.63
   gaussianEnd:
     m_OverrideState: 1
-    m_Value: 25.22
+    m_Value: 48.9
   gaussianMaxRadius:
     m_OverrideState: 0
     m_Value: 1

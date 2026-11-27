@@ -11,6 +11,13 @@
 					</ReferenceList>
 					<ChildrenList>
 						<Bus Name="SFX" ID="{EEDCE58A-2188-449E-AEA1-E862A825F00E}">
+							<PropertyList>
+								<Property Name="BusVolume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ChildrenList>
 								<Bus Name="SFX_Speaker" ID="{092A57AB-1351-45F6-9B46-E7493BA53220}">
 									<PropertyList>
@@ -92,7 +99,15 @@
 								</Bus>
 							</ChildrenList>
 						</Bus>
-						<Bus Name="Music" ID="{B0CFD9A7-6A15-45B0-8B17-E70092911FF9}"/>
+						<Bus Name="Music" ID="{B0CFD9A7-6A15-45B0-8B17-E70092911FF9}">
+							<PropertyList>
+								<Property Name="BusVolume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+						</Bus>
 						<Bus Name="UI" ID="{7084AA72-694F-4116-B848-ABDF3A3A06E9}"/>
 					</ChildrenList>
 				</Bus>
