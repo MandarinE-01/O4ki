@@ -252,7 +252,7 @@ public class MovementScript : MonoBehaviour
         return !Physics.SphereCast(origin, radius, Vector3.up, out _, dist + 0.1f, PotolokMask, QueryTriggerInteraction.Ignore);
     }
 
-    private void Die(string reason)
+    public void Die(string reason)
     {
         if (_Dead) return;
         _Dead = true;

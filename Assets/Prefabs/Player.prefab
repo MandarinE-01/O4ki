@@ -1009,10 +1009,10 @@ MonoBehaviour:
   CameraMain: {fileID: 537903315075483689}
   DS: {fileID: 0}
   PlayerAnimController: {fileID: 3377050427691798463}
-  minFallSpeed: 20.5
-  dieDuringGravityEffect: 1
+  minFallSpeed: 9.7
+  dieDuringGravityEffect: 0
   landingStopDuration: 0.67
-  minFallSpeedForStop: 2.18
+  minFallSpeedForStop: 3
 --- !u!114 &2179186964380732808
 MonoBehaviour:
   m_ObjectHideFlags: 0
