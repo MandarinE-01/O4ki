@@ -7,6 +7,8 @@ public class LiftDoorScript : MonoBehaviour
 
     [SerializeField] Vector3 openOffset = new Vector3(0f, 3f, 0f);
     [SerializeField] float moveTime = 1f;
+    [SerializeField] private bool autoClose;
+    [SerializeField] private float timeToAutoClose = 1f;
 
     Vector3 _closedPos;
     Vector3 _openPos;
@@ -55,5 +57,11 @@ public class LiftDoorScript : MonoBehaviour
 
         _isOpen = newState;
         _isMoving = false;
+
+        if (autoClose)
+        {
+            yield return new WaitForSeconds(timeToAutoClose);
+            Close();
+        }
     }
 }
