@@ -7,8 +7,14 @@ public class SettingsManager : MonoBehaviour
     [Header("Wwise Настройки")]
     // Твой друг дал этот тип. Сюда мы перетащим RTPC из Wwise Picker
     [SerializeField] private AK.Wwise.RTPC masterVolumeRTPC;
+    [SerializeField] private AK.Wwise.RTPC musicVolumeRTPC;
+    [SerializeField] private AK.Wwise.RTPC SFXVolumeRTPC;
+    [SerializeField] private AK.Wwise.RTPC UIVolumeRTPC;
 
     public float MasterVolume { get; private set; }
+    public float MusicVolume { get; private set; }
+    public float SFXVolume { get; private set; }
+    public float UIVolume { get; private set; }
     public float Sensitivity { get; private set; }
 
     private void Awake()
@@ -28,15 +34,36 @@ public class SettingsManager : MonoBehaviour
     private void LoadSettings()
     {
         // Загружаем сохранения. По умолчанию ставим 50 (для Wwise это часто 0-100)
-        MasterVolume = PlayerPrefs.GetFloat("Volume", 50f);
+        MasterVolume = PlayerPrefs.GetFloat("MasterVolume", 100f);
+        MusicVolume = PlayerPrefs.GetFloat("MusicVolume", 100f);
+        SFXVolume = PlayerPrefs.GetFloat("SFXVolume", 100f);
+        UIVolume = PlayerPrefs.GetFloat("UIVolume", 100f);
         Sensitivity = PlayerPrefs.GetFloat("Sensitivity", 1f);
         ApplySettings();
     }
 
-    public void SetVolume(float volume)
+    public void SetMasterVolume(float volume)
     {
         MasterVolume = volume;
-        PlayerPrefs.SetFloat("Volume", volume);
+        PlayerPrefs.SetFloat("MasterVolume", volume);
+        ApplySettings();
+    }
+    public void SetMusicVolume(float volume)
+    {
+        MusicVolume = volume;
+        PlayerPrefs.SetFloat("MusicVolume", volume);
+        ApplySettings();
+    }
+    public void SetSFXVolume(float volume)
+    {
+        SFXVolume = volume;
+        PlayerPrefs.SetFloat("SFXVolume", volume);
+        ApplySettings();
+    }
+    public void SetUIVolume(float volume)
+    {
+        UIVolume = volume;
+        PlayerPrefs.SetFloat("UIVolume", volume);
         ApplySettings();
     }
 
@@ -51,8 +78,14 @@ public class SettingsManager : MonoBehaviour
         // Применяем громкость через Wwise
         if (masterVolumeRTPC != null)
         {
-            Debug.Log(masterVolumeRTPC.GetGlobalValue());
             masterVolumeRTPC.SetGlobalValue(MasterVolume);
+            musicVolumeRTPC.SetGlobalValue(MusicVolume);
+            SFXVolumeRTPC.SetGlobalValue(SFXVolume);
+            UIVolumeRTPC.SetGlobalValue(UIVolume);
+            Debug.Log(masterVolumeRTPC.GetGlobalValue());
+            Debug.Log(musicVolumeRTPC.GetGlobalValue());
+            Debug.Log(SFXVolumeRTPC.GetGlobalValue());
+            Debug.Log(UIVolumeRTPC.GetGlobalValue());
         }
         else
         {
