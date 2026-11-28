@@ -23,10 +23,11 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private float rotationPlayer = 0.1f;
     [SerializeField] private Transform CameraMain;
     [SerializeField] PlayerAnimationController PlayerAnimController;
-    [SerializeField] float minFallSpeed = 10f;
+    [SerializeField] float deathFallDistance = 5f;
     [SerializeField] bool dieDuringGravityEffect = false;
-    [SerializeField] float landingStopDuration = 1f;
-    [SerializeField] float minFallSpeedForStop = 1f;
+    [SerializeField] private float slowFallDistance = 0.5f;
+    [SerializeField] private float slowDuration = 1f;
+    [SerializeField, Range(0f, 1f)] private float slowFactor = 0.3f;
 
     bool _wasGrounded = false;
     float _landingLockTimer = 0f;
@@ -41,8 +42,11 @@ public class MovementScript : MonoBehaviour
     Coroutine _scaleRoutine;
     Vector3 _baseScale;
     bool _Dead;
+    float _airPeakY;
 
-    public bool IsLandingLocked => _landingLockTimer > 0f;
+    float _speedEffectEndTime, _speedEffectDuration;
+    float _gravityEffectEndTime, _gravityEffectDuration;
+    float _scaleEffectEndTime, _scaleEffectDuration;
 
     private void Awake()
     {
@@ -63,6 +67,8 @@ public class MovementScript : MonoBehaviour
         _baseSpeed = speed;
         _baseGravity = gravity;
         _baseScale = transform.localScale;
+
+        _airPeakY = transform.position.y;
     }
 
     void Update()
@@ -75,31 +81,33 @@ public class MovementScript : MonoBehaviour
         float impactVelocity = _velocity.y;
         bool isGroundedNow = Controller.isGrounded;
 
+        if (!isGroundedNow && transform.position.y > _airPeakY)
+            _airPeakY = transform.position.y;
+
         if (isGroundedNow && !_wasGrounded)
         {
             SoundManager.Instance.StopWind(gameObject);
 
-            bool isDeadly = impactVelocity < -minFallSpeed;
-            bool isMedium = impactVelocity < -minFallSpeedForStop;
+            float fallDistance = _airPeakY - transform.position.y;
             bool canDie = dieDuringGravityEffect || _gravityRoutine == null;
 
-            Debug.Log($"Приземление: velocity={impactVelocity:F1}, " +
-                      $"isDeadly={isDeadly}, isMedium={isMedium}, canDie={canDie}");
+            Debug.Log($"Приземление: падение {fallDistance:F2}м, canDie={canDie}");
 
-            if (isDeadly && canDie)
+            if (fallDistance >= deathFallDistance && canDie)
             {
-                Die($"Упал с высоты");
+                Die($"Упал с высоты {fallDistance:F1}м");
                 return;
             }
 
-            if (isMedium)
+            if (fallDistance >= slowFallDistance)
             {
-                _landingLockTimer = landingStopDuration;
-                Debug.Log($"СТОП на {landingStopDuration}с");
+                _landingLockTimer = slowDuration;
+                Debug.Log($"Замедление {slowDuration}с (упал на {fallDistance:F2}м)");
             }
         }
         else if(!isGroundedNow && _wasGrounded)
         {
+            _airPeakY = transform.position.y;
             SoundManager.Instance.PlayWind(gameObject);
         }
         SoundManager.Instance.SetFallSpeed(-_velocity.y);
@@ -108,8 +116,8 @@ public class MovementScript : MonoBehaviour
         if (_landingLockTimer > 0f)
         {
             _landingLockTimer -= Time.deltaTime;
-            x = 0f;
-            z = 0f;
+            x *= slowFactor;
+            z *= slowFactor;
         }
 
         //Гравитация и прыжок
@@ -166,6 +174,10 @@ public class MovementScript : MonoBehaviour
         {
             StopCoroutine(_speedBoostRoutine);
         }
+
+        _speedEffectDuration = duration;
+        _speedEffectEndTime = Time.time + duration;
+
         _speedBoostRoutine = StartCoroutine(SpeedBoostCoroutine(mnozitel, duration));
     }
 
@@ -174,6 +186,7 @@ public class MovementScript : MonoBehaviour
         speed = _baseSpeed * mnozitel;
         yield return new WaitForSeconds(duration);
         speed = _baseSpeed;
+        _speedEffectDuration = 0f;
         _speedBoostRoutine = null;
         OnSpeedEffectEnded?.Invoke();
     }
@@ -182,6 +195,9 @@ public class MovementScript : MonoBehaviour
     {
         if (_gravityRoutine != null)
             StopCoroutine(_gravityRoutine);
+
+        _gravityEffectDuration = duration;
+        _gravityEffectEndTime = Time.time + duration;
 
         _gravityRoutine = StartCoroutine(
             GravityEffectCoroutine(floatGravity, fastFallGravity, heightThreshold, duration));
@@ -204,6 +220,7 @@ public class MovementScript : MonoBehaviour
         }
 
         gravity = _baseGravity;
+        _gravityEffectDuration = 0f;
         _gravityRoutine = null;
         OnGravityEffectEnded?.Invoke();
     }
@@ -211,6 +228,9 @@ public class MovementScript : MonoBehaviour
     public void ApplyScaleEffect(float Mnozitel, float duration)
     {
         if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
+
+        _scaleEffectDuration = 0f;
+
         _scaleRoutine = StartCoroutine(ScaleCoroutine(Mnozitel, duration));
     }
 
@@ -230,6 +250,7 @@ public class MovementScript : MonoBehaviour
 
         yield return new WaitForSeconds(dur);
 
+        _scaleEffectDuration = 0f;
         Stime = 0f;
         startScale = transform.localScale;
 
@@ -285,5 +306,32 @@ public class MovementScript : MonoBehaviour
     }
 
     public bool IsGrounded() => Controller.isGrounded;
-    public float GetVelocityMagnitube() => _moveVelocity.magnitude; 
+    public float GetVelocityMagnitube() => _moveVelocity.magnitude;
+
+    public float SpeedEffectProgress
+    {
+        get
+        {
+            if (_speedEffectDuration <= 0f) return 0f;
+            return Mathf.Clamp01((_speedEffectEndTime - Time.time) / _speedEffectDuration);
+        }
+    }
+
+    public float GravityEffectProgress
+    {
+        get
+        {
+            if (_gravityEffectDuration <= 0f) return 0f;
+            return Mathf.Clamp01((_gravityEffectEndTime - Time.time) / _gravityEffectDuration);
+        }
+    }
+
+    public float ScaleEffectProgress
+    {
+        get
+        {
+            if (_scaleEffectDuration <= 0f) return 0f;
+            return Mathf.Clamp01((_scaleEffectEndTime - Time.time) / _scaleEffectDuration);
+        }
+    }
 }
