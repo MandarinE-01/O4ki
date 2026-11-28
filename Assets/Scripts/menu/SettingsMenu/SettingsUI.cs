@@ -3,6 +3,8 @@ using UnityEngine.UI;
 
 public class SettingsUI : MonoBehaviour
 {
+    [SerializeField] private GameObject _hideTab;
+    [SerializeField] private GameObject _settingsTab;
     [Header("UI Элементы")]
     public Slider MasterVolumeSlider;
     public Slider MusicVolumeSlider;
@@ -69,6 +71,15 @@ public class SettingsUI : MonoBehaviour
 
     public void CloseSettings()
     {
-        gameObject.SetActive(false);
+        SoundManager.Instance.PlayUIButtonSound();
+        _hideTab.SetActive(true);
+        _settingsTab.SetActive(false);
+    }
+
+    public void OpenSettings()
+    {
+        SoundManager.Instance.PlayUIButtonSound();
+        _hideTab.SetActive(false);
+        _settingsTab.SetActive(true);
     }
 }
