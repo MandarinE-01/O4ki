@@ -106,6 +106,7 @@ public class PressurePlate : MonoBehaviour
         _isPressed = true;
         _holdRoutine = null;
         onPressed?.Invoke();
+        SoundManager.Instance.PlayPlateDown(gameObject);
 
         if (oneShot) _usedOnce = true;
     }
@@ -123,6 +124,7 @@ public class PressurePlate : MonoBehaviour
 
         _isPressed = false;
         onReleased?.Invoke();
+        SoundManager.Instance.PlayPlateUp(gameObject);
     }
 
     void Update()

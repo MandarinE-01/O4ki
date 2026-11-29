@@ -43,6 +43,7 @@ public class LiftDoorScript : MonoBehaviour
     private IEnumerator MoveRoutine(Vector3 target, bool newState)
     {
         _isMoving = true;
+        SoundManager.Instance.PlayDoor(gameObject);
 
         Vector3 from = doorTransform.position;
         float t = 0f;

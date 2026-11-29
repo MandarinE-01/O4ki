@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{D622847B-6E69-42DA-9E09-EEE9F3380721}",
     "Language": "SFX",
-    "Hash": "{7640C065-F1C9-088A-229F-E39A826DE3B8}",
+    "Hash": "{910B5199-79F0-9E80-CD37-D38747F7F546}",
     "ObjectPath": "Play_JumpUp",
     "ShortName": "Play_JumpUp",
     "Path": "Event/Play_JumpUp.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{A0372044-E8F2-13B0-3BB0-1872F36EA171}"
+  "FileHash": "{CA95AF2F-1B98-370A-0B78-ED625479DC0E}"
  }
 }

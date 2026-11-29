@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2547633870",
+    "Type": "Event",
+    "GUID": "{99214EF1-1A40-43F5-BCAD-BB1304160F6D}",
+    "Language": "SFX",
+    "Hash": "{4670F0B6-7605-3F85-2CC8-8D47BD4622BE}",
+    "ObjectPath": "Play_Door",
+    "ShortName": "Play_Door",
+    "Path": "Event/Play_Door.bnk",
+    "Media": [
+     {
+      "Id": "739400351",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Door.wav",
+      "Path": "Media/739400351.wem",
+      "CachePath": "E2/{E234362C-A9D8-DFBF-4F69-3C4E55989878}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2547633870",
+      "Name": "Play_Door",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Door",
+      "GUID": "{99214EF1-1A40-43F5-BCAD-BB1304160F6D}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.76",
+      "DurationMax": "0.76",
+      "MediaRefs": [
+       {
+        "Id": "739400351"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{B6AD9A4B-68B3-6EAC-D521-29E54685E476}"
+ }
+}

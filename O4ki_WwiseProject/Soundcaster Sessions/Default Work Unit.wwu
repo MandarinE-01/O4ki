@@ -21,6 +21,10 @@
 							<ObjectRef Name="ALARM" ID="{2F254950-CD27-4643-85FD-B169544CE5D3}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
 							<Position X="3" Y="0"/>
 						</Module>
+						<Module>
+							<ObjectRef Name="Step Random Container" ID="{4432B336-86D5-4C4B-BEB1-E2632F87ECF2}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+							<Position X="4" Y="0"/>
+						</Module>
 					</ModuleList>
 				</SoundcasterSession>
 			</ChildrenList>

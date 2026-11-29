@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class MovementScript : MonoBehaviour
 {
@@ -48,6 +49,8 @@ public class MovementScript : MonoBehaviour
     float _gravityEffectEndTime, _gravityEffectDuration;
     float _scaleEffectEndTime, _scaleEffectDuration;
 
+    public UnityEvent onSpawn;
+
     private void Awake()
     {
         if(Instance != null)
@@ -69,6 +72,13 @@ public class MovementScript : MonoBehaviour
         _baseScale = transform.localScale;
 
         _airPeakY = transform.position.y;
+
+        if (CheckpointManager.HasCheckpoint)
+        {
+            TeleportPlayer(CheckpointManager.SpawnPosition, CheckpointManager.SpawnRotation);
+        }
+
+        TriggerSpawn();
     }
 
     void Update()
@@ -333,5 +343,23 @@ public class MovementScript : MonoBehaviour
             if (_scaleEffectDuration <= 0f) return 0f;
             return Mathf.Clamp01((_scaleEffectEndTime - Time.time) / _scaleEffectDuration);
         }
+    }
+
+    void TeleportPlayer(Vector3 pos, Quaternion rot)
+    {
+        CharacterController cc = GetComponent<CharacterController>();
+        if (cc != null) cc.enabled = false;
+
+        transform.position = pos;
+        transform.rotation = rot;
+
+        if (cc != null) cc.enabled = true;
+
+        Debug.Log($"{name}: Игрок заспавнился");
+    }
+
+    public void TriggerSpawn()
+    {
+        onSpawn?.Invoke();
     }
 }
