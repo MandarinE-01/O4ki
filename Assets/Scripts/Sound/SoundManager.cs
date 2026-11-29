@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class SoundManager : MonoBehaviour
@@ -31,6 +32,12 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AK.Wwise.Event _windPlayEvent;
     [SerializeField] private AK.Wwise.Event _windStopEvent;
     [SerializeField] private AK.Wwise.RTPC _fallSpeedRtpc;
+
+    [Header("Levels")]
+    [SerializeField] private AK.Wwise.Event _buttonPlay;
+    [SerializeField] private AK.Wwise.Event _doorPlay;
+    [SerializeField] private AK.Wwise.Event _plateUpPlay;
+    [SerializeField] private AK.Wwise.Event _plateDownPlay;
 
     void Awake()
     {
@@ -93,6 +100,23 @@ public class SoundManager : MonoBehaviour
     public void PlayUIButtonSound()
     {
         _uiButton.Post(gameObject);
+    }
+
+    public void PlayButton(GameObject source)
+    {
+        _buttonPlay.Post(source);
+    }
+    public void PlayDoor(GameObject source)
+    {
+        _doorPlay.Post(source);
+    }
+    public void PlayPlateUp(GameObject source)
+    {
+        _plateUpPlay.Post(source);
+    }
+    public void PlayPlateDown(GameObject source)
+    {
+        _plateDownPlay.Post(source);
     }
 
     public void PlayJumpUp(GameObject source)

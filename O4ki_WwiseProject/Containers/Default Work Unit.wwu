@@ -152,6 +152,9 @@
 					</ChildrenList>
 				</MusicPlaylistContainer>
 				<PropertyContainer Name="SFX_Mixer" ID="{4CA647D5-2488-4F89-8660-7126DA1FA98F}" ShortID="768694965">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
@@ -582,7 +585,7 @@
 								<Property Name="OverridePositioning" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-4</Value>
+										<Value>-5</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -829,6 +832,98 @@
 								<ActiveSource Name="Broken_Bones" ID="{50409C7C-DFEB-47EB-9121-28F0DB8D4D1A}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+						<Sound Name="Button" ID="{AA6D3F89-FE89-44A6-B1B7-7192270A94A2}" ShortID="239411945">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Button" ID="{7253BB19-463B-4FEB-A3EB-9D7BB65EEF65}">
+									<Language>SFX</Language>
+									<AudioFile>Button.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="987920209"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Button" ID="{7253BB19-463B-4FEB-A3EB-9D7BB65EEF65}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Door" ID="{478478AB-E0CC-460E-B0BA-CBCD2D9B017F}" ShortID="14738446">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Door" ID="{8C51552C-29D5-4966-9C31-E7A9BEB14BB7}">
+									<Language>SFX</Language>
+									<AudioFile>Door.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="739400351"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Door" ID="{8C51552C-29D5-4966-9C31-E7A9BEB14BB7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Folder Name="Plate" ID="{B0A4FA92-3D5C-4F3D-9BE7-3D3A7474F036}" ShortID="140647848">
+							<ChildrenList>
+								<Sound Name="PlateDown" ID="{C911D87F-60CE-40CC-A949-E8C76454F23A}" ShortID="541633897">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFX" ID="{EEDCE58A-2188-449E-AEA1-E862A825F00E}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="PlateDown" ID="{D47DF605-4D54-4B27-91A3-50A6A2C08EAE}">
+											<Language>SFX</Language>
+											<AudioFile>PlateDown.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="966013406"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="PlateDown" ID="{D47DF605-4D54-4B27-91A3-50A6A2C08EAE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="PlateUp" ID="{48EDD34E-9098-4805-A708-9F8C9916B669}" ShortID="17688847">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFX" ID="{EEDCE58A-2188-449E-AEA1-E862A825F00E}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="PlateUp" ID="{83E6E3F5-AE2B-4B1B-99A1-15E9F121124F}">
+											<Language>SFX</Language>
+											<AudioFile>PlateUp.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="477141953"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="PlateUp" ID="{83E6E3F5-AE2B-4B1B-99A1-15E9F121124F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</PropertyContainer>
 				<PropertyContainer Name="UI_Mixer" ID="{E5D26748-B791-4CF1-8406-9D9F2035BE1F}" ShortID="32459655">

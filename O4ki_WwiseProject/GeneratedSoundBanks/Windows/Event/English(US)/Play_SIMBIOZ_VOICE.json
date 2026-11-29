@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{33D5610B-BBA3-4E1F-99E6-5EE3658B5FE7}",
     "Language": "English(US)",
-    "Hash": "{FCD6149B-80EA-07CC-FB39-537399AB5855}",
+    "Hash": "{B507DEFC-0487-C5EC-0355-F8FB288E18DE}",
     "ObjectPath": "Play_SIMBIOZ_VOICE",
     "ShortName": "Play_SIMBIOZ_VOICE",
     "Path": "Event/English(US)/Play_SIMBIOZ_VOICE.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{495BC9B3-ECEC-CF4E-F347-A9D6EF2F6F8F}"
+  "FileHash": "{2146611E-8E3D-FCCC-5199-F6123D0AE515}"
  }
 }

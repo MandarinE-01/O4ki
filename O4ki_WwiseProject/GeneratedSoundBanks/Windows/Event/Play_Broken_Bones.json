@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{022DAF06-FD17-4E78-9D5C-AD97B3278DDD}",
     "Language": "SFX",
-    "Hash": "{4265FA99-D646-AD70-EC5B-F1E1CCB25A5F}",
+    "Hash": "{3EC1AB7D-8E2B-88A0-9262-CEA15EF84456}",
     "ObjectPath": "Play_Broken_Bones",
     "ShortName": "Play_Broken_Bones",
     "Path": "Event/Play_Broken_Bones.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{9D464A38-D8E0-12F6-7C0D-1C62FDF8F445}"
+  "FileHash": "{BD8832FE-DFCE-5A43-8B1B-1BE3D09D0EC5}"
  }
 }

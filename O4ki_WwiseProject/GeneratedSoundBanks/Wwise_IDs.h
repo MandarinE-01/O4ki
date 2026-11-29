@@ -16,10 +16,14 @@ namespace AK
         static const AkUniqueID PLAY_ALARM = 603937113U;
         static const AkUniqueID PLAY_AMBIENT = 1562304622U;
         static const AkUniqueID PLAY_BROKEN_BONES = 408341197U;
+        static const AkUniqueID PLAY_BUTTON = 2099555730U;
+        static const AkUniqueID PLAY_DOOR = 2547633870U;
         static const AkUniqueID PLAY_JUMPDOWN = 3882297794U;
         static const AkUniqueID PLAY_JUMPUP = 1733390305U;
         static const AkUniqueID PLAY_MUSIC_BOX = 3405337073U;
         static const AkUniqueID PLAY_MUSIC_MAINMENU = 1566693136U;
+        static const AkUniqueID PLAY_PLATEDOWN = 784930498U;
+        static const AkUniqueID PLAY_PLATEUP = 2816759009U;
         static const AkUniqueID PLAY_SIMBIOZ_VOICE = 3429482700U;
         static const AkUniqueID PLAY_STEPS = 2600469463U;
         static const AkUniqueID PLAY_SYMBIOS = 3594432954U;

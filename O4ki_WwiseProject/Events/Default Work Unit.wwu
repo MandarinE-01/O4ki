@@ -231,6 +231,50 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_PlateDown" ID="{D8CFE285-23FD-4339-8C3A-2271F8B145F9}">
+					<ChildrenList>
+						<Action Name="" ID="{5A8564F7-51D4-48E3-A5AC-9FA951554894}" ShortID="366905893">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="PlateDown" ID="{C911D87F-60CE-40CC-A949-E8C76454F23A}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_PlateUp" ID="{EC5E0E32-68EA-4C45-A6D5-503CCC3F8C24}">
+					<ChildrenList>
+						<Action Name="" ID="{97017AB2-60ED-4C06-9653-A41188BBF1D3}" ShortID="306349692">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="PlateUp" ID="{48EDD34E-9098-4805-A708-9F8C9916B669}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Button" ID="{E5E0865A-BB70-47A4-A77E-8D2BC23A6B12}">
+					<ChildrenList>
+						<Action Name="" ID="{C49A011F-C6C6-4981-AA06-F6997A069022}" ShortID="899723590">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Button" ID="{AA6D3F89-FE89-44A6-B1B7-7192270A94A2}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Door" ID="{99214EF1-1A40-43F5-BCAD-BB1304160F6D}">
+					<ChildrenList>
+						<Action Name="" ID="{FF574D3F-E3E9-4AE7-AB97-1E66107FBB70}" ShortID="961781451">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Door" ID="{478478AB-E0CC-460E-B0BA-CBCD2D9B017F}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

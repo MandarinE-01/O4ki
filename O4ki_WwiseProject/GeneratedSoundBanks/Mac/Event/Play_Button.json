@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2099555730",
+    "Type": "Event",
+    "GUID": "{E5E0865A-BB70-47A4-A77E-8D2BC23A6B12}",
+    "Language": "SFX",
+    "Hash": "{B56B6803-088E-DB84-30E8-76AC36EF60F4}",
+    "ObjectPath": "Play_Button",
+    "ShortName": "Play_Button",
+    "Path": "Event/Play_Button.bnk",
+    "Media": [
+     {
+      "Id": "987920209",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Button.wav",
+      "Path": "Media/987920209.wem",
+      "CachePath": "C7/{C7025087-6E3A-C77F-812A-26BC0AF5094C}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2099555730",
+      "Name": "Play_Button",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Button",
+      "GUID": "{E5E0865A-BB70-47A4-A77E-8D2BC23A6B12}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.33628118",
+      "DurationMax": "0.33628118",
+      "MediaRefs": [
+       {
+        "Id": "987920209"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{4BACF6B9-ED25-919E-D067-8AF16E5D3831}"
+ }
+}

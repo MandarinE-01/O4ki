@@ -63,6 +63,7 @@ public class InteractionButton : MonoBehaviour, IInteractable
     private IEnumerator PressRoutine()
     {
         _animating = true;
+        SoundManager.Instance.PlayButton(gameObject);
 
         yield return MoveVisual(_pressedPos, pressAnimTime);
 

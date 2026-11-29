@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{9E00B9C0-14A9-4221-A939-26C3352FE6B3}",
     "Language": "SFX",
-    "Hash": "{25BEB3AE-FAD6-DC59-E8FB-576A3EE5509C}",
+    "Hash": "{3E07C9B6-8B3E-3BE0-A45F-0FE37C3B4A50}",
     "ObjectPath": "Play_Steps",
     "ShortName": "Play_Steps",
     "Path": "Event/Play_Steps.bnk",
@@ -139,6 +139,6 @@
     ]
    }
   ],
-  "FileHash": "{A074AC86-7A11-69D8-9A06-6DE14064E364}"
+  "FileHash": "{F23A0CD7-6D9B-5299-0C36-90767D28C1ED}"
  }
 }

@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "784930498",
+    "Type": "Event",
+    "GUID": "{D8CFE285-23FD-4339-8C3A-2271F8B145F9}",
+    "Language": "SFX",
+    "Hash": "{19276360-979E-680E-E54A-9F0CEEF9CB62}",
+    "ObjectPath": "Play_PlateDown",
+    "ShortName": "Play_PlateDown",
+    "Path": "Event/Play_PlateDown.bnk",
+    "Media": [
+     {
+      "Id": "966013406",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "PlateDown.wav",
+      "Path": "Media/966013406.wem",
+      "CachePath": "5C/{5C0ED3AF-5092-4734-D8BA-0D3A157A199E}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "784930498",
+      "Name": "Play_PlateDown",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_PlateDown",
+      "GUID": "{D8CFE285-23FD-4339-8C3A-2271F8B145F9}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.21424036",
+      "DurationMax": "0.21424036",
+      "MediaRefs": [
+       {
+        "Id": "966013406"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{407573FC-F1B2-846E-9EBF-AB1AD39B6327}"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2816759009",
+    "Type": "Event",
+    "GUID": "{EC5E0E32-68EA-4C45-A6D5-503CCC3F8C24}",
+    "Language": "SFX",
+    "Hash": "{D67D28CC-13C5-009E-00FC-1D8B11095D85}",
+    "ObjectPath": "Play_PlateUp",
+    "ShortName": "Play_PlateUp",
+    "Path": "Event/Play_PlateUp.bnk",
+    "Media": [
+     {
+      "Id": "477141953",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "PlateUp.wav",
+      "Path": "Media/477141953.wem",
+      "CachePath": "61/{6168F93C-0EBB-9F35-F0C1-EE0B3BF12B9E}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2816759009",
+      "Name": "Play_PlateUp",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_PlateUp",
+      "GUID": "{EC5E0E32-68EA-4C45-A6D5-503CCC3F8C24}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.21424036",
+      "DurationMax": "0.21424036",
+      "MediaRefs": [
+       {
+        "Id": "477141953"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{7B6A888A-5CAE-7AFF-B9B5-CD00B5DB998E}"
+ }
+}
