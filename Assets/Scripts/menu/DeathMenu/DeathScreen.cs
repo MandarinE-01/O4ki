@@ -57,12 +57,14 @@ public class DeathScreen : MonoBehaviour
 
     public void RestartGame()
     {
+        SoundManager.Instance.PlayUIButtonSound();
         Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void GoToMainMenu()
     {
+        SoundManager.Instance.PlayUIButtonSound();
         Time.timeScale = 1f;
         if (SceneLoader.Instance != null)
         {

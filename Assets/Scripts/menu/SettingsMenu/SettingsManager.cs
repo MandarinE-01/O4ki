@@ -15,7 +15,6 @@ public class SettingsManager : MonoBehaviour
     public float MusicVolume { get; private set; }
     public float SFXVolume { get; private set; }
     public float UIVolume { get; private set; }
-    public float Sensitivity { get; private set; }
 
     private void Awake()
     {
@@ -38,7 +37,6 @@ public class SettingsManager : MonoBehaviour
         MusicVolume = PlayerPrefs.GetFloat("MusicVolume", 100f);
         SFXVolume = PlayerPrefs.GetFloat("SFXVolume", 100f);
         UIVolume = PlayerPrefs.GetFloat("UIVolume", 100f);
-        Sensitivity = PlayerPrefs.GetFloat("Sensitivity", 1f);
         ApplySettings();
     }
 
@@ -67,12 +65,6 @@ public class SettingsManager : MonoBehaviour
         ApplySettings();
     }
 
-    public void SetSensitivity(float sensitivity)
-    {
-        Sensitivity = sensitivity;
-        PlayerPrefs.SetFloat("Sensitivity", sensitivity);
-    }
-
     private void ApplySettings()
     {
         // Применяем громкость через Wwise
@@ -82,10 +74,6 @@ public class SettingsManager : MonoBehaviour
             musicVolumeRTPC.SetGlobalValue(MusicVolume);
             SFXVolumeRTPC.SetGlobalValue(SFXVolume);
             UIVolumeRTPC.SetGlobalValue(UIVolume);
-            Debug.Log(masterVolumeRTPC.GetGlobalValue());
-            Debug.Log(musicVolumeRTPC.GetGlobalValue());
-            Debug.Log(SFXVolumeRTPC.GetGlobalValue());
-            Debug.Log(UIVolumeRTPC.GetGlobalValue());
         }
         else
         {

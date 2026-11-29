@@ -275,6 +275,36 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Pause_SFX_Speaker" ID="{564D80BC-7E62-4AF1-9C8F-C4977D00EDD0}">
+					<ChildrenList>
+						<Action Name="" ID="{509B8382-E88C-482D-A560-C4157CA27542}" ShortID="997926959">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="7"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Speaker" ID="{092A57AB-1351-45F6-9B46-E7493BA53220}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Resume_SFX_Speaker" ID="{6BF0467D-CB53-42A1-BE4E-F376B49597BA}">
+					<ChildrenList>
+						<Action Name="" ID="{48CEF1C5-F5BD-4333-BD9B-EC9331A0DF80}" ShortID="126152781">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="9"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Speaker" ID="{092A57AB-1351-45F6-9B46-E7493BA53220}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

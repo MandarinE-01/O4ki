@@ -12,9 +12,15 @@
 					<ChildrenList>
 						<Bus Name="SFX" ID="{EEDCE58A-2188-449E-AEA1-E862A825F00E}">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="BusVolume" Type="Real64">
 									<ValueList>
 										<Value>-7</Value>
+									</ValueList>
+								</Property>
+								<Property Name="CenterPercentage" Type="int32">
+									<ValueList>
+										<Value>18</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>

@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{D8CFE285-23FD-4339-8C3A-2271F8B145F9}",
     "Language": "SFX",
-    "Hash": "{19276360-979E-680E-E54A-9F0CEEF9CB62}",
+    "Hash": "{AAF9D378-8F51-614E-BF60-45F31C528328}",
     "ObjectPath": "Play_PlateDown",
     "ShortName": "Play_PlateDown",
     "Path": "Event/Play_PlateDown.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{E868351F-3466-48BA-DCD0-BF37469BC058}"
+  "FileHash": "{EE539E48-B3B9-9968-EDDC-9A63BEF744C1}"
  }
 }

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class CheckpointManager : MonoBehaviour
+public class CheckpointManager
 {
     public static bool HasCheckpoint { get; private set; }
     public static Vector3 SpawnPosition { get; private set; }

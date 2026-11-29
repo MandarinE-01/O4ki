@@ -13,6 +13,7 @@ namespace AK
 {
     namespace EVENTS
     {
+        static const AkUniqueID PAUSE_SFX_SPEAKER = 1233732339U;
         static const AkUniqueID PLAY_ALARM = 603937113U;
         static const AkUniqueID PLAY_AMBIENT = 1562304622U;
         static const AkUniqueID PLAY_BROKEN_BONES = 408341197U;
@@ -30,6 +31,7 @@ namespace AK
         static const AkUniqueID PLAY_SYMBIOS_SUCCEFUL = 2955961849U;
         static const AkUniqueID PLAY_UI_BUTTON = 43599987U;
         static const AkUniqueID PLAY_WIND = 1020223172U;
+        static const AkUniqueID RESUME_SFX_SPEAKER = 2583344502U;
         static const AkUniqueID STOP_AMBIENT = 3850878248U;
         static const AkUniqueID STOP_MUSIC_MAINMENU = 3152554426U;
         static const AkUniqueID STOP_SYMBIOS = 724807852U;

@@ -579,7 +579,7 @@
 						</RandomSequenceContainer>
 						<PropertyContainer Name="SFX_Speaker" ID="{67F29D03-CD7F-4ED6-AEA6-AF4DB95D481C}" ShortID="247644020">
 							<PropertyList>
-								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="OverrideEffect" Type="bool" Value="True"/>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 								<Property Name="OverridePositioning" Type="bool" Value="True"/>
@@ -833,6 +833,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="Button" ID="{AA6D3F89-FE89-44A6-B1B7-7192270A94A2}" ShortID="239411945">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
@@ -855,6 +862,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="Door" ID="{478478AB-E0CC-460E-B0BA-CBCD2D9B017F}" ShortID="14738446">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
@@ -879,6 +893,13 @@
 						<Folder Name="Plate" ID="{B0A4FA92-3D5C-4F3D-9BE7-3D3A7474F036}" ShortID="140647848">
 							<ChildrenList>
 								<Sound Name="PlateDown" ID="{C911D87F-60CE-40CC-A949-E8C76454F23A}" ShortID="541633897">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-4</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
@@ -901,6 +922,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="PlateUp" ID="{48EDD34E-9098-4805-A708-9F8C9916B669}" ShortID="17688847">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-4</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
@@ -925,6 +953,9 @@
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>
+					<PositioningInfo>
+						<Position Name="" ID="{3F61827C-469E-466C-B3CB-39740EC2577F}"/>
+					</PositioningInfo>
 				</PropertyContainer>
 				<PropertyContainer Name="UI_Mixer" ID="{E5D26748-B791-4CF1-8406-9D9F2035BE1F}" ShortID="32459655">
 					<ReferenceList>

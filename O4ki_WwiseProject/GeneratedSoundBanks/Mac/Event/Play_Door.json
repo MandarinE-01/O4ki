@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{99214EF1-1A40-43F5-BCAD-BB1304160F6D}",
     "Language": "SFX",
-    "Hash": "{4670F0B6-7605-3F85-2CC8-8D47BD4622BE}",
+    "Hash": "{9162CDD8-3C06-D9C3-EB82-CB3AED401A81}",
     "ObjectPath": "Play_Door",
     "ShortName": "Play_Door",
     "Path": "Event/Play_Door.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{B6AD9A4B-68B3-6EAC-D521-29E54685E476}"
+  "FileHash": "{11C0BFDD-F12D-B363-85D0-ACAC80365881}"
  }
 }

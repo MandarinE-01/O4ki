@@ -10,7 +10,6 @@ public class SettingsUI : MonoBehaviour
     public Slider MusicVolumeSlider;
     public Slider SFXVolumeSlider;
     public Slider UIVolumeSlider;
-    public Slider sensitivitySlider;
 
     void Start()
     {
@@ -20,7 +19,6 @@ public class SettingsUI : MonoBehaviour
             MusicVolumeSlider.value = SettingsManager.Instance.MasterVolume;
             SFXVolumeSlider.value = SettingsManager.Instance.MasterVolume;
             UIVolumeSlider.value = SettingsManager.Instance.MasterVolume;
-            sensitivitySlider.value = SettingsManager.Instance.Sensitivity;
         }
 
         // Подписываем ползунки на изменение значений
@@ -28,7 +26,6 @@ public class SettingsUI : MonoBehaviour
         MusicVolumeSlider.onValueChanged.AddListener(OnMusicVolumeSliderChanged);
         SFXVolumeSlider.onValueChanged.AddListener(OnSFXVolumeSliderChanged);
         UIVolumeSlider.onValueChanged.AddListener(OnUIVolumeSliderChanged);
-        sensitivitySlider.onValueChanged.AddListener(OnSensitivityChanged);
     }
 
 
@@ -58,14 +55,6 @@ public class SettingsUI : MonoBehaviour
         if (SettingsManager.Instance != null)
         {
             SettingsManager.Instance.SetUIVolume(newValue);
-        }
-    }
-
-    private void OnSensitivityChanged(float value)
-    {
-        if (SettingsManager.Instance != null)
-        {
-            SettingsManager.Instance.SetSensitivity(value);
         }
     }
 

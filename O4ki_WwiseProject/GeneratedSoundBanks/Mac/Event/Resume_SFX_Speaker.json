@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2583344502",
+    "Type": "Event",
+    "GUID": "{6BF0467D-CB53-42A1-BE4E-F376B49597BA}",
+    "Language": "SFX",
+    "Hash": "{B1FA39F3-9EEA-9782-E004-4BFE5377E84E}",
+    "ObjectPath": "Resume_SFX_Speaker",
+    "ShortName": "Resume_SFX_Speaker",
+    "Path": "Event/Resume_SFX_Speaker.bnk",
+    "Events": [
+     {
+      "Id": "2583344502",
+      "Name": "Resume_SFX_Speaker",
+      "ObjectPath": "\\Events\\Default Work Unit\\Resume_SFX_Speaker",
+      "GUID": "{6BF0467D-CB53-42A1-BE4E-F376B49597BA}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{0D2E1AE8-9C1C-0EF3-31BD-825DD6EA3C6D}"
+ }
+}

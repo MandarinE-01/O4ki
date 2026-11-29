@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{E5E0865A-BB70-47A4-A77E-8D2BC23A6B12}",
     "Language": "SFX",
-    "Hash": "{B56B6803-088E-DB84-30E8-76AC36EF60F4}",
+    "Hash": "{202C7186-3613-7DED-8963-4C24DBD67889}",
     "ObjectPath": "Play_Button",
     "ShortName": "Play_Button",
     "Path": "Event/Play_Button.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{4BACF6B9-ED25-919E-D067-8AF16E5D3831}"
+  "FileHash": "{A03E6D20-B433-0454-15F7-5B78686C54FD}"
  }
 }

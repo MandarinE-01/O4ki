@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{EC5E0E32-68EA-4C45-A6D5-503CCC3F8C24}",
     "Language": "SFX",
-    "Hash": "{D67D28CC-13C5-009E-00FC-1D8B11095D85}",
+    "Hash": "{FDDA3837-5D33-14B7-4519-2B2CD407D142}",
     "ObjectPath": "Play_PlateUp",
     "ShortName": "Play_PlateUp",
     "Path": "Event/Play_PlateUp.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{7B6A888A-5CAE-7AFF-B9B5-CD00B5DB998E}"
+  "FileHash": "{0DB29464-0377-5601-22BE-2BC4E2235E5E}"
  }
 }

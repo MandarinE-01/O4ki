@@ -29,6 +29,7 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private float slowFallDistance = 0.5f;
     [SerializeField] private float slowDuration = 1f;
     [SerializeField, Range(0f, 1f)] private float slowFactor = 0.3f;
+    [SerializeField] private GameObject cutscene;
 
     bool _wasGrounded = false;
     float _landingLockTimer = 0f;
@@ -73,8 +74,10 @@ public class MovementScript : MonoBehaviour
 
         _airPeakY = transform.position.y;
 
+        Debug.Log(CheckpointManager.HasCheckpoint);
         if (CheckpointManager.HasCheckpoint)
         {
+            cutscene.SetActive(false);
             TeleportPlayer(CheckpointManager.SpawnPosition, CheckpointManager.SpawnRotation);
         }
 

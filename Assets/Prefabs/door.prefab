@@ -102,8 +102,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6478536213147159724, guid: 05ce504b18054464e9a8c46ddd9aa18e, type: 3}
-  - {fileID: -3846018093981099296, guid: 05ce504b18054464e9a8c46ddd9aa18e, type: 3}
+  - {fileID: 2100000, guid: 1974859631035c742ab2ac3c7fe9fb5f, type: 2}
+  - {fileID: 2100000, guid: 1974859631035c742ab2ac3c7fe9fb5f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -142,6 +142,8 @@ MonoBehaviour:
   doorTransform: {fileID: 7975462558974682162}
   openOffset: {x: -0.9, y: 0, z: 0}
   moveTime: 1
+  autoClose: 0
+  timeToAutoClose: 1
 --- !u!65 &8899541166796365770
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -231,8 +233,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6478536213147159724, guid: 05ce504b18054464e9a8c46ddd9aa18e, type: 3}
-  - {fileID: -3846018093981099296, guid: 05ce504b18054464e9a8c46ddd9aa18e, type: 3}
+  - {fileID: 2100000, guid: 1974859631035c742ab2ac3c7fe9fb5f, type: 2}
+  - {fileID: 2100000, guid: 1974859631035c742ab2ac3c7fe9fb5f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -271,6 +273,8 @@ MonoBehaviour:
   doorTransform: {fileID: 5686071030298812395}
   openOffset: {x: 0.9, y: 0, z: 0}
   moveTime: 1
+  autoClose: 0
+  timeToAutoClose: 1
 --- !u!65 &2965783448611408753
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -359,7 +363,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6478536213147159724, guid: 05ce504b18054464e9a8c46ddd9aa18e, type: 3}
+  - {fileID: 2100000, guid: 1974859631035c742ab2ac3c7fe9fb5f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

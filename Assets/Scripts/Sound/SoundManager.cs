@@ -26,7 +26,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AK.Wwise.Event _ambientStopEvent;
 
     [Header("UI")]
-    [SerializeField] private AK.Wwise.Event _uiButton; 
+    [SerializeField] private AK.Wwise.Event _uiButton;
 
     [Header("Wind")]
     [SerializeField] private AK.Wwise.Event _windPlayEvent;
@@ -38,6 +38,10 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AK.Wwise.Event _doorPlay;
     [SerializeField] private AK.Wwise.Event _plateUpPlay;
     [SerializeField] private AK.Wwise.Event _plateDownPlay;
+
+    [Header("Timeline")]
+    [SerializeField] private AK.Wwise.Event _timelinePause;
+    [SerializeField] private AK.Wwise.Event _timelineResume;
 
     void Awake()
     {
@@ -141,5 +145,14 @@ public class SoundManager : MonoBehaviour
     {
         _fallSpeedRtpc.SetGlobalValue(speed);
         Debug.Log(_fallSpeedRtpc.GetGlobalValue());
+    }
+
+    public void TimelineStop()
+    {
+        _timelinePause.Post(gameObject);
+    }
+    public void TimelineResume()
+    {
+        _timelineResume.Post(gameObject);
     }
 }

@@ -21,7 +21,7 @@ MonoBehaviour:
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0.25
+    m_Value: 0.289
   smoothness:
     m_OverrideState: 1
     m_Value: 1
@@ -46,13 +46,13 @@ MonoBehaviour:
     m_Value: 1
   threshold:
     m_OverrideState: 1
-    m_Value: 0.6
+    m_Value: 0.97
   intensity:
     m_OverrideState: 1
-    m_Value: 1.1
+    m_Value: 0.79
   scatter:
     m_OverrideState: 1
-    m_Value: 0.316
+    m_Value: 0.13
   clamp:
     m_OverrideState: 1
     m_Value: 65472
@@ -111,13 +111,13 @@ MonoBehaviour:
   active: 1
   lift:
     m_OverrideState: 1
-    m_Value: {x: 0.9924815, y: 0.9849619, z: 1, w: -0.005550703}
+    m_Value: {x: 0.9924815, y: 0.9849619, z: 1, w: -0.005550702}
   gamma:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 1, z: 1, w: 0.10344828}
+    m_Value: {x: 1, y: 1, z: 1, w: 0.17507723}
   gain:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 1, z: 1, w: 0.23911259}
+    m_Value: {x: 1, y: 1, z: 1, w: 0.21627194}
 --- !u!114 &704068990903959746
 MonoBehaviour:
   m_ObjectHideFlags: 3
