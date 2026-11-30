@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3405337073",
+    "Type": "Event",
+    "GUID": "{2AA86C10-4674-42D2-A469-331556930DD8}",
+    "Language": "SFX",
+    "Hash": "{326A81A5-27FC-D045-B9B3-03F70E987AF6}",
+    "ObjectPath": "Play_Music_Box",
+    "ShortName": "Play_Music_Box",
+    "Path": "Event/Play_Music_Box.bnk",
+    "Media": [
+     {
+      "Id": "807904853",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Music Box.wav",
+      "Path": "Media/807904853.wem",
+      "CachePath": "AF/{AF75D01B-106C-3820-6124-F9CC0A4604F9}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3405337073",
+      "Name": "Play_Music_Box",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Music_Box",
+      "GUID": "{2AA86C10-4674-42D2-A469-331556930DD8}",
+      "DurationType": "OneShot",
+      "DurationMin": "26.5",
+      "DurationMax": "26.5",
+      "MediaRefs": [
+       {
+        "Id": "807904853"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{809C8A3A-7A14-3FF6-57A5-073CE125A5C3}"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3173136834",
+    "Type": "Event",
+    "GUID": "{A6A2B1C4-3684-4EC4-9F37-ACDA3FCD6C08}",
+    "Language": "SFX",
+    "Hash": "{FC5012B1-4C20-B305-CB56-2DFAB2B34985}",
+    "ObjectPath": "Stop_Wind",
+    "ShortName": "Stop_Wind",
+    "Path": "Event/Stop_Wind.bnk",
+    "Events": [
+     {
+      "Id": "3173136834",
+      "Name": "Stop_Wind",
+      "ObjectPath": "\\Events\\Default Work Unit\\Wind\\Stop_Wind",
+      "GUID": "{A6A2B1C4-3684-4EC4-9F37-ACDA3FCD6C08}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{4AC79DB3-B06B-219E-BC3D-6605306CF124}"
+ }
+}

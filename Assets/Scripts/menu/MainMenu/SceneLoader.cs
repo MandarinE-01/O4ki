@@ -28,6 +28,11 @@ public class SceneLoader : MonoBehaviour
     // Метод для запуска загрузки
     public void LoadScene(string sceneName)
     {
+        if(SoundManager.Instance != null)
+        {
+            SoundManager.Instance.StopAmbient();
+            SoundManager.Instance.StopMenuMusic();
+        }
         StartCoroutine(FadeAndLoad(sceneName));
     }
 

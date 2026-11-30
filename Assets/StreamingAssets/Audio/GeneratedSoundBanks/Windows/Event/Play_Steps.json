@@ -1,0 +1,144 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2600469463",
+    "Type": "Event",
+    "GUID": "{9E00B9C0-14A9-4221-A939-26C3352FE6B3}",
+    "Language": "SFX",
+    "Hash": "{3E07C9B6-8B3E-3BE0-A45F-0FE37C3B4A50}",
+    "ObjectPath": "Play_Steps",
+    "ShortName": "Play_Steps",
+    "Path": "Event/Play_Steps.bnk",
+    "Media": [
+     {
+      "Id": "107779962",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_05.wav",
+      "Path": "Media/107779962.wem",
+      "CachePath": "62/{62225EDE-5B99-BC8A-F7B6-B8A4491CE357}.wem"
+     },
+     {
+      "Id": "154479209",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_08.wav",
+      "Path": "Media/154479209.wem",
+      "CachePath": "46/{465A4EA3-C56D-FC68-611D-AA9F50B4616C}.wem"
+     },
+     {
+      "Id": "189730377",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_04.wav",
+      "Path": "Media/189730377.wem",
+      "CachePath": "41/{411BAC39-9D70-786C-E4A2-2AE87505C815}.wem"
+     },
+     {
+      "Id": "250841191",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_09.wav",
+      "Path": "Media/250841191.wem",
+      "CachePath": "20/{20C181B7-36EF-0B5A-0D52-73DB2063C0B2}.wem"
+     },
+     {
+      "Id": "298630324",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_06.wav",
+      "Path": "Media/298630324.wem",
+      "CachePath": "52/{529130DE-BB19-A3E9-D909-B5DEA2224295}.wem"
+     },
+     {
+      "Id": "332582034",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_07.wav",
+      "Path": "Media/332582034.wem",
+      "CachePath": "C5/{C5705885-0217-0359-433C-D0AF4DD4B8D7}.wem"
+     },
+     {
+      "Id": "437067103",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_02.wav",
+      "Path": "Media/437067103.wem",
+      "CachePath": "94/{94148478-9997-9BD4-E007-CBDAB8199B09}.wem"
+     },
+     {
+      "Id": "606021926",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_01.wav",
+      "Path": "Media/606021926.wem",
+      "CachePath": "E8/{E82F4EBD-2209-31E7-7471-9FE6E2433447}.wem"
+     },
+     {
+      "Id": "780637396",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "RockStep_03.wav",
+      "Path": "Media/780637396.wem",
+      "CachePath": "A7/{A7E34B8D-934B-C9C3-62FC-6691FBF3907E}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2600469463",
+      "Name": "Play_Steps",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Steps",
+      "GUID": "{9E00B9C0-14A9-4221-A939-26C3352FE6B3}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.31073126",
+      "DurationMax": "0.5523494",
+      "MediaRefs": [
+       {
+        "Id": "107779962"
+       },
+       {
+        "Id": "154479209"
+       },
+       {
+        "Id": "189730377"
+       },
+       {
+        "Id": "250841191"
+       },
+       {
+        "Id": "298630324"
+       },
+       {
+        "Id": "332582034"
+       },
+       {
+        "Id": "437067103"
+       },
+       {
+        "Id": "606021926"
+       },
+       {
+        "Id": "780637396"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{F23A0CD7-6D9B-5299-0C36-90767D28C1ED}"
+ }
+}

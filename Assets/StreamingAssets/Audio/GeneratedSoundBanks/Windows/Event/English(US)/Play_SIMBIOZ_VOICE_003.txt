@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2898761018	Play_SIMBIOZ_VOICE_003			\Default Work Unit\SIMBIOZ VOICES\Play_SIMBIOZ_VOICE_003	
+

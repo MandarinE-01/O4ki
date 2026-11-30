@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "603937113",
+    "Type": "Event",
+    "GUID": "{3476D43D-4BD0-4DA0-B29F-3CEA28F0A49A}",
+    "Language": "SFX",
+    "Hash": "{73BBAD67-ADA3-F34B-CAEC-13D6CAE9A1F5}",
+    "ObjectPath": "Play_ALARM",
+    "ShortName": "Play_ALARM",
+    "Path": "Event/Play_ALARM.bnk",
+    "Media": [
+     {
+      "Id": "614081959",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "ALARM.wav",
+      "Path": "Media/614081959.wem",
+      "CachePath": "F1/{F1B7F102-3D56-2364-E05B-1426E4BD1747}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "603937113",
+      "Name": "Play_ALARM",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_ALARM",
+      "GUID": "{3476D43D-4BD0-4DA0-B29F-3CEA28F0A49A}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.0001874",
+      "DurationMax": "3.0001874",
+      "MediaRefs": [
+       {
+        "Id": "614081959"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{26093B1C-B257-E23D-2960-C942664CC622}"
+ }
+}
