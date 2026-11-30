@@ -43,6 +43,15 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AK.Wwise.Event _timelinePause;
     [SerializeField] private AK.Wwise.Event _timelineResume;
 
+    [Header("Male Voice")]
+    [SerializeField] private AK.Wwise.Event _voice001;
+    [SerializeField] private AK.Wwise.Event _voice002;
+    [SerializeField] private AK.Wwise.Event _voice003;
+    [SerializeField] private AK.Wwise.Event _voice004;
+    [SerializeField] private AK.Wwise.Event _voice005;
+    [SerializeField] private AK.Wwise.Event _voice006;
+    [SerializeField] private AK.Wwise.Event _voice007;
+
     void Awake()
     {
         if (Instance != null)
@@ -144,7 +153,6 @@ public class SoundManager : MonoBehaviour
     public void SetFallSpeed(float speed)
     {
         _fallSpeedRtpc.SetGlobalValue(speed);
-        Debug.Log(_fallSpeedRtpc.GetGlobalValue());
     }
 
     public void TimelineStop()

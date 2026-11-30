@@ -7,4 +7,9 @@ public class StartGame : MonoBehaviour
         if(SoundManager.Instance != null)
             SoundManager.Instance.PlayAmbient();
     }
+
+    public void End()
+    {
+        SceneLoader.Instance.LoadScene("MainMenu");
+    }
 }
