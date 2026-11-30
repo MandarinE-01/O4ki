@@ -27,8 +27,11 @@ public class PauseMenu : MonoBehaviour
 
     public void ResumeGame()
     {
-        SoundManager.Instance.PlayUIButtonSound();
-        SoundManager.Instance.TimelineResume();
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayUIButtonSound();
+            SoundManager.Instance.TimelineResume();
+        }
         pauseMenuPanel.SetActive(false);
         if (settingsPanel != null) settingsPanel.SetActive(false); // Закрываем настройки при продолжении
         Time.timeScale = 1f;
@@ -40,8 +43,12 @@ public class PauseMenu : MonoBehaviour
 
     void PauseGame()
     {
-        SoundManager.Instance.PlayUIButtonSound();
+        if (SoundManager.Instance != null)
+        { 
+            SoundManager.Instance.PlayUIButtonSound();
         SoundManager.Instance.TimelineStop();
+        }
+       
         pauseMenuPanel.SetActive(true);
         Time.timeScale = 0f;
         isPaused = true;
@@ -52,7 +59,8 @@ public class PauseMenu : MonoBehaviour
 
     public void OpenSettings()
     {
-        SoundManager.Instance.PlayUIButtonSound();
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.PlayUIButtonSound();
         // Включаем панель настроек, если она привязана
         if (settingsPanel != null)
         {
@@ -66,7 +74,8 @@ public class PauseMenu : MonoBehaviour
 
     public void LoadMainMenu()
     {
-        SoundManager.Instance.PlayUIButtonSound();
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.PlayUIButtonSound();
         Time.timeScale = 1f;
         if (SceneLoader.Instance != null)
         {
