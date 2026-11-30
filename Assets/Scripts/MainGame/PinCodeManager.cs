@@ -11,10 +11,23 @@ public class PinCodeManager : MonoBehaviour
     public UnityEvent onSuccess; // Когда код введен верно
     public UnityEvent onFail; // Когда нажали не ту кнопку
     public UnityEvent<int> onButtonPressed; // Передает ID нажатой кнопки (для звуков)
+    [SerializeField] string puzzleID;
 
     private int _currentIndex = 0;
     private bool _isSolved = false;
 
+    private void Start()
+    {
+        if (!string.IsNullOrEmpty(puzzleID))
+        {
+            if (PlayerPrefs.GetInt("Puzzle_" + puzzleID, 0) == 1)
+            {
+                _isSolved = true;
+                // Сразу вызываем успех, чтобы дверь открылась при загрузке
+                onSuccess?.Invoke();
+            }
+        }
+    }
     public void PressButton(int buttonId)
     {
         if (_isSolved) return; // Если уже разгадали, кнопки не работают
@@ -30,6 +43,12 @@ public class PinCodeManager : MonoBehaviour
             {
                 _isSolved = true;
                 onSuccess?.Invoke();
+                if (!string.IsNullOrEmpty(puzzleID))
+                {
+                    PlayerPrefs.SetInt("Puzzle_" + puzzleID, 1);
+                    PlayerPrefs.Save();
+                }
+
                 Debug.Log("Пин-код верный! Событие активировано.");
             }
         }
