@@ -43,9 +43,7 @@ public class FallingPlatform : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        Debug.Log(44);
         if (!other.CompareTag("Player")) return;
-        Debug.Log(123);
         _playerInZone = true;
         if (!_isCycling) StartCoroutine(FallCycle());
     }
@@ -58,7 +56,6 @@ public class FallingPlatform : MonoBehaviour
 
     private IEnumerator FallCycle()
     {
-        Debug.Log(55);
         _isCycling = true;
 
         if (shakeTime > 0f)
