@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e3cdb6893bf8654eb86d705f314706d, type: 3}
   m_Name: D9CE508C-4F10-41E7-96B9-F7CD5FFB7BED
   m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
-  objectName: Play_SIMBIOZ_VOICE_007
-  id: 2898761022
+  objectName: Play_SIMBIOZ_VOICE_END
+  id: 1699099554
   guid: D9CE508C-4F10-41E7-96B9-F7CD5FFB7BED
-  IsInUserDefinedSoundBank: 1
+  IsInUserDefinedSoundBank: 0

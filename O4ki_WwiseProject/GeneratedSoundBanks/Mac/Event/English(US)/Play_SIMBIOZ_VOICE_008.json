@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2898761009",
+    "Type": "Event",
+    "GUID": "{B8E04ABC-2348-4B08-A76A-AE279A7156BC}",
+    "Language": "English(US)",
+    "Hash": "{AB61B200-32E9-4DA3-E675-7DEA3D35DC03}",
+    "ObjectPath": "Play_SIMBIOZ_VOICE_008",
+    "ShortName": "Play_SIMBIOZ_VOICE_008",
+    "Path": "Event/English(US)/Play_SIMBIOZ_VOICE_008.bnk",
+    "Media": [
+     {
+      "Id": "467825060",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SIMBIOZ_VOICE-008.wav",
+      "Path": "Media/English(US)/467825060.wem",
+      "CachePath": "6C/{6CE86967-CE0D-D23C-E182-37399BD0CB08}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2898761009",
+      "Name": "Play_SIMBIOZ_VOICE_008",
+      "ObjectPath": "\\Events\\Default Work Unit\\SIMBIOZ VOICES\\Play_SIMBIOZ_VOICE_008",
+      "GUID": "{B8E04ABC-2348-4B08-A76A-AE279A7156BC}",
+      "DurationType": "OneShot",
+      "DurationMin": "10.428437",
+      "DurationMax": "10.428437",
+      "MediaRefs": [
+       {
+        "Id": "467825060"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{7E0CF357-A2E9-CE7F-0B8C-E7FC3820F0AF}"
+ }
+}

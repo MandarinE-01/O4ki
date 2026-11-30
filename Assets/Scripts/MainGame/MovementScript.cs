@@ -319,7 +319,10 @@ public class MovementScript : MonoBehaviour
 
         OnDie?.Invoke();
         if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.StopWind(gameObject);
             SoundManager.Instance.PlayDie(gameObject);
+        }
         if (PlayerAnimController != null) PlayerAnimController.TriggerDeath();
     }
 

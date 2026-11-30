@@ -29,7 +29,7 @@
      {
       "Id": "2816759009",
       "Name": "Play_PlateUp",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_PlateUp",
+      "ObjectPath": "\\Events\\Default Work Unit\\Plate\\Play_PlateUp",
       "GUID": "{EC5E0E32-68EA-4C45-A6D5-503CCC3F8C24}",
       "DurationType": "OneShot",
       "DurationMin": "0.21424036",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{53CB3D1E-9973-2DB7-B236-87A9CDC093C9}"
+  "FileHash": "{70588795-D871-34FA-4E44-2587DBF86756}"
  }
 }

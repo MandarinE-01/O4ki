@@ -29,7 +29,7 @@
      {
       "Id": "784930498",
       "Name": "Play_PlateDown",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_PlateDown",
+      "ObjectPath": "\\Events\\Default Work Unit\\Plate\\Play_PlateDown",
       "GUID": "{D8CFE285-23FD-4339-8C3A-2271F8B145F9}",
       "DurationType": "OneShot",
       "DurationMin": "0.21424036",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{4455181D-464E-76D3-F9F4-73881535C628}"
+  "FileHash": "{546E9BB6-B5B9-7A38-16F4-37616D8E79BD}"
  }
 }

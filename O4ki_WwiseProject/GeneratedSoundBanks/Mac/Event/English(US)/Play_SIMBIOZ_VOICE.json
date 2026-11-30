@@ -29,7 +29,7 @@
      {
       "Id": "3429482700",
       "Name": "Play_SIMBIOZ_VOICE",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SIMBIOZ_VOICE",
+      "ObjectPath": "\\Events\\Default Work Unit\\SIMBIOZ VOICES\\Play_SIMBIOZ_VOICE",
       "GUID": "{33D5610B-BBA3-4E1F-99E6-5EE3658B5FE7}",
       "DurationType": "OneShot",
       "DurationMin": "64.032135",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{4BFCE70D-BC96-A084-B6C9-C8B30D418CF3}"
+  "FileHash": "{4A8064D7-05AC-02E7-9D3C-966C6718840A}"
  }
 }

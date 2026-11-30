@@ -620,31 +620,6 @@
 										<ActiveSource Name="Music Box" ID="{2BF75DB0-E532-4897-B751-3D3AE14007CB}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="SIMBIOZ_VOICE" ID="{750990D6-2357-4D24-9108-D19233428CE8}" ShortID="236080790">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE" ID="{202137BE-6BD4-46CD-BE5B-91C4C7A811E8}">
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="292585391"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE" ID="{202137BE-6BD4-46CD-BE5B-91C4C7A811E8}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
 								<Sound Name="ALARM" ID="{2F254950-CD27-4643-85FD-B169544CE5D3}" ShortID="65822075">
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -667,186 +642,291 @@
 										<ActiveSource Name="ALARM" ID="{BCDD50C7-52BD-4518-9C1E-5089599B91E7}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="SIMBIOZ_VOICE-001" ID="{9FF7E2EC-041D-4F31-9128-5616CCFA445E}" ShortID="713743930">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
+								<Folder Name="SIMBIOZ VOICES" ID="{2FF5E83E-C47D-485C-9CF9-7C55DF13F057}" ShortID="491763769">
 									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE-001" ID="{BA9E5AF5-AF3B-496A-8BF3-D92150566738}">
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE-001.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="274203561"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE-001" ID="{BA9E5AF5-AF3B-496A-8BF3-D92150566738}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="SIMBIOZ_VOICE-002" ID="{0DD7BDC4-FD0B-47C0-8E40-1E43CF458AB6}" ShortID="683940021">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE-002" ID="{AB04212A-FD76-41C4-A917-D6CE4BAE6AAC}">
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE-002.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="727179689"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE-002" ID="{AB04212A-FD76-41C4-A917-D6CE4BAE6AAC}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="SIMBIOZ_VOICE-003" ID="{7BE4F0D7-BB63-4869-94F6-F7C03167F8CC}" ShortID="418165020">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE-003" ID="{CBAD27D7-E997-4FC6-845E-337C665A33D9}">
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE-003.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="363154778"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE-003" ID="{CBAD27D7-E997-4FC6-845E-337C665A33D9}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="SIMBIOZ_VOICE-004" ID="{3B845B01-033D-4B74-92EA-FD7AE1ED3CAA}" ShortID="108715641">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE-004" ID="{018E03F3-458B-419C-A825-1BC7AE3F59E4}">
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE-004.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="938278769"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE-004" ID="{018E03F3-458B-419C-A825-1BC7AE3F59E4}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="SIMBIOZ_VOICE-005" ID="{60ADFBA9-C2E3-4FD6-B881-61790CB039FE}" ShortID="458986608">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE-005" ID="{810D0DAD-ECC3-4EE6-88C6-AE041516754D}">
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE-005.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="568380153"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE-005" ID="{810D0DAD-ECC3-4EE6-88C6-AE041516754D}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="SIMBIOZ_VOICE-006" ID="{4186568D-DB56-4D86-99E1-3F1DE86AF375}" ShortID="354109860">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE-006" ID="{B1D353CB-A4AD-476A-8AA6-4506240D418C}">
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE-006.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="636397793"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE-006" ID="{B1D353CB-A4AD-476A-8AA6-4506240D418C}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="SIMBIOZ_VOICE-007" ID="{942E6E24-0D24-421A-BB7A-7A887D7A2304}" ShortID="526379364">
-									<PropertyList>
-										<Property Name="IsVoice" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="SIMBIOZ_VOICE-007" ID="{3C30E154-60D1-431E-8517-A049E3972D8B}">
+										<Sound Name="SIMBIOZ_VOICE" ID="{750990D6-2357-4D24-9108-D19233428CE8}" ShortID="236080790">
 											<PropertyList>
-												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimBegin" Type="Real64" Value="0.78"/>
-												<Property Name="TrimEnd" Type="Real64" Value="17.66752"/>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
 											</PropertyList>
-											<Language>English(US)</Language>
-											<AudioFile>SIMBIOZ_VOICE-007.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="220839335"/>
-											</MediaIDList>
-										</AudioFileSource>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="SFX_Speaker" ID="{092A57AB-1351-45F6-9B46-E7493BA53220}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE" ID="{202137BE-6BD4-46CD-BE5B-91C4C7A811E8}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="292585391"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE" ID="{202137BE-6BD4-46CD-BE5B-91C4C7A811E8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-001" ID="{EC3601E9-1545-47C3-80D2-06CA9EDB251E}" ShortID="35041288">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-001" ID="{C9490F0B-56DF-40D7-9751-EC1A837310CD}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-001.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="274203561"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-001" ID="{C9490F0B-56DF-40D7-9751-EC1A837310CD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-002" ID="{306E9ED5-6C02-4622-AD6A-487B18AF0738}" ShortID="1030310350">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-002" ID="{C43451C2-16C5-4072-BED6-C43957D2D5F0}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-002.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="727179689"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-002" ID="{C43451C2-16C5-4072-BED6-C43957D2D5F0}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-004" ID="{C8E82FC2-F313-4F3E-BBDC-740AE08D8102}" ShortID="805312058">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-004" ID="{C35937E4-A113-4E24-AFB7-38ACAB8BA10B}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-004.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="938278769"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-004" ID="{C35937E4-A113-4E24-AFB7-38ACAB8BA10B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-005" ID="{0C5874FC-EC1A-4B92-962F-124068C8911C}" ShortID="532945897">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-005" ID="{599AC722-7DC8-4911-B2AF-5F2F8089440A}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-005.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="568380153"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-005" ID="{599AC722-7DC8-4911-B2AF-5F2F8089440A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-006" ID="{9F7631F1-9FE1-43B9-AFD1-DC72232BCAA8}" ShortID="738127581">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-006" ID="{4AF44313-8CAE-433A-834A-220A83691CAE}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-006.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="636397793"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-006" ID="{4AF44313-8CAE-433A-834A-220A83691CAE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-007" ID="{36AFF927-B574-40DF-86ED-C45A853D8B6C}" ShortID="1035921853">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-007" ID="{8E4EAE6C-6BD9-44CC-B858-79E265B8B55D}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-007.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="220839335"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-007" ID="{8E4EAE6C-6BD9-44CC-B858-79E265B8B55D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-008" ID="{7A5C079D-F4D5-4CD6-81F1-E9EDBC3DBF5D}" ShortID="950379198">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-008" ID="{1086BF79-F532-417F-87A8-CDC4359243A2}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0.91018"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.91018"/>
+													</PropertyList>
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-008.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="467825060"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-008" ID="{1086BF79-F532-417F-87A8-CDC4359243A2}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-009" ID="{C29A925F-641F-4E79-A293-C42B2F9E3463}" ShortID="979355280">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-009" ID="{FBF3027A-B658-44FC-97F2-90A822A4C9CE}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-009.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="319672073"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-009" ID="{FBF3027A-B658-44FC-97F2-90A822A4C9CE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-010" ID="{37EDCCA7-75F5-480E-A17F-696DEEDDF8D4}" ShortID="778421078">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-010" ID="{A7C43161-6808-41DD-BB4B-E612B04B61FE}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-010.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="938395876"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-010" ID="{A7C43161-6808-41DD-BB4B-E612B04B61FE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SIMBIOZ_VOICE-011" ID="{F44E53C5-5CFA-4647-B336-AFD8C0A663A9}" ShortID="970149142">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SIMBIOZ_VOICE-011" ID="{B7B0CC03-6336-49C8-97DB-B1219C960F0E}">
+													<Language>English(US)</Language>
+													<AudioFile>SIMBIOZ_VOICE-011.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="38008183"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="SIMBIOZ_VOICE-011" ID="{B7B0CC03-6336-49C8-97DB-B1219C960F0E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
 									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="SIMBIOZ_VOICE-007" ID="{3C30E154-60D1-431E-8517-A049E3972D8B}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
+								</Folder>
 							</ChildrenList>
 						</PropertyContainer>
 						<Sound Name="Wind" ID="{23A60F3B-E9A4-4B90-B1AB-ABBCE92C8E0C}" ShortID="46482834">

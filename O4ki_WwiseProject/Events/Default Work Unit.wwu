@@ -220,39 +220,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_SIMBIOZ_VOICE" ID="{33D5610B-BBA3-4E1F-99E6-5EE3658B5FE7}">
-					<ChildrenList>
-						<Action Name="" ID="{8F9CC800-688D-4ADE-8AF9-1CB95B8385F8}" ShortID="646964536">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SIMBIOZ_VOICE" ID="{750990D6-2357-4D24-9108-D19233428CE8}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_PlateDown" ID="{D8CFE285-23FD-4339-8C3A-2271F8B145F9}">
-					<ChildrenList>
-						<Action Name="" ID="{5A8564F7-51D4-48E3-A5AC-9FA951554894}" ShortID="366905893">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="PlateDown" ID="{C911D87F-60CE-40CC-A949-E8C76454F23A}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_PlateUp" ID="{EC5E0E32-68EA-4C45-A6D5-503CCC3F8C24}">
-					<ChildrenList>
-						<Action Name="" ID="{97017AB2-60ED-4C06-9653-A41188BBF1D3}" ShortID="306349692">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="PlateUp" ID="{48EDD34E-9098-4805-A708-9F8C9916B669}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_Button" ID="{E5E0865A-BB70-47A4-A77E-8D2BC23A6B12}">
 					<ChildrenList>
 						<Action Name="" ID="{C49A011F-C6C6-4981-AA06-F6997A069022}" ShortID="899723590">
@@ -305,6 +272,157 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Folder Name="SIMBIOZ VOICES" ID="{09AC9712-F321-4132-9D6A-06CC31D1E6E9}" ShortID="689931368">
+					<ChildrenList>
+						<Event Name="Play_SIMBIOZ_VOICE" ID="{33D5610B-BBA3-4E1F-99E6-5EE3658B5FE7}">
+							<ChildrenList>
+								<Action Name="" ID="{8F9CC800-688D-4ADE-8AF9-1CB95B8385F8}" ShortID="646964536">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE" ID="{750990D6-2357-4D24-9108-D19233428CE8}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_001" ID="{445B4779-E2FA-41A0-B45E-0737A3A495B3}">
+							<ChildrenList>
+								<Action Name="" ID="{FE63A9BF-EAF1-4FF1-910D-D064F6F05080}" ShortID="617344232">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-001" ID="{EC3601E9-1545-47C3-80D2-06CA9EDB251E}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_002" ID="{8DC8408E-B3DE-4DA2-936D-17924E9FC1D8}">
+							<ChildrenList>
+								<Action Name="" ID="{9D557205-BEFF-4F67-BBDE-960EA3BD08B4}" ShortID="299643230">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-002" ID="{306E9ED5-6C02-4622-AD6A-487B18AF0738}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_005" ID="{A9755C47-135B-4622-B431-5BB1EA752CC5}">
+							<ChildrenList>
+								<Action Name="" ID="{396E6F1E-CB71-46B5-9CE5-5F0E1EC6F6E5}" ShortID="395166057">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-006" ID="{9F7631F1-9FE1-43B9-AFD1-DC72232BCAA8}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_004" ID="{25A046AE-C639-44BD-BC2F-9A459434C393}">
+							<ChildrenList>
+								<Action Name="" ID="{73FB5715-C849-4F2E-94B9-C5A82D6EC558}" ShortID="94565374">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-005" ID="{0C5874FC-EC1A-4B92-962F-124068C8911C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_END" ID="{D9CE508C-4F10-41E7-96B9-F7CD5FFB7BED}">
+							<ChildrenList>
+								<Action Name="" ID="{4EF1BF14-CA45-481F-8B20-5E8BC837E3FE}" ShortID="809504684">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-011" ID="{F44E53C5-5CFA-4647-B336-AFD8C0A663A9}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_006" ID="{A833A249-FF36-4472-B40B-24BF2E0863F6}">
+							<ChildrenList>
+								<Action Name="" ID="{34D183E3-97B4-476A-8B06-ADB7120928F9}" ShortID="986248665">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-007" ID="{36AFF927-B574-40DF-86ED-C45A853D8B6C}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_003" ID="{3AD6076C-8F3D-49E8-B39A-B79FF63B05C2}">
+							<ChildrenList>
+								<Action Name="" ID="{2C210CE9-271D-4E06-B4F1-78D166D93D25}" ShortID="9369381">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-004" ID="{C8E82FC2-F313-4F3E-BBDC-740AE08D8102}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_009" ID="{065847FB-6D76-47F8-B512-9E4AC7434F38}">
+							<ChildrenList>
+								<Action Name="" ID="{336D7F9F-941D-4B37-9173-598626316AB2}" ShortID="489080377">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-009" ID="{C29A925F-641F-4E79-A293-C42B2F9E3463}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_008" ID="{B8E04ABC-2348-4B08-A76A-AE279A7156BC}">
+							<ChildrenList>
+								<Action Name="" ID="{E95A0EE5-275C-4056-9C95-362AF278C347}" ShortID="970484791">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-008" ID="{7A5C079D-F4D5-4CD6-81F1-E9EDBC3DBF5D}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SIMBIOZ_VOICE_010" ID="{771D49B8-E3BF-497E-86D0-7D747623AA4A}">
+							<ChildrenList>
+								<Action Name="" ID="{2F96E7F7-F167-42FC-A94C-C8F8B03FDC19}" ShortID="315497004">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SIMBIOZ_VOICE-010" ID="{37EDCCA7-75F5-480E-A17F-696DEEDDF8D4}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Plate" ID="{E328CEE1-E579-4817-B9CE-0EC20633C0F2}" ShortID="1005707312">
+					<ChildrenList>
+						<Event Name="Play_PlateDown" ID="{D8CFE285-23FD-4339-8C3A-2271F8B145F9}">
+							<ChildrenList>
+								<Action Name="" ID="{5A8564F7-51D4-48E3-A5AC-9FA951554894}" ShortID="366905893">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlateDown" ID="{C911D87F-60CE-40CC-A949-E8C76454F23A}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_PlateUp" ID="{EC5E0E32-68EA-4C45-A6D5-503CCC3F8C24}">
+							<ChildrenList>
+								<Action Name="" ID="{97017AB2-60ED-4C06-9653-A41188BBF1D3}" ShortID="306349692">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PlateUp" ID="{48EDD34E-9098-4805-A708-9F8C9916B669}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

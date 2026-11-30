@@ -26,6 +26,16 @@ namespace AK
         static const AkUniqueID PLAY_PLATEDOWN = 784930498U;
         static const AkUniqueID PLAY_PLATEUP = 2816759009U;
         static const AkUniqueID PLAY_SIMBIOZ_VOICE = 3429482700U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_001 = 2898761016U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_002 = 2898761019U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_003 = 2898761018U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_004 = 2898761021U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_005 = 2898761020U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_006 = 2898761023U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_008 = 2898761009U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_009 = 2898761008U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_010 = 2881983302U;
+        static const AkUniqueID PLAY_SIMBIOZ_VOICE_END = 1699099554U;
         static const AkUniqueID PLAY_STEPS = 2600469463U;
         static const AkUniqueID PLAY_SYMBIOS = 3594432954U;
         static const AkUniqueID PLAY_SYMBIOS_SUCCEFUL = 2955961849U;
