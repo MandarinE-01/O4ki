@@ -8,18 +8,25 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private string _nameScene;
     [SerializeField] private Image _fadeScreen;
     [SerializeField] private GameObject _settingsPanel; // Ссылка на панель настроек
+    [SerializeField] GameObject _continueButton;
     public float glitchDuration = 1.5f;
 
     private void Start()
     {
         // Безопасный вызов звука
         if (SoundManager.Instance != null) SoundManager.Instance.PlayMenuMusic();
+
+        if (_continueButton != null)
+        {
+            _continueButton.SetActive(CheckpointManager.HasSavedGame());
+        }
     }
 
     public void PlayGame()
     {
         if (SoundManager.Instance != null) SoundManager.Instance.PlayUIButtonSound();
-        StartCoroutine(PlaySequence());
+        CheckpointManager.ClearCheckpoint();
+        StartCoroutine(PlaySequence(_nameScene));
     }
 
     public void OpenSettings()
@@ -50,7 +57,7 @@ public class MainMenu : MonoBehaviour
         Application.Quit();
     }
 
-    private IEnumerator PlaySequence()
+    private IEnumerator PlaySequence(string sceneToLoad)
     {
         if (SoundManager.Instance != null) SoundManager.Instance.StopMenuMusic();
         TextGlitch glitch = GameObject.Find("StartButton").GetComponent<TextGlitch>();
@@ -72,7 +79,23 @@ public class MainMenu : MonoBehaviour
 
         if (SceneLoader.Instance != null)
         {
-            SceneLoader.Instance.LoadScene(_nameScene);
+            SceneLoader.Instance.LoadScene(sceneToLoad);
+        }
+    }
+
+    public void ContinueGame()
+    {
+        if (SoundManager.Instance != null) SoundManager.Instance.PlayUIButtonSound();
+
+        string savedScene = CheckpointManager.GetSavedSceneName();
+
+        if (!string.IsNullOrEmpty(savedScene))
+        {
+            StartCoroutine(PlaySequence(savedScene));
+        }
+        else
+        {
+            Debug.LogError("Сохранений нет");
         }
     }
 }
