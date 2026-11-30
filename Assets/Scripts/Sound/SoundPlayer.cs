@@ -14,14 +14,17 @@ public class SoundPlayer : MonoBehaviour
     }
     public void PlaySoundFootstep()
     {
-        SoundManager.Instance.PlayFootstep(gameObject);
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.PlayFootstep(gameObject);
     }
     public void PlaySoundJumpUp()
     {
-        SoundManager.Instance.PlayJumpUp(gameObject);
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.PlayJumpUp(gameObject);
     }
     public void PlaySoundJumpDown()
     {
-        SoundManager.Instance.PlayJumpDown(gameObject);
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.PlayJumpDown(gameObject);
     }
 }

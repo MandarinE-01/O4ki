@@ -21,7 +21,7 @@ public class CheckpointManager
         PlayerPrefs.DeleteKey("SpawnY");
         PlayerPrefs.DeleteKey("SpawnZ");
         PlayerPrefs.DeleteKey("SavedScene");
-        PlayerPrefs.DeleteAll();
+        //PlayerPrefs.DeleteAll();
         PlayerPrefs.Save();
     }
 

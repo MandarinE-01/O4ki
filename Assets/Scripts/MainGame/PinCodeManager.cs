@@ -16,16 +16,27 @@ public class PinCodeManager : MonoBehaviour
     private int _currentIndex = 0;
     private bool _isSolved = false;
 
+    string SaveKeyIndex => "PuzzleIdx_" + puzzleID;
+    string SaveKeySolved => "PuzzleSvd_" + puzzleID;
+
     private void Start()
     {
-        if (!string.IsNullOrEmpty(puzzleID))
+        if (string.IsNullOrEmpty(puzzleID))
         {
-            if (PlayerPrefs.GetInt("Puzzle_" + puzzleID, 0) == 1)
-            {
-                _isSolved = true;
-                // Сразу вызываем успех, чтобы дверь открылась при загрузке
-                onSuccess?.Invoke();
-            }
+            Debug.LogError("Puzzle ID не задан! Прогресс не будет сохраняться.");
+            return;
+        }
+
+        _currentIndex = PlayerPrefs.GetInt(SaveKeyIndex, 0);
+        _isSolved = PlayerPrefs.GetInt(SaveKeySolved, 0) == 1;
+
+        if (_isSolved)
+        {
+            onSuccess?.Invoke();
+        }
+        else if (_currentIndex > 0)
+        {
+            Debug.Log($"Прогресс пин-кода {puzzleID}");
         }
     }
     public void PressButton(int buttonId)
@@ -35,8 +46,13 @@ public class PinCodeManager : MonoBehaviour
         // Если нажата правильная кнопка
         if (correctSequence[_currentIndex] == buttonId)
         {
+
+
             _currentIndex++;
             onButtonPressed?.Invoke(buttonId);
+
+            PlayerPrefs.SetInt(SaveKeyIndex, _currentIndex);
+            PlayerPrefs.Save();
 
             // Если ввели всю последовательность
             if (_currentIndex >= correctSequence.Count)
@@ -64,6 +80,8 @@ public class PinCodeManager : MonoBehaviour
             if (correctSequence[0] == buttonId)
             {
                 _currentIndex = 1;
+                PlayerPrefs.SetInt(SaveKeyIndex, 1);
+                PlayerPrefs.Save();
                 onButtonPressed?.Invoke(buttonId);
             }
         }

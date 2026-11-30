@@ -76,7 +76,8 @@ public class MovementScript : MonoBehaviour
 
         if (CheckpointManager.HasSavedGame())
         {
-            cutscene.SetActive(false);
+            if (cutscene != null)
+                cutscene.SetActive(false);
             Vector3 spawnPos = CheckpointManager.GetSpawnPosition();
             TeleportPlayer(spawnPos, transform.rotation); // Вращение можно тоже сохранить, если нужно
         }
@@ -99,7 +100,8 @@ public class MovementScript : MonoBehaviour
 
         if (isGroundedNow && !_wasGrounded)
         {
-            SoundManager.Instance.StopWind(gameObject);
+            if (SoundManager.Instance != null)
+                SoundManager.Instance.StopWind(gameObject);
 
             float fallDistance = _airPeakY - transform.position.y;
             bool canDie = dieDuringGravityEffect || _gravityRoutine == null;
@@ -121,9 +123,11 @@ public class MovementScript : MonoBehaviour
         else if(!isGroundedNow && _wasGrounded)
         {
             _airPeakY = transform.position.y;
-            SoundManager.Instance.PlayWind(gameObject);
+            if (SoundManager.Instance != null)
+                SoundManager.Instance.PlayWind(gameObject);
         }
-        SoundManager.Instance.SetFallSpeed(-_velocity.y);
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.SetFallSpeed(-_velocity.y);
         _wasGrounded = isGroundedNow;
 
         if (_landingLockTimer > 0f)
@@ -314,7 +318,8 @@ public class MovementScript : MonoBehaviour
         Cursor.visible = true;
 
         OnDie?.Invoke();
-        SoundManager.Instance.PlayDie(gameObject);
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.PlayDie(gameObject);
         if (PlayerAnimController != null) PlayerAnimController.TriggerDeath();
     }
 
