@@ -19,6 +19,7 @@ namespace AK
         static const AkUniqueID PLAY_BROKEN_BONES = 408341197U;
         static const AkUniqueID PLAY_BUTTON = 2099555730U;
         static const AkUniqueID PLAY_DOOR = 2547633870U;
+        static const AkUniqueID PLAY_FLYINGPLATFORM = 2044433186U;
         static const AkUniqueID PLAY_JUMPDOWN = 3882297794U;
         static const AkUniqueID PLAY_JUMPUP = 1733390305U;
         static const AkUniqueID PLAY_MUSIC_BOX = 3405337073U;
@@ -46,6 +47,7 @@ namespace AK
         static const AkUniqueID SET_GAME_PARAMETER_KARLIKOVOST = 4180885672U;
         static const AkUniqueID SET_GAME_PARAMETER_SPEED = 1251179348U;
         static const AkUniqueID STOP_AMBIENT = 3850878248U;
+        static const AkUniqueID STOP_FLYINGPLATFORM = 3871080400U;
         static const AkUniqueID STOP_MUSIC_MAINMENU = 3152554426U;
         static const AkUniqueID STOP_SYMBIOS = 724807852U;
         static const AkUniqueID STOP_WIND = 3173136834U;

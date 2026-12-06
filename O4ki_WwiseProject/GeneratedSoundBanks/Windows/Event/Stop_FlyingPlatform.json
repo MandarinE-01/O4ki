@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3871080400",
+    "Type": "Event",
+    "GUID": "{16805EB8-7D34-4181-B2E1-EE517ECF6156}",
+    "Language": "SFX",
+    "Hash": "{66E79DF8-6C1E-C12B-693A-EB69A722893D}",
+    "ObjectPath": "Stop_FlyingPlatform",
+    "ShortName": "Stop_FlyingPlatform",
+    "Path": "Event/Stop_FlyingPlatform.bnk",
+    "Events": [
+     {
+      "Id": "3871080400",
+      "Name": "Stop_FlyingPlatform",
+      "ObjectPath": "\\Events\\Default Work Unit\\FlyingPlatform\\Stop_FlyingPlatform",
+      "GUID": "{16805EB8-7D34-4181-B2E1-EE517ECF6156}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{CF409D21-0C9D-3BF9-97D7-02B5E80CD3B6}"
+ }
+}
