@@ -423,6 +423,52 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="GameParametrs_Symbiot" ID="{486521D1-AFE4-496E-A075-E070940CCD4E}" ShortID="403365680">
+					<ChildrenList>
+						<Event Name="Set_Game_Parameter_Gravity" ID="{D288779A-DDAB-42AF-B0D0-801D4ACD9D35}">
+							<ChildrenList>
+								<Action Name="" ID="{BAEF6F47-51B4-4CC1-B5B3-A124F9609174}" ShortID="265175342">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="38"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Gravity" ID="{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Set_Game_Parameter_Speed" ID="{518A020C-00CA-4025-BC11-01EC392782FB}">
+							<ChildrenList>
+								<Action Name="" ID="{1089FE62-71D7-4813-8EAE-4F3B8A13520F}" ShortID="217581905">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="38"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Speed" ID="{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Set_Game_Parameter_Karlikovost" ID="{60FF7B23-E18A-4BB8-BE8C-7AEC271BA024}">
+							<ChildrenList>
+								<Action Name="" ID="{6D4CE9BE-02B2-4E8B-A9B8-BB3D83F01716}" ShortID="950226200">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="38"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Karlikovost" ID="{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
