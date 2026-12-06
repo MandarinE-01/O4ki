@@ -3032,9 +3032,9 @@ MonoBehaviour:
   PlayerAnimController: {fileID: 3377050427691798463}
   deathFallDistance: 5
   dieDuringGravityEffect: 0
-  slowFallDistance: 0.5
+  slowFallDistance: 1.5
   slowDuration: 1
-  slowFactor: 0.645
+  slowFactor: 0.4
   cutscene: {fileID: 0}
   onSpawn:
     m_PersistentCalls:
@@ -3413,7 +3413,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.8743703}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 5.4370117, y: 0.8000488}
+  m_AnchoredPosition: {x: 5.4370117, y: 0.7998047}
   m_SizeDelta: {x: -9.400024, y: 0.29600525}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &6355519784673491377
@@ -3635,7 +3635,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.38676828, y: 0.20022222}
   m_AnchorMax: {x: 0.61947936, y: 0.8223704}
-  m_AnchoredPosition: {x: -4.5, y: -12.150024}
+  m_AnchoredPosition: {x: -4.5, y: -12.1501465}
   m_SizeDelta: {x: 1473, y: 269.69995}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &5292040887896891945

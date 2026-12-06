@@ -12,6 +12,7 @@ public class PlayerAnimationController : MonoBehaviour
 
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
     private static readonly int JumpHash = Animator.StringToHash("Jump");
+    private static readonly int LandingHash = Animator.StringToHash("Landing");
     private static readonly int DeathHash = Animator.StringToHash("Death");
     private static readonly int IsGroundedHash = Animator.StringToHash("IsGrouned");
 
@@ -31,6 +32,7 @@ public class PlayerAnimationController : MonoBehaviour
             animator.applyRootMotion = false;
 
         movementScript.OnJump += TriggerJump;
+        movementScript.OnLanding += TriggerLanding;
     }
 
     private void Update()
@@ -49,6 +51,15 @@ public class PlayerAnimationController : MonoBehaviour
 
         animator.ResetTrigger(JumpHash);
         animator.SetTrigger(JumpHash);
+    }
+
+    public void TriggerLanding(float fallDistance)
+    {
+        if (IsDead || animator == null)
+            return;
+
+        animator.ResetTrigger(LandingHash);
+        animator.SetTrigger(LandingHash);
     }
 
     public void TriggerDeath()

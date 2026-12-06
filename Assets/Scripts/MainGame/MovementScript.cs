@@ -10,6 +10,7 @@ public class MovementScript : MonoBehaviour
 
 
     public event Action OnJump;
+    public event Action<float> OnLanding;
     public event Action OnSpeedEffectEnded;
     public event Action OnGravityEffectEnded;
     public event Action OnScaleEffectEnded;
@@ -117,6 +118,7 @@ public class MovementScript : MonoBehaviour
             if (fallDistance >= slowFallDistance)
             {
                 _landingLockTimer = slowDuration;
+                OnLanding?.Invoke(fallDistance);
                 Debug.Log($"Замедление {slowDuration}с (упал на {fallDistance:F2}м)");
             }
         }
@@ -130,11 +132,11 @@ public class MovementScript : MonoBehaviour
             SoundManager.Instance.SetFallSpeed(-_velocity.y);
         _wasGrounded = isGroundedNow;
 
+        float movementMultiplier = 1f;
         if (_landingLockTimer > 0f)
         {
             _landingLockTimer -= Time.deltaTime;
-            x *= slowFactor;
-            z *= slowFactor;
+            movementMultiplier = slowFactor;
         }
 
         //Гравитация и прыжок
@@ -180,7 +182,7 @@ public class MovementScript : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
         }
 
-        Vector3 totalVelocity = moveDir * speed + new Vector3(0f, _velocity.y, 0f);
+        Vector3 totalVelocity = moveDir * (speed * movementMultiplier) + new Vector3(0f, _velocity.y, 0f);
         Controller.Move(totalVelocity * Time.deltaTime);
         _moveVelocity = new Vector2(totalVelocity.x, totalVelocity.z);
     }
