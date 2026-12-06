@@ -6867,31 +6867,15 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: e69321be5b4bfe743812875033fd3b1f, type: 2}
-  _voice001:
+  _symbiosisGravityEffect:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 0}
-  _voice002:
+  _symbiosisSpeedEffect:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 0}
-  _voice003:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
-  _voice004:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
-  _voice005:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
-  _voice006:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
-  _voice007:
+  _symbiosisKarlikovostEffect:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 0}

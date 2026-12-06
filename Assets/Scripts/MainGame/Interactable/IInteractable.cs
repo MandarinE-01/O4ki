@@ -22,7 +22,7 @@ public static class SymbiosisAnimation
         duration = Mathf.Max(duration, 0.01f);
         Transform targetTransform = target.transform;
         Vector3 initialScale = targetTransform.localScale;
-        Vector3 squashScale = Vector3.Scale(initialScale, new Vector3(1.4f, 0f, 1.4f));
+        Vector3 squashScale = new Vector3(initialScale.x, 0f, initialScale.z);
         float elapsed = 0f;
 
         while (elapsed < duration)
@@ -35,17 +35,6 @@ public static class SymbiosisAnimation
         }
 
         targetTransform.localScale = squashScale;
-        elapsed = 0f;
-        const float disappearDuration = 0.05f;
-
-        while (elapsed < disappearDuration)
-        {
-            elapsed += Time.deltaTime;
-            targetTransform.localScale = Vector3.Lerp(squashScale, Vector3.zero, elapsed / disappearDuration);
-            yield return null;
-        }
-
-        targetTransform.localScale = Vector3.zero;
         target.SetActive(false);
     }
 
@@ -55,21 +44,12 @@ public static class SymbiosisAnimation
             yield break;
 
         duration = Mathf.Max(duration, 0.01f);
-        const float appearDuration = 0.05f;
         Transform targetTransform = target.transform;
-        Vector3 squashScale = Vector3.Scale(originalScale, new Vector3(1.4f, 0f, 1.4f));
+        Vector3 squashScale = new Vector3(originalScale.x, 0f, originalScale.z);
+        targetTransform.localScale = squashScale;
         target.SetActive(true);
-        targetTransform.localScale = Vector3.zero;
 
         float elapsed = 0f;
-        while (elapsed < appearDuration)
-        {
-            elapsed += Time.deltaTime;
-            targetTransform.localScale = Vector3.Lerp(Vector3.zero, squashScale, elapsed / appearDuration);
-            yield return null;
-        }
-
-        elapsed = 0f;
         while (elapsed < duration)
         {
             elapsed += Time.deltaTime;
