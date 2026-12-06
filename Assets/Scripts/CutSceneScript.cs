@@ -1,19 +1,57 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Playables;
 
 public class CutsceneText : MonoBehaviour
 {
     public TextMeshProUGUI textUI;
+    [SerializeField] private TextMeshProUGUI skipText;
     public float typingSpeed = 0.05f;
 
     [SerializeField] private float _timeToView;
     [SerializeField] private float _timeToHide;
 
+    private PlayableDirector _director;
 
     void Start()
     {
-        textUI.text = "";
+        if (textUI != null)
+            textUI.text = "";
+
+        _director = GetComponent<PlayableDirector>();
+
+        if (skipText != null)
+            skipText.gameObject.SetActive(false);
+        else
+            Debug.LogWarning("Не назначен TMP-текст 'Пропустить' для катсцены.", this);
+    }
+
+    private void Update()
+    {
+        if (_director == null)
+            return;
+
+        bool isPlaying = _director.state == PlayState.Playing;
+        if (skipText != null && skipText.gameObject.activeSelf != isPlaying)
+            skipText.gameObject.SetActive(isPlaying);
+
+        if (isPlaying && Input.GetKeyDown(KeyCode.Return))
+            SkipTimeline();
+    }
+
+    private void SkipTimeline()
+    {
+        StopAllCoroutines();
+        if (textUI != null)
+            textUI.text = "";
+
+        if (skipText != null)
+            skipText.gameObject.SetActive(false);
+
+        _director.time = _director.duration;
+        _director.Evaluate();
+        _director.Stop();
     }
 
     public void ShowText(string newText)
