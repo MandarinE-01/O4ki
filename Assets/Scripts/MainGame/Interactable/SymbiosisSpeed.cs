@@ -1,14 +1,19 @@
+using System.Collections;
 using UnityEngine;
 
 public class SymbiosisSpeed : MonoBehaviour, IInteractable
 {
     [SerializeField] private Transform objectFlora;
+    [SerializeField] private GameObject animationObject;
     [SerializeField] private float speedMnozitel = 2f;
     [SerializeField] private float speedDuration = 5f;
     [SerializeField] private float duration = 3f;
+    [SerializeField] private float animationDuration = 0.4f;
 
     bool completed = false; 
     MovementScript _subscribedMovement;
+    private GameObject _animationTarget;
+    private Vector3 _animationOriginalScale;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -38,7 +43,8 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
 
     public bool CanInteract()
     {
-        return !completed && objectFlora != null;
+        bool animationTargetActive = animationObject == null || animationObject.activeInHierarchy;
+        return !completed && objectFlora != null && objectFlora.gameObject.activeInHierarchy && animationTargetActive;
     }
 
     public void OnInteractComplete(GameObject interactor)
@@ -52,6 +58,9 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
         {
             Subscribe(movement);
             movement.ApplySpeedMnozitel(speedMnozitel, speedDuration);
+            _animationTarget = animationObject != null ? animationObject : objectFlora.gameObject;
+            _animationOriginalScale = _animationTarget.transform.localScale;
+            StartCoroutine(SymbiosisAnimation.SquashAndDisappear(_animationTarget, animationDuration));
             Debug.Log($"Флора использована. Скорость: {movement.speed}");
         }
     }
@@ -74,6 +83,13 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
 
     private void HandleEffectEnded()
     {
+        StartCoroutine(RestoreAnimation());
+    }
+
+    private IEnumerator RestoreAnimation()
+    {
+        yield return SymbiosisAnimation.RestoreFromSquash(_animationTarget, _animationOriginalScale, animationDuration);
+        _animationTarget = null;
         completed = false;
         Unsubscribe();
     }

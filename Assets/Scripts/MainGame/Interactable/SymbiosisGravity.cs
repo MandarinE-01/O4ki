@@ -1,17 +1,24 @@
+using System.Collections;
 using UnityEngine;
 
 public class SymbiosisGravity : MonoBehaviour, IInteractable
 {
     [SerializeField] private Transform objectFlora;
+    [SerializeField] private GameObject animationObject;
 
-    [SerializeField] private float floatGravity = -4f; // медленная гравитация
+    [SerializeField] private float floatGravity = -4f;
+// медленная гравитация
     [SerializeField] private float fastFallGravity = -20f; // если улетел высоко
     [SerializeField] private float heightLimit = 3f; // на сколько метров вверх пускаем т.е после чего игрок летит резко вниз
     [SerializeField] private float effectDuration = 5f; // Длительность
     [SerializeField] private float holdDuration = 3f; // скок держвать
 
+    [SerializeField] private float animationDuration = 0.4f;
+
     bool completed = false;
     private MovementScript _subscribedMovement;
+    private GameObject _animationTarget;
+    private Vector3 _animationOriginalScale;
 
     public Transform GetTransform()
     {
@@ -29,7 +36,8 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
 
     public bool CanInteract()
     {
-        return !completed && objectFlora != null;
+        bool animationTargetActive = animationObject == null || animationObject.activeInHierarchy;
+        return !completed && objectFlora != null && objectFlora.gameObject.activeInHierarchy && animationTargetActive;
     }
 
     public void OnInteractComplete(GameObject interactor)
@@ -44,6 +52,9 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
             Subscribe(movement);
             movement.ApplyGravityEffect(
                 floatGravity, fastFallGravity, heightLimit, effectDuration);
+            _animationTarget = animationObject != null ? animationObject : objectFlora.gameObject;
+            _animationOriginalScale = _animationTarget.transform.localScale;
+            StartCoroutine(SymbiosisAnimation.SquashAndDisappear(_animationTarget, animationDuration));
             Debug.Log($"Флора невесомости: гравитация {floatGravity} на {effectDuration}с");
         }
     }
@@ -66,6 +77,13 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
 
     private void HandleEffectEnded()
     {
+        StartCoroutine(RestoreAnimation());
+    }
+
+    private IEnumerator RestoreAnimation()
+    {
+        yield return SymbiosisAnimation.RestoreFromSquash(_animationTarget, _animationOriginalScale, animationDuration);
+        _animationTarget = null;
         completed = false;
         Unsubscribe();
     }
