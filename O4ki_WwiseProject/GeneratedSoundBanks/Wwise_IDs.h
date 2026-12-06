@@ -42,6 +42,9 @@ namespace AK
         static const AkUniqueID PLAY_UI_BUTTON = 43599987U;
         static const AkUniqueID PLAY_WIND = 1020223172U;
         static const AkUniqueID RESUME_SFX_SPEAKER = 2583344502U;
+        static const AkUniqueID SET_GAME_PARAMETER_GRAVITY = 662702363U;
+        static const AkUniqueID SET_GAME_PARAMETER_KARLIKOVOST = 4180885672U;
+        static const AkUniqueID SET_GAME_PARAMETER_SPEED = 1251179348U;
         static const AkUniqueID STOP_AMBIENT = 3850878248U;
         static const AkUniqueID STOP_MUSIC_MAINMENU = 3152554426U;
         static const AkUniqueID STOP_SYMBIOS = 724807852U;
@@ -51,9 +54,12 @@ namespace AK
     namespace GAME_PARAMETERS
     {
         static const AkUniqueID FALLSPEED = 58042747U;
+        static const AkUniqueID GRAVITY = 2685955085U;
+        static const AkUniqueID KARLIKOVOST = 2645634722U;
         static const AkUniqueID MASTERVOLUME = 2918011349U;
         static const AkUniqueID MUSICVOLUME = 2346531308U;
         static const AkUniqueID SFXVOLUME = 988953028U;
+        static const AkUniqueID SPEED = 640949982U;
         static const AkUniqueID UIVOLUME = 3415057477U;
     } // namespace GAME_PARAMETERS
 

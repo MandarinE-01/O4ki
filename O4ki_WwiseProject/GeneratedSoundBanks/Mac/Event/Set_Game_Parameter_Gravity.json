@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "662702363",
+    "Type": "Event",
+    "GUID": "{D288779A-DDAB-42AF-B0D0-801D4ACD9D35}",
+    "Language": "SFX",
+    "Hash": "{C1D2FBFC-744F-954D-E3CB-E2787CDA2C64}",
+    "ObjectPath": "Set_Game_Parameter_Gravity",
+    "ShortName": "Set_Game_Parameter_Gravity",
+    "Path": "Event/Set_Game_Parameter_Gravity.bnk",
+    "Events": [
+     {
+      "Id": "662702363",
+      "Name": "Set_Game_Parameter_Gravity",
+      "ObjectPath": "\\Events\\Default Work Unit\\GameParametrs_Symbiot\\Set_Game_Parameter_Gravity",
+      "GUID": "{D288779A-DDAB-42AF-B0D0-801D4ACD9D35}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{119AC357-E055-673C-8378-CF79C94650CF}"
+ }
+}

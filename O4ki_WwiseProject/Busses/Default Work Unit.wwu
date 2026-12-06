@@ -107,6 +107,92 @@
 								</Bus>
 							</ChildrenList>
 							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{40E69E44-FB1C-4293-B67E-87D2F494E460}" ShortID="22743179">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Harmonizer" CompanyID="0" PluginID="138" PluginType="3">
+												<ObjectRef Name="New_Harmonizer" ID="{0DF5FD82-1460-4D67-8918-F2F562531CFE}" WorkUnitID="{A00FD07A-82A2-4C68-9123-D5AA89EE6BC6}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="RTPC">
+												<RTPC Name="" ID="{25D975F4-4739-4617-8FA2-CFB16D06A95A}" ShortID="161388421">
+													<PropertyList>
+														<Property Name="PropertyName" Type="string" Value="Bypass"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="ControlInput">
+															<ObjectRef Name="Gravity" ID="{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+														</Reference>
+														<Reference Name="Curve">
+															<Custom>
+																<Curve Name="" ID="{F021EFB6-1BA5-41FD-B804-217E570241B7}">
+																	<PropertyList>
+																		<Property Name="Flags" Type="int32" Value="65537"/>
+																	</PropertyList>
+																	<PointList>
+																		<Point>
+																			<XPos>0</XPos>
+																			<YPos>1</YPos>
+																			<Flags>5</Flags>
+																		</Point>
+																		<Point>
+																			<XPos>1</XPos>
+																			<YPos>0</YPos>
+																			<Flags>37</Flags>
+																		</Point>
+																	</PointList>
+																</Curve>
+															</Custom>
+														</Reference>
+													</ReferenceList>
+												</RTPC>
+											</ObjectList>
+										</ObjectLists>
+									</EffectSlot>
+									<EffectSlot Name="" ID="{FD85AEA0-CF36-45B7-8FAA-70E2738BE3F7}" ShortID="846597822">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Flanger" CompanyID="0" PluginID="125" PluginType="3">
+												<ObjectRef Name="New_Flanger" ID="{DD548CB6-44E3-432B-9ED6-05833942B8D3}" WorkUnitID="{A00FD07A-82A2-4C68-9123-D5AA89EE6BC6}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="RTPC">
+												<RTPC Name="" ID="{037B20D4-94FD-468E-9CB0-B0A083439C33}" ShortID="204445229">
+													<PropertyList>
+														<Property Name="PropertyName" Type="string" Value="Bypass"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="ControlInput">
+															<ObjectRef Name="Karlikovost" ID="{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+														</Reference>
+														<Reference Name="Curve">
+															<Custom>
+																<Curve Name="" ID="{93A5879A-B8A7-411F-A6AD-3C6BED77C57C}">
+																	<PropertyList>
+																		<Property Name="Flags" Type="int32" Value="65537"/>
+																	</PropertyList>
+																	<PointList>
+																		<Point>
+																			<XPos>0</XPos>
+																			<YPos>1</YPos>
+																			<Flags>5</Flags>
+																		</Point>
+																		<Point>
+																			<XPos>1</XPos>
+																			<YPos>0</YPos>
+																			<Flags>37</Flags>
+																		</Point>
+																	</PointList>
+																</Curve>
+															</Custom>
+														</Reference>
+													</ReferenceList>
+												</RTPC>
+											</ObjectList>
+										</ObjectLists>
+									</EffectSlot>
+								</ObjectList>
 								<ObjectList Name="RTPC">
 									<RTPC Name="" ID="{D4CFCDB2-D504-4A74-809D-DEC4ABC7C7F9}" ShortID="615587387">
 										<PropertyList>
@@ -131,6 +217,37 @@
 															<Point>
 																<XPos>100</XPos>
 																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{ACA9D977-D7D5-4BCE-AE27-3FC34934211B}" ShortID="728636216">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Pitch"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="Speed" ID="{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{117F2182-937D-433E-9D1F-C7337F9B0448}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>985</YPos>
 																<Flags>37</Flags>
 															</Point>
 														</PointList>

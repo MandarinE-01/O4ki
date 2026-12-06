@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{8229462E-CF1D-75B7-84B0-2ABFD548C310}",
+    "Hash": "{272ECB0F-4E1D-8130-56BE-D9E7965C5D77}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -51,6 +51,22 @@
        "LibId": "7733251"
       },
       {
+       "Id": "1668731267",
+       "Name": "New_Flanger",
+       "ObjectPath": "\\Effects\\Default Work Unit\\New_Flanger",
+       "GUID": "{DD548CB6-44E3-432B-9ED6-05833942B8D3}",
+       "LibName": "Wwise Flanger",
+       "LibId": "8192003"
+      },
+      {
+       "Id": "1764884337",
+       "Name": "New_Harmonizer",
+       "ObjectPath": "\\Effects\\Default Work Unit\\New_Harmonizer",
+       "GUID": "{0DF5FD82-1460-4D67-8918-F2F562531CFE}",
+       "LibName": "Wwise Harmonizer",
+       "LibId": "9043971"
+      },
+      {
        "Id": "3435419520",
        "Name": "New_Guitar_Distortion",
        "ObjectPath": "\\Effects\\Default Work Unit\\New_Guitar_Distortion",
@@ -83,7 +99,17 @@
       "Id": "393239870",
       "Name": "SFX",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SFX",
-      "GUID": "{EEDCE58A-2188-449E-AEA1-E862A825F00E}"
+      "GUID": "{EEDCE58A-2188-449E-AEA1-E862A825F00E}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "1668731267"
+        },
+        {
+         "Id": "1764884337"
+        }
+       ]
+      }
      },
      {
       "Id": "1551306167",
@@ -142,6 +168,15 @@
       "DefaultValue": "0"
      },
      {
+      "Id": "640949982",
+      "Name": "Speed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Speed",
+      "GUID": "{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}",
+      "Min": "0",
+      "Max": "1",
+      "DefaultValue": "0"
+     },
+     {
       "Id": "988953028",
       "Name": "SFXVolume",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\SFXVolume",
@@ -157,6 +192,24 @@
       "GUID": "{E0EE4DA8-54DC-43E2-9C48-3844F704126A}",
       "Min": "0",
       "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2645634722",
+      "Name": "Karlikovost",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Karlikovost",
+      "GUID": "{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}",
+      "Min": "0",
+      "Max": "1",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2685955085",
+      "Name": "Gravity",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Gravity",
+      "GUID": "{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}",
+      "Min": "0",
+      "Max": "1",
       "DefaultValue": "0"
      },
      {
@@ -180,6 +233,6 @@
     ]
    }
   ],
-  "FileHash": "{81D83C96-FAD4-896E-032F-A7E48472596B}"
+  "FileHash": "{39DEBBC3-AE18-506A-C865-3A218F57D567}"
  }
 }
