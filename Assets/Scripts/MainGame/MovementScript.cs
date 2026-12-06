@@ -249,6 +249,7 @@ public class MovementScript : MonoBehaviour
         if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
 
         _scaleEffectDuration = 0f;
+        _scaleEffectEndTime = 0f;
 
         _scaleRoutine = StartCoroutine(ScaleCoroutine(Mnozitel, duration));
     }
@@ -267,6 +268,8 @@ public class MovementScript : MonoBehaviour
         }
         transform.localScale = targetScale;
 
+        _scaleEffectDuration = dur;
+        _scaleEffectEndTime = Time.time + dur;
         yield return new WaitForSeconds(dur);
 
         _scaleEffectDuration = 0f;
