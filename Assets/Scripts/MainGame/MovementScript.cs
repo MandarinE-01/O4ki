@@ -31,6 +31,10 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private float slowDuration = 1f;
     [SerializeField, Range(0f, 1f)] private float slowFactor = 0.3f;
     [SerializeField] private GameObject cutscene;
+    [Header("Ïàðòèêëû Ñèìáèîçà")]
+    [SerializeField] private ParticleSystem PlayerParticleSystemGreen;
+    [SerializeField] private ParticleSystem PlayerParticleSystemBlue;
+    [SerializeField] private ParticleSystem PlayerParticleSystemPurple;
 
     bool _wasGrounded = false;
     float _landingLockTimer = 0f;
@@ -194,6 +198,8 @@ public class MovementScript : MonoBehaviour
             StopCoroutine(_speedBoostRoutine);
         }
 
+        if (PlayerParticleSystemGreen != null) PlayerParticleSystemGreen.Play(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+
         _speedEffectDuration = duration;
         _speedEffectEndTime = Time.time + duration;
 
@@ -207,6 +213,9 @@ public class MovementScript : MonoBehaviour
         speed = _baseSpeed;
         _speedEffectDuration = 0f;
         _speedBoostRoutine = null;
+
+        if (PlayerParticleSystemGreen != null) PlayerParticleSystemGreen.Stop(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+
         OnSpeedEffectEnded?.Invoke();
     }
 
@@ -214,6 +223,8 @@ public class MovementScript : MonoBehaviour
     {
         if (_gravityRoutine != null)
             StopCoroutine(_gravityRoutine);
+
+        if (PlayerParticleSystemBlue != null) PlayerParticleSystemBlue.Play(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
         _gravityEffectDuration = duration;
         _gravityEffectEndTime = Time.time + duration;
@@ -241,12 +252,17 @@ public class MovementScript : MonoBehaviour
         gravity = _baseGravity;
         _gravityEffectDuration = 0f;
         _gravityRoutine = null;
+
+        if (PlayerParticleSystemBlue != null) PlayerParticleSystemBlue.Stop(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+
         OnGravityEffectEnded?.Invoke();
     }
 
     public void ApplyScaleEffect(float Mnozitel, float duration)
     {
         if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
+
+        if (PlayerParticleSystemPurple != null) PlayerParticleSystemPurple.Play(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
         _scaleEffectDuration = 0f;
         _scaleEffectEndTime = 0f;
@@ -290,7 +306,8 @@ public class MovementScript : MonoBehaviour
             yield return null;
         }
         transform.localScale = _baseScale;
-        _scaleRoutine = null; 
+        _scaleRoutine = null;
+        if (PlayerParticleSystemBlue != null) PlayerParticleSystemBlue.Stop();
         OnScaleEffectEnded?.Invoke();
     }
 

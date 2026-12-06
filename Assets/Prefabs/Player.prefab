@@ -1992,7 +1992,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 0
       minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 0, g: 0.22848904, b: 1, a: 1}
+      maxColor: {r: 0, g: 0.6428814, b: 1, a: 1}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
@@ -5253,7 +5253,6 @@ GameObject:
   - component: {fileID: 3643746605210719300}
   - component: {fileID: 7618635325699910302}
   - component: {fileID: 2179186964380732808}
-  - component: {fileID: 3119090924781281399}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -5338,6 +5337,9 @@ MonoBehaviour:
   slowDuration: 1
   slowFactor: 0.4
   cutscene: {fileID: 0}
+  PlayerParticleSystemGreen: {fileID: 839841795504403381}
+  PlayerParticleSystemBlue: {fileID: 6924792287259928151}
+  PlayerParticleSystemPurple: {fileID: 3364759172062617353}
   onSpawn:
     m_PersistentCalls:
       m_Calls: []
@@ -5361,20 +5363,6 @@ MonoBehaviour:
   promptUI: {fileID: 4377228472125141117}
   progressBar: {fileID: 4343507923287595373}
   symbiosTag: Symbiosis
---- !u!114 &3119090924781281399
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3760201551505428501}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: acd5167d651ba5b46b129ede94d81402, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerEffects
-  eatParticles: {fileID: 839841795504403381}
-  effectDuration: 3
 --- !u!1 &3812484461526819952
 GameObject:
   m_ObjectHideFlags: 0
@@ -10792,7 +10780,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 114.65
+  m_fontSize: 108.1
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
