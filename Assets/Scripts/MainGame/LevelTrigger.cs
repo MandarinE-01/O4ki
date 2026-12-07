@@ -4,6 +4,7 @@ public class LevelTrigger : MonoBehaviour
 {
     [SerializeField] GameObject LevelUnload;
     [SerializeField] GameObject LevelLoad;
+    [SerializeField] private GameObject[] objectsToHideAtStart;
     string playerTag = "Player";
 
     bool _Triggered;
@@ -11,6 +12,15 @@ public class LevelTrigger : MonoBehaviour
     void Start()
     {
         LevelLoad.gameObject.SetActive(false);
+
+        if (objectsToHideAtStart == null)
+            return;
+
+        foreach (GameObject objectToHide in objectsToHideAtStart)
+        {
+            if (objectToHide != null)
+                objectToHide.SetActive(false);
+        }
     }
 
     // Update is called once per frame
