@@ -321,6 +321,12 @@ public class MovementScript : MonoBehaviour
 
         PlayEffectParticles(PlayerParticleSystemGreen); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
+        CameraEffects camEffects = GetComponent<CameraEffects>();
+        if (camEffects != null)
+        {
+            camEffects.ActivateVisualEffects(duration);
+        }
+
         _speedEffectDuration = duration;
         _speedEffectEndTime = Time.time + duration;
 
@@ -348,6 +354,12 @@ public class MovementScript : MonoBehaviour
             StopCoroutine(_gravityRoutine);
 
         PlayEffectParticles(PlayerParticleSystemBlue); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+
+        CameraEffects camEffects = GetComponent<CameraEffects>();
+        if (camEffects != null)
+        {
+            camEffects.ActivateVisualEffects(duration);
+        }
 
         _gravityEffectDuration = duration;
         _gravityEffectEndTime = Time.time + duration;
@@ -388,6 +400,12 @@ public class MovementScript : MonoBehaviour
         if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
 
         PlayEffectParticles(PlayerParticleSystemPurple); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+
+        CameraEffects camEffects = GetComponent<CameraEffects>();
+        if (camEffects != null)
+        {
+            camEffects.ActivateVisualEffects(duration);
+        }
 
         _scaleEffectDuration = 0f;
         _scaleEffectEndTime = 0f;
