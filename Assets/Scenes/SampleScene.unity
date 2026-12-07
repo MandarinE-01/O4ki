@@ -1417,6 +1417,178 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 50364213}
   m_Mesh: {fileID: 1486264504929471971, guid: a6749e5e052ca264897ddef81c138769, type: 3}
+--- !u!1 &51749296
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 51749298}
+  - component: {fileID: 51749297}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &51749297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 51749296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e864c149542fa84fab0b37b4481c3fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  _footstepEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e483c99463bbfe54abc4dd67dc0a909e, type: 2}
+  _jumpUpEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 743307ab4422d7040a011aded5cf79ed, type: 2}
+  _jumpDownEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9b9c261302b32c34a9fda28afe8320c1, type: 2}
+  _deathEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 567d58a0979eeb0429fe6a1b7f41d129, type: 2}
+  _symbiosisLoopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: bbe1fc8d33dd22340b6277d1a676c0c9, type: 2}
+  _symbiosisStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9fd6500f22bec7b4d9ad658bcc1dc139, type: 2}
+  _symbiosisSuccesfulEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 82845fd3f85ca764d856d37193eec35b, type: 2}
+  _symbiosisState:
+    idInternal: 0
+    valueGuidInternal: 
+    groupIdInternal: 0
+    groupGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
+  _normalState:
+    idInternal: 0
+    valueGuidInternal: 
+    groupIdInternal: 0
+    groupGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
+  _menuMusicPlayEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f6a89d27991c598499bdf75e9580fac2, type: 2}
+  _menuMusicStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 3f306114c2a65394abe99918c37e9dd6, type: 2}
+  _ambientPlayEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 80c37b03169c01e418836b8b062cdcd2, type: 2}
+  _ambientStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 5840e4a9c0c2caf4d88beca8e3dd6435, type: 2}
+  _uiButton:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 287aa42c3b8070040b63734a3282fd70, type: 2}
+  _windPlayEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: c40caa50b88fad84c850f1d0a341919a, type: 2}
+  _windStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9db4c4623f41c4f46b89d9953116b421, type: 2}
+  _fallSpeedRtpc:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 2aacea5f65d284f4db17d5d6c323434c, type: 2}
+  _buttonPlay:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: b1650d637b49d8840a9146e1d9ff2f5f, type: 2}
+  _doorPlay:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 777f8971bb83e134bba80930fe14da07, type: 2}
+  _plateUpPlay:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 5d841342449e8254d8ec30143b453d50, type: 2}
+  _plateDownPlay:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 147042afb1499b447a73d1fc4b8affe4, type: 2}
+  _timelinePause:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9137c49fe1501e247bd5c7eb1ac93bcb, type: 2}
+  _timelineResume:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e69321be5b4bfe743812875033fd3b1f, type: 2}
+  _symbiosisGravityEffect:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f61ee7e7f79cc384282ebf969062c9e7, type: 2}
+  _symbiosisSpeedEffect:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: bfab6b4bcbd2d2d4a9ee114e1ff34b13, type: 2}
+  _symbiosisKarlikovostEffect:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: a41f5b3059847bc4ea87314c0a52f64d, type: 2}
+  _platformMoveEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 0d1dbac34cc0ae04cab514e4f1699bfe, type: 2}
+  _platformStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 081311f677d07d8469f39d689b1e3a10, type: 2}
+  _ShakeStartEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e16b200bc01b3ba4285a95ecb1502ea3, type: 2}
+  _ShakeStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 432dc474521ff14458b8a8e65cc4a91d, type: 2}
+  _DropPlatformEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f093b00374a1d2d4e8eeaec2a2935716, type: 2}
+--- !u!4 &51749298
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 51749296}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.24057, y: 1.57634, z: -9.52352}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &69384194
 Mesh:
   m_ObjectHideFlags: 0
@@ -9410,158 +9582,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 560736981}
   m_Mesh: {fileID: -1579241630799410176, guid: a6749e5e052ca264897ddef81c138769, type: 3}
---- !u!1 &580219167
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 580219169}
-  - component: {fileID: 580219168}
-  m_Layer: 0
-  m_Name: SoundManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &580219168
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 580219167}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7e864c149542fa84fab0b37b4481c3fd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
-  _footstepEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: e483c99463bbfe54abc4dd67dc0a909e, type: 2}
-  _jumpUpEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 743307ab4422d7040a011aded5cf79ed, type: 2}
-  _jumpDownEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 9b9c261302b32c34a9fda28afe8320c1, type: 2}
-  _deathEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 567d58a0979eeb0429fe6a1b7f41d129, type: 2}
-  _symbiosisLoopEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: bbe1fc8d33dd22340b6277d1a676c0c9, type: 2}
-  _symbiosisStopEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 9fd6500f22bec7b4d9ad658bcc1dc139, type: 2}
-  _symbiosisSuccesfulEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 82845fd3f85ca764d856d37193eec35b, type: 2}
-  _symbiosisState:
-    idInternal: 0
-    valueGuidInternal: 
-    groupIdInternal: 0
-    groupGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
-  _normalState:
-    idInternal: 0
-    valueGuidInternal: 
-    groupIdInternal: 0
-    groupGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
-  _menuMusicPlayEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: f6a89d27991c598499bdf75e9580fac2, type: 2}
-  _menuMusicStopEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 3f306114c2a65394abe99918c37e9dd6, type: 2}
-  _ambientPlayEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 80c37b03169c01e418836b8b062cdcd2, type: 2}
-  _ambientStopEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 5840e4a9c0c2caf4d88beca8e3dd6435, type: 2}
-  _uiButton:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 287aa42c3b8070040b63734a3282fd70, type: 2}
-  _windPlayEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: c40caa50b88fad84c850f1d0a341919a, type: 2}
-  _windStopEvent:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 9db4c4623f41c4f46b89d9953116b421, type: 2}
-  _fallSpeedRtpc:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 2aacea5f65d284f4db17d5d6c323434c, type: 2}
-  _buttonPlay:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: b1650d637b49d8840a9146e1d9ff2f5f, type: 2}
-  _doorPlay:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 777f8971bb83e134bba80930fe14da07, type: 2}
-  _plateUpPlay:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 5d841342449e8254d8ec30143b453d50, type: 2}
-  _plateDownPlay:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 147042afb1499b447a73d1fc4b8affe4, type: 2}
-  _timelinePause:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 9137c49fe1501e247bd5c7eb1ac93bcb, type: 2}
-  _timelineResume:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: e69321be5b4bfe743812875033fd3b1f, type: 2}
-  _symbiosisGravityEffect:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: f61ee7e7f79cc384282ebf969062c9e7, type: 2}
-  _symbiosisSpeedEffect:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: bfab6b4bcbd2d2d4a9ee114e1ff34b13, type: 2}
-  _symbiosisKarlikovostEffect:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: a41f5b3059847bc4ea87314c0a52f64d, type: 2}
---- !u!4 &580219169
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 580219167}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.24057, y: 1.57634, z: -9.52352}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &582224607
 GameObject:
   m_ObjectHideFlags: 0
@@ -37971,7 +37991,7 @@ SceneRoots:
   - {fileID: 504197600}
   - {fileID: 1428339898}
   - {fileID: 1529170818}
-  - {fileID: 580219169}
+  - {fileID: 51749298}
   - {fileID: 1009956888}
   - {fileID: 834624385}
   - {fileID: 8444263916897325395}

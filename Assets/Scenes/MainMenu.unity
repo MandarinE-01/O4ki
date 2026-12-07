@@ -6870,15 +6870,35 @@ MonoBehaviour:
   _symbiosisGravityEffect:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: f61ee7e7f79cc384282ebf969062c9e7, type: 2}
   _symbiosisSpeedEffect:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: bfab6b4bcbd2d2d4a9ee114e1ff34b13, type: 2}
   _symbiosisKarlikovostEffect:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: a41f5b3059847bc4ea87314c0a52f64d, type: 2}
+  _platformMoveEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 0d1dbac34cc0ae04cab514e4f1699bfe, type: 2}
+  _platformStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 081311f677d07d8469f39d689b1e3a10, type: 2}
+  _ShakeStartEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e16b200bc01b3ba4285a95ecb1502ea3, type: 2}
+  _ShakeStopEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 432dc474521ff14458b8a8e65cc4a91d, type: 2}
+  _DropPlatformEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f093b00374a1d2d4e8eeaec2a2935716, type: 2}
 --- !u!4 &1745054383
 Transform:
   m_ObjectHideFlags: 0

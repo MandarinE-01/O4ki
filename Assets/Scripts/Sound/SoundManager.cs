@@ -48,6 +48,15 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AK.Wwise.RTPC _symbiosisSpeedEffect;
     [SerializeField] private AK.Wwise.RTPC _symbiosisKarlikovostEffect;
 
+    [Header("Platforms")]
+    [SerializeField] private AK.Wwise.Event _platformMoveEvent;
+    [SerializeField] private AK.Wwise.Event _platformStopEvent;
+    [SerializeField] private AK.Wwise.Event _ShakeStartEvent;
+    [SerializeField] private AK.Wwise.Event _ShakeStopEvent;
+    [SerializeField] private AK.Wwise.Event _DropPlatformEvent;
+
+
+
     void Awake()
     {
         if (Instance != null)
@@ -171,5 +180,25 @@ public class SoundManager : MonoBehaviour
     public void SetEffectKarlikovost(float effect)
     {
         _symbiosisKarlikovostEffect.SetGlobalValue(effect);
+    }
+    public void platformStartMove(GameObject source)
+    {
+        _platformMoveEvent.Post(source);
+    }
+    public void platformStopMove(GameObject source)
+    {
+        _platformStopEvent.Post(source);
+    }
+    public void platformShakeStart(GameObject source)
+    {
+        _ShakeStartEvent.Post(source);
+    }
+    public void platformShakeStop(GameObject source)
+    {
+        _ShakeStopEvent.Post(source);
+    }
+    public void platformDrop(GameObject source)
+    {
+        _DropPlatformEvent.Post(source);
     }
 }
