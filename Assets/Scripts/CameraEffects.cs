@@ -23,12 +23,64 @@ public class CameraEffects : MonoBehaviour
     private Coroutine speedRoutine;
     private Coroutine gravityRoutine;
     private Coroutine scaleRoutine;
+    private bool speedEffectActive;
+    private bool gravityEffectActive;
+    private bool scaleEffectActive;
+    private bool followZoomWasEnabled;
+    private float originalFOV;
+    private float originalBloomWeight;
+    private float originalVignetteWeight;
+
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+        speedRoutine = null;
+        gravityRoutine = null;
+        scaleRoutine = null;
+
+        if (speedEffectActive)
+        {
+            if (cinemachineCamera != null)
+                cinemachineCamera.Lens.FieldOfView = originalFOV;
+            if (followZoom != null)
+                followZoom.enabled = followZoomWasEnabled;
+            speedEffectActive = false;
+        }
+
+        if (gravityEffectActive)
+        {
+            if (bloomVolume != null)
+                bloomVolume.weight = originalBloomWeight;
+            gravityEffectActive = false;
+        }
+
+        if (scaleEffectActive)
+        {
+            if (vignetteVolume != null)
+                vignetteVolume.weight = originalVignetteWeight;
+            scaleEffectActive = false;
+        }
+    }
 
     // 1. ЭФФЕКТ СКОРОСТИ
     public void StartSpeedEffect(float duration)
     {
+        if (cinemachineCamera == null)
+        {
+            Debug.LogError("Не назначена Cinemachine Camera для эффекта скорости.", this);
+            return;
+        }
+
+        if (!speedEffectActive)
+        {
+            originalFOV = normalFOV;
+            followZoomWasEnabled = followZoom != null && followZoom.enabled;
+            speedEffectActive = true;
+        }
+
         if (speedRoutine != null) StopCoroutine(speedRoutine);
-        speedRoutine = StartCoroutine(SpeedEffectRoutine(duration));
+        if (followZoom != null) followZoom.enabled = false;
+        speedRoutine = StartCoroutine(SpeedEffectRoutine(Mathf.Max(0f, duration)));
     }
 
     private IEnumerator SpeedEffectRoutine(float duration)
@@ -41,42 +93,70 @@ public class CameraEffects : MonoBehaviour
         // Ждем действия эффекта
         yield return new WaitForSeconds(duration);
 
-        // Плавно возвращаем FOV
-        yield return StartCoroutine(ChangeFOVRoutine(normalFOV, fadeDuration));
+        // Плавно возвращаем исходный FOV
+        yield return StartCoroutine(ChangeFOVRoutine(originalFOV, fadeDuration));
 
-        if (followZoom != null) followZoom.enabled = true;
+        if (followZoom != null) followZoom.enabled = followZoomWasEnabled;
+        speedEffectActive = false;
+        speedRoutine = null;
     }
 
     // 2. ЭФФЕКТ ГРАВИТАЦИИ (Плавный Bloom)
     public void StartGravityEffect(float duration)
     {
+        if (bloomVolume == null)
+        {
+            Debug.LogError("Не назначен Volume Bloom для эффекта гравитации.", this);
+            return;
+        }
+
+        if (!gravityEffectActive)
+        {
+            originalBloomWeight = bloomVolume.weight;
+            gravityEffectActive = true;
+        }
+
         if (gravityRoutine != null) StopCoroutine(gravityRoutine);
-        gravityRoutine = StartCoroutine(GravityEffectRoutine(duration));
+        gravityRoutine = StartCoroutine(GravityEffectRoutine(Mathf.Max(0f, duration)));
     }
 
     private IEnumerator GravityEffectRoutine(float duration)
     {
-        // Плавно включаем Bloom (weight от 0 до 1)
         yield return StartCoroutine(FadeVolumeRoutine(bloomVolume, 1f, fadeDuration));
-
         yield return new WaitForSeconds(duration);
+        yield return StartCoroutine(FadeVolumeRoutine(bloomVolume, originalBloomWeight, fadeDuration));
 
-        // Плавно выключаем Bloom (weight от 1 до 0)
-        yield return StartCoroutine(FadeVolumeRoutine(bloomVolume, 0f, fadeDuration));
+        gravityEffectActive = false;
+        gravityRoutine = null;
     }
 
     // 3. ЭФФЕКТ КАРЛИКОВОСТИ (Плавный Vignette)
     public void StartScaleEffect(float duration)
     {
+        if (vignetteVolume == null)
+        {
+            Debug.LogError("Не назначен Volume Vignette для эффекта масштаба.", this);
+            return;
+        }
+
+        if (!scaleEffectActive)
+        {
+            originalVignetteWeight = vignetteVolume.weight;
+            scaleEffectActive = true;
+        }
+
         if (scaleRoutine != null) StopCoroutine(scaleRoutine);
-        scaleRoutine = StartCoroutine(ScaleEffectRoutine(duration));
+        scaleRoutine = StartCoroutine(ScaleEffectRoutine(Mathf.Max(0f, duration)));
     }
 
     private IEnumerator ScaleEffectRoutine(float duration)
     {
         yield return StartCoroutine(FadeVolumeRoutine(vignetteVolume, 1f, fadeDuration));
         yield return new WaitForSeconds(duration);
-        yield return StartCoroutine(FadeVolumeRoutine(vignetteVolume, 0f, fadeDuration));
+        yield return StartCoroutine(FadeVolumeRoutine(vignetteVolume, originalVignetteWeight, fadeDuration));
+
+        scaleEffectActive = false;
+        scaleRoutine = null;
     }
 
     // --- ВСПОМОГАТЕЛЬНЫЕ МЕТОДЫ ДЛЯ ПЛАВНОСТИ ---

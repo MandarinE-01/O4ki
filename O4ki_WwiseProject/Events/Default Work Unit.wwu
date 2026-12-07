@@ -476,7 +476,7 @@
 								<Action Name="" ID="{A32B31C3-2259-464E-94F3-1F7E575D8674}" ShortID="845105990">
 									<PropertyList>
 										<Property Name="FadeInCurve" Type="int16" Value="7"/>
-										<Property Name="FadeTime" Type="Real64" Value="0.7"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.35"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">
@@ -492,7 +492,7 @@
 									<PropertyList>
 										<Property Name="ActionType" Type="int16" Value="2"/>
 										<Property Name="FadeOutCurve" Type="int16" Value="1"/>
-										<Property Name="FadeTime" Type="Real64" Value="0.7"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.35"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">

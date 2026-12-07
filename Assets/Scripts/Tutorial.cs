@@ -59,32 +59,29 @@ public class Tutorial : MonoBehaviour
     private void OnEnable()
     {
         if (cutscene != null)
+        {
             cutscene.played += OnCutscenePlayed;
+            cutscene.stopped += OnCutsceneStopped;
+        }
     }
 
     private void OnDisable()
     {
         if (cutscene != null)
+        {
             cutscene.played -= OnCutscenePlayed;
-
-        if (_delayCoroutine != null)
-        {
-            StopCoroutine(_delayCoroutine);
-            _delayCoroutine = null;
+            cutscene.stopped -= OnCutsceneStopped;
         }
 
-        if (_tutorialCoroutine != null)
-        {
-            StopCoroutine(_tutorialCoroutine);
-            _tutorialCoroutine = null;
-        }
+        StopTutorialCoroutines();
+        HideTutorial();
     }
 
     private void Start()
     {
         if (cutscene == null)
         {
-            ShowTutorial();
+            Debug.LogError("Не назначена катсцена для туториала.", this);
             return;
         }
 
@@ -99,13 +96,47 @@ public class Tutorial : MonoBehaviour
 
     private void CheckCutsceneStarted()
     {
-        if (cutscene.state == PlayState.Playing || cutscene.time > 0d)
+        if (cutscene.state == PlayState.Playing)
             ScheduleTutorial();
     }
 
     private void OnCutscenePlayed(PlayableDirector director)
     {
         ScheduleTutorial();
+    }
+
+    private void OnCutsceneStopped(PlayableDirector director)
+    {
+        StopTutorialCoroutines();
+        HideTutorial();
+        _hasStarted = false;
+    }
+
+    private void StopTutorialCoroutines()
+    {
+        if (_delayCoroutine != null)
+        {
+            StopCoroutine(_delayCoroutine);
+            _delayCoroutine = null;
+        }
+
+        if (_tutorialCoroutine != null)
+        {
+            StopCoroutine(_tutorialCoroutine);
+            _tutorialCoroutine = null;
+        }
+    }
+
+    private void HideTutorial()
+    {
+        if (tutorialGroup != null)
+        {
+            SetAlpha(0f);
+            tutorialGroup.interactable = false;
+            tutorialGroup.blocksRaycasts = false;
+        }
+
+        SetTutorialTextsActive(false);
     }
 
     private void ScheduleTutorial()
@@ -122,12 +153,13 @@ public class Tutorial : MonoBehaviour
             yield return new WaitForSecondsRealtime(delayAfterCutsceneStarts);
 
         _delayCoroutine = null;
-        ShowTutorial();
+        if (cutscene != null && cutscene.state == PlayState.Playing)
+            ShowTutorial();
     }
 
     public void ShowTutorial()
     {
-        if (_hasStarted || !isActiveAndEnabled)
+        if (_hasStarted || !isActiveAndEnabled || cutscene == null || cutscene.state != PlayState.Playing)
             return;
 
         _hasStarted = true;
