@@ -74,7 +74,10 @@ public class MovementScript : MonoBehaviour
     private readonly List<SporeMaterialTarget> _sporeMaterialTargets = new List<SporeMaterialTarget>();
     private MaterialPropertyBlock _sporePropertyBlock;
 
-    public UnityEvent onSpawn;
+    [Header("События игрока")]
+    public UnityEvent onDeath;
+    public UnityEvent onRespawn;
+    [SerializeField] private UnityEvent onSpawn;
 
     private void Awake()
     {
@@ -207,7 +210,7 @@ public class MovementScript : MonoBehaviour
             TeleportPlayer(spawnPos, transform.rotation); // Вращение можно тоже сохранить, если нужно
         }
 
-        TriggerSpawn();
+
     }
 
     void Update()
@@ -477,6 +480,7 @@ public class MovementScript : MonoBehaviour
         Cursor.visible = true;
 
         OnDie?.Invoke();
+        onDeath?.Invoke();
         if (SoundManager.Instance != null)
         {
             SoundManager.Instance.StopWind(gameObject);
@@ -531,5 +535,6 @@ public class MovementScript : MonoBehaviour
     public void TriggerSpawn()
     {
         onSpawn?.Invoke();
+        onRespawn?.Invoke();
     }
 }
