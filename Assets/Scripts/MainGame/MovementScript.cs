@@ -55,6 +55,25 @@ public class MovementScript : MonoBehaviour
     float _gravityEffectEndTime, _gravityEffectDuration;
     float _scaleEffectEndTime, _scaleEffectDuration;
 
+    private static readonly int Spore1AmountId = Shader.PropertyToID("_Spore1Amount");
+    private static readonly int Spore2AmountId = Shader.PropertyToID("_Spore2Amount");
+    private static readonly int Spore3AmountId = Shader.PropertyToID("_Spore3Amount");
+    [SerializeField, Min(0f)] private float sporeTransitionDuration = 0.35f;
+    private readonly Dictionary<int, float> _sporeAmounts = new Dictionary<int, float>();
+    private readonly Dictionary<int, Coroutine> _sporeAnimations = new Dictionary<int, Coroutine>();
+    private const int GravitySporeMask = 1;
+    private const int SpeedSporeMask = 2;
+    private const int ScaleSporeMask = 4;
+
+    private struct SporeMaterialTarget
+    {
+        public Renderer Renderer;
+        public int PropertyMask;
+    }
+
+    private readonly List<SporeMaterialTarget> _sporeMaterialTargets = new List<SporeMaterialTarget>();
+    private MaterialPropertyBlock _sporePropertyBlock;
+
     public UnityEvent onSpawn;
 
     private void Awake()
@@ -65,6 +84,107 @@ public class MovementScript : MonoBehaviour
             return;
         }
         Instance = this;
+        CacheSporeMaterials();
+    }
+
+    private void CacheSporeMaterials()
+    {
+        _sporePropertyBlock = new MaterialPropertyBlock();
+        Renderer[] renderers = GetComponentsInChildren<Renderer>(true);
+
+        foreach (Renderer targetRenderer in renderers)
+        {
+            int propertyMask = 0;
+            foreach (Material material in targetRenderer.sharedMaterials)
+            {
+                if (material == null)
+                    continue;
+
+                if (material.HasProperty(Spore1AmountId)) propertyMask |= GravitySporeMask;
+                if (material.HasProperty(Spore2AmountId)) propertyMask |= SpeedSporeMask;
+                if (material.HasProperty(Spore3AmountId)) propertyMask |= ScaleSporeMask;
+            }
+
+            if (propertyMask != 0)
+            {
+                _sporeMaterialTargets.Add(new SporeMaterialTarget
+                {
+                    Renderer = targetRenderer,
+                    PropertyMask = propertyMask
+                });
+            }
+        }
+
+        SetSporeAmount(GravitySporeMask, Spore1AmountId, 0f);
+        SetSporeAmount(SpeedSporeMask, Spore2AmountId, 0f);
+        SetSporeAmount(ScaleSporeMask, Spore3AmountId, 0f);
+
+        if (_sporeMaterialTargets.Count == 0)
+            Debug.LogWarning("No player materials expose the FadeShader Spore Amount properties. Assign FadeShader to a player material to show symbiosis spores.", this);
+    }
+
+    private void SetSporeAmount(int propertyMask, int propertyId, float amount)
+    {
+        _sporeAmounts[propertyId] = amount;
+        foreach (SporeMaterialTarget target in _sporeMaterialTargets)
+        {
+            if ((target.PropertyMask & propertyMask) == 0 || target.Renderer == null)
+                continue;
+
+            target.Renderer.GetPropertyBlock(_sporePropertyBlock);
+            _sporePropertyBlock.SetFloat(propertyId, amount);
+            target.Renderer.SetPropertyBlock(_sporePropertyBlock);
+        }
+    }
+
+    private void AnimateSporeAmount(int propertyMask, int propertyId, float targetAmount)
+    {
+        if (_sporeAnimations.TryGetValue(propertyId, out Coroutine currentAnimation))
+        {
+            StopCoroutine(currentAnimation);
+        }
+
+        float startAmount = _sporeAmounts.TryGetValue(propertyId, out float currentAmount) ? currentAmount : 0f;
+        if (sporeTransitionDuration <= 0f)
+        {
+            SetSporeAmount(propertyMask, propertyId, targetAmount);
+            _sporeAnimations.Remove(propertyId);
+            return;
+        }
+
+        _sporeAnimations[propertyId] = StartCoroutine(AnimateSporeAmountCoroutine(
+            propertyMask, propertyId, startAmount, targetAmount));
+    }
+
+    private IEnumerator AnimateSporeAmountCoroutine(int propertyMask, int propertyId, float startAmount, float targetAmount)
+    {
+        float elapsed = 0f;
+        while (elapsed < sporeTransitionDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / sporeTransitionDuration);
+            t = t * t * (3f - 2f * t);
+            SetSporeAmount(propertyMask, propertyId, Mathf.Lerp(startAmount, targetAmount, t));
+            yield return null;
+        }
+
+        SetSporeAmount(propertyMask, propertyId, targetAmount);
+        _sporeAnimations.Remove(propertyId);
+    }
+
+    private static void PlayEffectParticles(ParticleSystem particleSystem)
+    {
+        if (particleSystem == null)
+            return;
+
+        particleSystem.Clear(true);
+        particleSystem.Play(true);
+    }
+
+    private static void StopEffectParticles(ParticleSystem particleSystem)
+    {
+        if (particleSystem != null)
+            particleSystem.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
     }
 
     void Start()
@@ -193,12 +313,13 @@ public class MovementScript : MonoBehaviour
 
     public void ApplySpeedMnozitel(float mnozitel, float duration)
     {
+        AnimateSporeAmount(SpeedSporeMask, Spore2AmountId, 1f);
         if (_speedBoostRoutine != null)
         {
             StopCoroutine(_speedBoostRoutine);
         }
 
-        if (PlayerParticleSystemGreen != null) PlayerParticleSystemGreen.Play(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+        PlayEffectParticles(PlayerParticleSystemGreen); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
         _speedEffectDuration = duration;
         _speedEffectEndTime = Time.time + duration;
@@ -214,17 +335,19 @@ public class MovementScript : MonoBehaviour
         _speedEffectDuration = 0f;
         _speedBoostRoutine = null;
 
-        if (PlayerParticleSystemGreen != null) PlayerParticleSystemGreen.Stop(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+        StopEffectParticles(PlayerParticleSystemGreen); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
+        AnimateSporeAmount(SpeedSporeMask, Spore2AmountId, 0f);
         OnSpeedEffectEnded?.Invoke();
     }
 
     public void ApplyGravityEffect(float floatGravity, float fastFallGravity, float heightThreshold, float duration)
     {
+        AnimateSporeAmount(GravitySporeMask, Spore1AmountId, 1f);
         if (_gravityRoutine != null)
             StopCoroutine(_gravityRoutine);
 
-        if (PlayerParticleSystemBlue != null) PlayerParticleSystemBlue.Play(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+        PlayEffectParticles(PlayerParticleSystemBlue); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
         _gravityEffectDuration = duration;
         _gravityEffectEndTime = Time.time + duration;
@@ -252,17 +375,19 @@ public class MovementScript : MonoBehaviour
         gravity = _baseGravity;
         _gravityEffectDuration = 0f;
         _gravityRoutine = null;
-
+        StopEffectParticles(PlayerParticleSystemBlue);
         if (PlayerParticleSystemBlue != null) PlayerParticleSystemBlue.Stop(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
+        AnimateSporeAmount(GravitySporeMask, Spore1AmountId, 0f);
         OnGravityEffectEnded?.Invoke();
     }
 
     public void ApplyScaleEffect(float Mnozitel, float duration)
     {
+        AnimateSporeAmount(ScaleSporeMask, Spore3AmountId, 1f);
         if (_scaleRoutine != null) StopCoroutine(_scaleRoutine);
 
-        if (PlayerParticleSystemPurple != null) PlayerParticleSystemPurple.Play(); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
+        PlayEffectParticles(PlayerParticleSystemPurple); // <--- ÄÎÁÀÂÈÒÜ ÑÞÄÀ
 
         _scaleEffectDuration = 0f;
         _scaleEffectEndTime = 0f;
@@ -294,7 +419,9 @@ public class MovementScript : MonoBehaviour
 
         if (!HasRoomAbove(_baseScale))
         {
+            StopEffectParticles(PlayerParticleSystemPurple);
             Die("Èãðîê çàñòðÿë");
+            AnimateSporeAmount(ScaleSporeMask, Spore3AmountId, 0f);
             _scaleRoutine = null;
             yield break;
         }
@@ -307,7 +434,8 @@ public class MovementScript : MonoBehaviour
         }
         transform.localScale = _baseScale;
         _scaleRoutine = null;
-        if (PlayerParticleSystemBlue != null) PlayerParticleSystemBlue.Stop();
+        StopEffectParticles(PlayerParticleSystemPurple);
+        AnimateSporeAmount(ScaleSporeMask, Spore3AmountId, 0f);
         OnScaleEffectEnded?.Invoke();
     }
 

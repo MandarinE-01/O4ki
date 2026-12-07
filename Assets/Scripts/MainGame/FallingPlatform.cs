@@ -61,6 +61,9 @@ public class FallingPlatform : MonoBehaviour
         if (shakeTime > 0f)
         {
             onShake?.Invoke();
+            if (SoundManager.Instance != null)
+                SoundManager.Instance.platformShakeStart(gameObject);
+
             float elapsed = 0f;
             while (elapsed < shakeTime)
             {
@@ -71,9 +74,13 @@ public class FallingPlatform : MonoBehaviour
                 yield return null;
             }
             platformMesh.position = _startPos;
+            if (SoundManager.Instance != null)
+                SoundManager.Instance.platformShakeStop(gameObject);
         }
 
         onFall?.Invoke();
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.platformDrop(gameObject);
         yield return StartCoroutine(MoveTo(_startPos, _downPos, fallTime, true));
 
         onLand?.Invoke();
