@@ -8,14 +8,20 @@ public class Checkpoint : MonoBehaviour
 
     public UnityEvent onCheckpointActivated;
 
+    private bool _hasBeenTriggered;
+
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag(playerTag))
+        if (_hasBeenTriggered || !other.CompareTag(playerTag))
         {
-            Transform targetPoint = respawnPoint != null ? respawnPoint : transform;
+            return;
+        }
 
-            CheckpointManager.SaveCheckpoint(targetPoint.position, targetPoint.rotation);
+        _hasBeenTriggered = true;
+        Transform targetPoint = respawnPoint != null ? respawnPoint : transform;
 
+        if (CheckpointData.SaveCheckpoint(targetPoint.position, targetPoint.rotation))
+        {
             onCheckpointActivated?.Invoke();
         }
     }

@@ -199,11 +199,11 @@ public class MovementScript : MonoBehaviour
 
         _airPeakY = transform.position.y;
 
-        if (CheckpointManager.HasSavedGame())
+        if (CheckpointData.HasSavedGame())
         {
             if (cutscene != null)
                 cutscene.SetActive(false);
-            Vector3 spawnPos = CheckpointManager.GetSpawnPosition();
+            Vector3 spawnPos = CheckpointData.GetSpawnPosition();
             TeleportPlayer(spawnPos, transform.rotation); // Вращение можно тоже сохранить, если нужно
         }
 

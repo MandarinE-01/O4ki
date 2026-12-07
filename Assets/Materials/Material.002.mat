@@ -29,15 +29,15 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Spore1Tex:
-        m_Texture: {fileID: 2800000, guid: 8186ead0c8ff2704199a696ea03f0f9d, type: 3}
+        m_Texture: {fileID: 2800000, guid: cd2d6d951c0e88647b62dd0a2bad57dc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Spore2Tex:
-        m_Texture: {fileID: 2800000, guid: 4987889d30c79e148a18a228ced20cdd, type: 3}
+        m_Texture: {fileID: 2800000, guid: 5f09b62ad744191449a0ed3da11c17d7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Spore3Tex:
-        m_Texture: {fileID: 2800000, guid: 1418ef317eb83f541b595299166a0b5e, type: 3}
+        m_Texture: {fileID: 2800000, guid: be9f03f369d55b9418cebcfa540189c6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
