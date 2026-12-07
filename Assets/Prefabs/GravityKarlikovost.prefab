@@ -702,7 +702,8 @@ MonoBehaviour:
   scaleMnozitel: 0.5
   effectDuration: 10
   holdDuration: 1
-  animationDuration: 0.4
+  animationDuration: 0.9
+  mushroomEffectDistance: 2
 --- !u!1001 &642339636177126300
 PrefabInstance:
   m_ObjectHideFlags: 0

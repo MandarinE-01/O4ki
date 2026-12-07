@@ -371,6 +371,9 @@ MonoBehaviour:
   speedDuration: 5
   duration: 3
   animationDuration: 0.4
+  mushroomEffectDistance: 4
+  maximumMushroomShakeAngle: 12
+  mushroomShakeInterval: 0.15
 --- !u!1 &6164881654662781814
 GameObject:
   m_ObjectHideFlags: 0
