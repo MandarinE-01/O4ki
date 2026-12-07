@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2287044975",
+    "Type": "Event",
+    "GUID": "{AA4DADD0-A5C1-4EF0-AB83-82AA75C4BA10}",
+    "Language": "SFX",
+    "Hash": "{F7BC2EE6-23FA-6408-15A0-304BD8188D6C}",
+    "ObjectPath": "Stop_ShakeDropPlate",
+    "ShortName": "Stop_ShakeDropPlate",
+    "Path": "Event/Stop_ShakeDropPlate.bnk",
+    "Events": [
+     {
+      "Id": "2287044975",
+      "Name": "Stop_ShakeDropPlate",
+      "ObjectPath": "\\Events\\Default Work Unit\\DropPlate\\Stop_ShakeDropPlate",
+      "GUID": "{AA4DADD0-A5C1-4EF0-AB83-82AA75C4BA10}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{959AA83B-7309-3EED-4DB1-D580450D1517}"
+ }
+}

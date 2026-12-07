@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "29931417",
+    "Type": "Event",
+    "GUID": "{58E9DBCB-94B3-4B0E-9FE4-D08DE086EA63}",
+    "Language": "SFX",
+    "Hash": "{05576143-D3AD-28F9-CADF-2F5FB49632B4}",
+    "ObjectPath": "Play_ShakeDropPlate",
+    "ShortName": "Play_ShakeDropPlate",
+    "Path": "Event/Play_ShakeDropPlate.bnk",
+    "Media": [
+     {
+      "Id": "506054373",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "ShakeDropPlate.wav",
+      "Path": "Media/506054373.wem",
+      "CachePath": "81/{81F97A9D-7AC0-9E4E-99A4-D3375F870B81}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "29931417",
+      "Name": "Play_ShakeDropPlate",
+      "ObjectPath": "\\Events\\Default Work Unit\\DropPlate\\Play_ShakeDropPlate",
+      "GUID": "{58E9DBCB-94B3-4B0E-9FE4-D08DE086EA63}",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "506054373"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{C9B81BC6-A288-ED89-C42C-FFAB587AE467}"
+ }
+}

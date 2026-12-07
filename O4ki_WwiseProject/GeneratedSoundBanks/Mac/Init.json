@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{272ECB0F-4E1D-8130-56BE-D9E7965C5D77}",
+    "Hash": "{DFB07B89-5C12-0BAE-0244-855AD918A509}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -19,7 +19,7 @@
       {
        "Id": "388158871",
        "Name": "RoomVerb (Custom)",
-       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SFX\\SFX_Speaker\\[4 - RoomVerb]\\RoomVerb (Custom)",
+       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SFX\\SFX_Speaker\\[3 - RoomVerb]\\RoomVerb (Custom)",
        "GUID": "{053EDD60-38D3-4F83-92AD-83F1B7E67723}",
        "LibName": "Wwise RoomVerb",
        "LibId": "7733251"
@@ -233,6 +233,6 @@
     ]
    }
   ],
-  "FileHash": "{39DEBBC3-AE18-506A-C865-3A218F57D567}"
+  "FileHash": "{78447A1A-BF72-F126-F47D-6DAD4D7E8352}"
  }
 }

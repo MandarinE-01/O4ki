@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2528074556	Play_DropPlatform			\Default Work Unit\DropPlate\Play_DropPlatform	
+

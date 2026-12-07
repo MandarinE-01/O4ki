@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2528074556",
+    "Type": "Event",
+    "GUID": "{92FDB2E8-7AB7-4DAA-87AF-755847F532E7}",
+    "Language": "SFX",
+    "Hash": "{97D02F7A-FE80-8964-5ED6-00E1BD6C9FAA}",
+    "ObjectPath": "Play_DropPlatform",
+    "ShortName": "Play_DropPlatform",
+    "Path": "Event/Play_DropPlatform.bnk",
+    "Media": [
+     {
+      "Id": "189582512",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "DropPlatform.wav",
+      "Path": "Media/189582512.wem",
+      "CachePath": "A9/{A9308BEF-81A5-AD0E-0F78-9EF05F2AE350}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2528074556",
+      "Name": "Play_DropPlatform",
+      "ObjectPath": "\\Events\\Default Work Unit\\DropPlate\\Play_DropPlatform",
+      "GUID": "{92FDB2E8-7AB7-4DAA-87AF-755847F532E7}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.5095238",
+      "DurationMax": "0.5095238",
+      "MediaRefs": [
+       {
+        "Id": "189582512"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{FBF9C47A-799A-0C79-E6DB-47D239E5AE9B}"
+ }
+}
