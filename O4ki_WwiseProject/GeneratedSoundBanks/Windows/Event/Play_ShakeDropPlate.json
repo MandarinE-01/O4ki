@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{58E9DBCB-94B3-4B0E-9FE4-D08DE086EA63}",
     "Language": "SFX",
-    "Hash": "{05576143-D3AD-28F9-CADF-2F5FB49632B4}",
+    "Hash": "{FE4E845F-4A88-3637-71EA-C3489B436966}",
     "ObjectPath": "Play_ShakeDropPlate",
     "ShortName": "Play_ShakeDropPlate",
     "Path": "Event/Play_ShakeDropPlate.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{C9B81BC6-A288-ED89-C42C-FFAB587AE467}"
+  "FileHash": "{124D9CE4-9F45-7B6A-1092-4B0A4B03BE3C}"
  }
 }

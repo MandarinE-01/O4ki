@@ -476,7 +476,7 @@
 								<Action Name="" ID="{A32B31C3-2259-464E-94F3-1F7E575D8674}" ShortID="845105990">
 									<PropertyList>
 										<Property Name="FadeInCurve" Type="int16" Value="7"/>
-										<Property Name="FadeTime" Type="Real64" Value="0.2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.7"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">
@@ -492,11 +492,53 @@
 									<PropertyList>
 										<Property Name="ActionType" Type="int16" Value="2"/>
 										<Property Name="FadeOutCurve" Type="int16" Value="1"/>
-										<Property Name="FadeTime" Type="Real64" Value="0.3"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.7"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="FlyingPlatform" ID="{7651BC85-9E3F-4960-A5BF-837A6964A74D}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="DropPlate" ID="{75957181-19C2-425E-9A6E-E48C20F53240}" ShortID="30955230">
+					<ChildrenList>
+						<Event Name="Play_DropPlatform" ID="{92FDB2E8-7AB7-4DAA-87AF-755847F532E7}">
+							<ChildrenList>
+								<Action Name="" ID="{CBCE4B4B-6AD3-4DAC-AAAA-99BBD205B3EB}" ShortID="36438964">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="DropPlatform" ID="{95E91190-6ACF-439D-BC8F-84D88B64A68B}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_ShakeDropPlate" ID="{58E9DBCB-94B3-4B0E-9FE4-D08DE086EA63}">
+							<ChildrenList>
+								<Action Name="" ID="{47D2B8E7-2997-4A32-9523-70CBCC332097}" ShortID="946728292">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ShakeDropPlate" ID="{C98D186E-6CF7-440D-A632-D8B094FD0C31}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_ShakeDropPlate" ID="{AA4DADD0-A5C1-4EF0-AB83-82AA75C4BA10}">
+							<ChildrenList>
+								<Action Name="" ID="{6542E6F7-F188-4F46-9858-0D25E1C14B20}" ShortID="613716030">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ShakeDropPlate" ID="{C98D186E-6CF7-440D-A632-D8B094FD0C31}" WorkUnitID="{38611E52-B7C3-4909-BAE2-E0D7E1129B70}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
