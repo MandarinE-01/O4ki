@@ -1,5 +1,37 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2773210932849500751
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5708104831516583128}
+  m_Layer: 0
+  m_Name: MushRoom
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5708104831516583128
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2773210932849500751}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4311871191009915253}
+  m_Father: {fileID: 2452102875596953928}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3607850330832672738
 GameObject:
   m_ObjectHideFlags: 0
@@ -591,8 +623,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 4311871191009915253}
   - {fileID: 6459173026904607593}
+  - {fileID: 5708104831516583128}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &265661963958186672
@@ -629,7 +661,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SymbiosisGravity
   objectFlora: {fileID: 2452102875596953928}
-  animationObject: {fileID: 3502965621532044239}
+  animationObject: {fileID: 2773210932849500751}
   floatGravity: -4
   fastFallGravity: -20
   heightLimit: 3
@@ -679,7 +711,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 2452102875596953928}
+    m_TransformParent: {fileID: 5708104831516583128}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
       propertyPath: m_LocalScale.x
@@ -691,11 +723,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
       propertyPath: m_LocalScale.z
-      value: 10.469364
+      value: 10.469363
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.016
+      value: -0.015999794
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
       propertyPath: m_LocalPosition.y
@@ -703,7 +735,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.007
+      value: 0.0069999695
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
       propertyPath: m_LocalRotation.w
@@ -742,11 +774,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
---- !u!1 &3502965621532044239 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 812a6843b2244d144acc2fed1383c445, type: 3}
-  m_PrefabInstance: {fileID: 4349458532850964126}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &4311871191009915253 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 812a6843b2244d144acc2fed1383c445, type: 3}

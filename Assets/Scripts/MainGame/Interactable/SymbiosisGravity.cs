@@ -52,6 +52,8 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
             Subscribe(movement);
             movement.ApplyGravityEffect(
                 floatGravity, fastFallGravity, heightLimit, effectDuration);
+            if (SoundManager.Instance != null)
+                SoundManager.Instance.SetEffectGravity(1f);
             _animationTarget = animationObject != null ? animationObject : objectFlora.gameObject;
             _animationOriginalScale = _animationTarget.transform.localScale;
             StartCoroutine(SymbiosisAnimation.SquashAndDisappear(_animationTarget, animationDuration));
@@ -77,6 +79,8 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
 
     private void HandleEffectEnded()
     {
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.SetEffectGravity(0f);
         StartCoroutine(RestoreAnimation());
     }
 

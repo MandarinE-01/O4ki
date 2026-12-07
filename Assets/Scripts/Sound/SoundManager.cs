@@ -43,14 +43,10 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AK.Wwise.Event _timelinePause;
     [SerializeField] private AK.Wwise.Event _timelineResume;
 
-    [Header("Male Voice")]
-    [SerializeField] private AK.Wwise.Event _voice001;
-    [SerializeField] private AK.Wwise.Event _voice002;
-    [SerializeField] private AK.Wwise.Event _voice003;
-    [SerializeField] private AK.Wwise.Event _voice004;
-    [SerializeField] private AK.Wwise.Event _voice005;
-    [SerializeField] private AK.Wwise.Event _voice006;
-    [SerializeField] private AK.Wwise.Event _voice007;
+    [Header("Symbiosis Effects")]
+    [SerializeField] private AK.Wwise.RTPC _symbiosisGravityEffect;
+    [SerializeField] private AK.Wwise.RTPC _symbiosisSpeedEffect;
+    [SerializeField] private AK.Wwise.RTPC _symbiosisKarlikovostEffect;
 
     void Awake()
     {
@@ -162,5 +158,18 @@ public class SoundManager : MonoBehaviour
     public void TimelineResume()
     {
         _timelineResume.Post(gameObject);
+    }
+
+    public void SetEffectSpeed(float effect)
+    {
+        _symbiosisSpeedEffect.SetGlobalValue(effect);
+    }
+    public void SetEffectGravity(float effect)
+    {
+        _symbiosisGravityEffect.SetGlobalValue(effect);
+    }
+    public void SetEffectKarlikovost(float effect)
+    {
+        _symbiosisKarlikovostEffect.SetGlobalValue(effect);
     }
 }

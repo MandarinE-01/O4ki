@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2044433186",
+    "Type": "Event",
+    "GUID": "{11EFB6DD-F2AC-470C-A509-A958AC6F8B22}",
+    "Language": "SFX",
+    "Hash": "{0FE5D132-5F2F-A931-D89A-089BE77B2AA3}",
+    "ObjectPath": "Play_FlyingPlatform",
+    "ShortName": "Play_FlyingPlatform",
+    "Path": "Event/Play_FlyingPlatform.bnk",
+    "Media": [
+     {
+      "Id": "1040117516",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "FlyingPlatform.wav",
+      "Path": "Media/1040117516.wem",
+      "CachePath": "18/{18FA0165-0E6F-E08E-9F37-C52CFA217EDC}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2044433186",
+      "Name": "Play_FlyingPlatform",
+      "ObjectPath": "\\Events\\Default Work Unit\\FlyingPlatform\\Play_FlyingPlatform",
+      "GUID": "{11EFB6DD-F2AC-470C-A509-A958AC6F8B22}",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "1040117516"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A0E4F5DD-9F82-DE44-7717-5A2A1C558F5E}"
+ }
+}

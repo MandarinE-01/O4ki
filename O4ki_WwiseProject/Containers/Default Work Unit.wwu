@@ -1212,6 +1212,35 @@
 								</Sound>
 							</ChildrenList>
 						</Folder>
+						<Sound Name="FlyingPlatform" ID="{7651BC85-9E3F-4960-A5BF-837A6964A74D}" ShortID="157022848">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-9</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="FlyingPlatform" ID="{31BB8C4D-6E10-4134-AAC9-20DD5CA0166C}">
+									<Language>SFX</Language>
+									<AudioFile>FlyingPlatform.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1040117516"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="FlyingPlatform" ID="{31BB8C4D-6E10-4134-AAC9-20DD5CA0166C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 					<PositioningInfo>
 						<Position Name="" ID="{3F61827C-469E-466C-B3CB-39740EC2577F}"/>
