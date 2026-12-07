@@ -28,6 +28,18 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Spore1Tex:
+        m_Texture: {fileID: 2800000, guid: 8186ead0c8ff2704199a696ea03f0f9d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Spore2Tex:
+        m_Texture: {fileID: 2800000, guid: 4987889d30c79e148a18a228ced20cdd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Spore3Tex:
+        m_Texture: {fileID: 2800000, guid: 1418ef317eb83f541b595299166a0b5e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats: []
     m_Colors: []
