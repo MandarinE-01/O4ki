@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{14D64F3A-AB89-EB51-62D7-DD10DDBD3DD6}",
+    "Hash": "{5BFD144B-FBC3-555D-5EC6-AD510552F049}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -19,7 +19,7 @@
       {
        "Id": "388158871",
        "Name": "RoomVerb (Custom)",
-       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SFX\\SFX_Speaker\\[4 - RoomVerb]\\RoomVerb (Custom)",
+       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SFX\\SFX_Speaker\\[3 - RoomVerb]\\RoomVerb (Custom)",
        "GUID": "{053EDD60-38D3-4F83-92AD-83F1B7E67723}",
        "LibName": "Wwise RoomVerb",
        "LibId": "7733251"
@@ -43,12 +43,36 @@
      ],
      "ShareSets": [
       {
+       "Id": "642532550",
+       "Name": "New_Pitch_Shifter",
+       "ObjectPath": "\\Effects\\Default Work Unit\\New_Pitch_Shifter",
+       "GUID": "{5B249851-039F-4938-911F-2BFC1DB2184B}",
+       "LibName": "Wwise Pitch Shifter",
+       "LibId": "8912899"
+      },
+      {
        "Id": "1259256166",
        "Name": "New_RoomVerb",
        "ObjectPath": "\\Effects\\Default Work Unit\\New_RoomVerb",
        "GUID": "{F9EE667A-1258-44DC-97C6-31BE08725875}",
        "LibName": "Wwise RoomVerb",
        "LibId": "7733251"
+      },
+      {
+       "Id": "1668731267",
+       "Name": "New_Flanger",
+       "ObjectPath": "\\Effects\\Default Work Unit\\New_Flanger",
+       "GUID": "{DD548CB6-44E3-432B-9ED6-05833942B8D3}",
+       "LibName": "Wwise Flanger",
+       "LibId": "8192003"
+      },
+      {
+       "Id": "2858870717",
+       "Name": "New_Harmonizer_01",
+       "ObjectPath": "\\Effects\\Default Work Unit\\New_Harmonizer_01",
+       "GUID": "{F5BC8255-5FAA-4B1D-8895-724AEE8E4317}",
+       "LibName": "Wwise Harmonizer",
+       "LibId": "9043971"
       },
       {
        "Id": "3435419520",
@@ -83,7 +107,20 @@
       "Id": "393239870",
       "Name": "SFX",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SFX",
-      "GUID": "{EEDCE58A-2188-449E-AEA1-E862A825F00E}"
+      "GUID": "{EEDCE58A-2188-449E-AEA1-E862A825F00E}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "642532550"
+        },
+        {
+         "Id": "1668731267"
+        },
+        {
+         "Id": "2858870717"
+        }
+       ]
+      }
      },
      {
       "Id": "1551306167",
@@ -142,6 +179,15 @@
       "DefaultValue": "0"
      },
      {
+      "Id": "640949982",
+      "Name": "Speed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Speed",
+      "GUID": "{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}",
+      "Min": "0",
+      "Max": "1",
+      "DefaultValue": "0"
+     },
+     {
       "Id": "988953028",
       "Name": "SFXVolume",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\SFXVolume",
@@ -157,6 +203,24 @@
       "GUID": "{E0EE4DA8-54DC-43E2-9C48-3844F704126A}",
       "Min": "0",
       "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2645634722",
+      "Name": "Karlikovost",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Karlikovost",
+      "GUID": "{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}",
+      "Min": "0",
+      "Max": "1",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2685955085",
+      "Name": "Gravity",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Gravity",
+      "GUID": "{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}",
+      "Min": "0",
+      "Max": "1",
       "DefaultValue": "0"
      },
      {
@@ -180,6 +244,6 @@
     ]
    }
   ],
-  "FileHash": "{09D71489-EA6E-3F92-63C0-368E870F9041}"
+  "FileHash": "{AA7DA7F8-3E24-C2A1-0434-F847E9EACC98}"
  }
 }

@@ -25,11 +25,32 @@
     "StaticLib": "AkRoomVerbFX"
    },
    {
+    "LibName": "Wwise Flanger",
+    "LibId": "8192003",
+    "Type": "Effect",
+    "DLL": "AkFlanger",
+    "StaticLib": "AkFlangerFX"
+   },
+   {
     "LibName": "Wwise Guitar Distortion",
     "LibId": "8257539",
     "Type": "Effect",
     "DLL": "AkGuitarDistortion",
     "StaticLib": "AkGuitarDistortionFX"
+   },
+   {
+    "LibName": "Wwise Pitch Shifter",
+    "LibId": "8912899",
+    "Type": "Effect",
+    "DLL": "AkPitchShifter",
+    "StaticLib": "AkPitchShifterFX"
+   },
+   {
+    "LibName": "Wwise Harmonizer",
+    "LibId": "9043971",
+    "Type": "Effect",
+    "DLL": "AkHarmonizer",
+    "StaticLib": "AkHarmonizerFX"
    },
    {
     "LibName": "System",
@@ -42,6 +63,6 @@
     "Type": "AudioDevice"
    }
   ],
-  "FileHash": "{826F21A4-0E55-2273-006A-E8DD8A73CBA2}"
+  "FileHash": "{5FD51589-B9E5-D3FB-D531-62EB4E6F80ED}"
  }
 }

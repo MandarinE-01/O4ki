@@ -1,6 +1,9 @@
 Game Parameter	ID	Name			Wwise Object Path	Notes
+	640949982	Speed			\Default Work Unit\Symbiosys\Speed	
 	988953028	SFXVolume			\Default Work Unit\SFXVolume	
 	2346531308	MusicVolume			\Default Work Unit\MusicVolume	
+	2645634722	Karlikovost			\Default Work Unit\Symbiosys\Karlikovost	
+	2685955085	Gravity			\Default Work Unit\Symbiosys\Gravity	
 	2918011349	MasterVolume			\Default Work Unit\MasterVolume	
 	3415057477	UIVolume			\Default Work Unit\UIVolume	
 
@@ -14,8 +17,11 @@ Audio Bus	ID	Name			Wwise Object Path	Notes
 Effect plug-ins	ID	Name	Type				Notes
 	388158871	RoomVerb (Custom)	Wwise RoomVerb			
 	455947096	Parametric EQ (Custom)	Wwise Parametric EQ			
+	642532550	New_Pitch_Shifter	Wwise Pitch Shifter			
 	893002905	Compressor (Custom)	Wwise Compressor			
 	1259256166	New_RoomVerb	Wwise RoomVerb			
+	1668731267	New_Flanger	Wwise Flanger			
+	2858870717	New_Harmonizer_01	Wwise Harmonizer			
 	3435419520	New_Guitar_Distortion	Wwise Guitar Distortion			
 
 Audio Devices	ID	Name	Type				Notes
