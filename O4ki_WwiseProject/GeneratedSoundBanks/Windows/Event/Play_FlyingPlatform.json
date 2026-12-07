@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{11EFB6DD-F2AC-470C-A509-A958AC6F8B22}",
     "Language": "SFX",
-    "Hash": "{1C31CC5C-376E-989A-5EC0-B6B17236CA73}",
+    "Hash": "{6E4AF045-92F4-AA4F-A90C-D2B6974AFAF9}",
     "ObjectPath": "Play_FlyingPlatform",
     "ShortName": "Play_FlyingPlatform",
     "Path": "Event/Play_FlyingPlatform.bnk",
@@ -41,6 +41,6 @@
     ]
    }
   ],
-  "FileHash": "{DB7E23E4-8E9C-2C56-A24F-BD81EA9605D4}"
+  "FileHash": "{35E5B928-5339-982D-1854-E83C4C19514C}"
  }
 }

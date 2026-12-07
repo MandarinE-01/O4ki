@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{16805EB8-7D34-4181-B2E1-EE517ECF6156}",
     "Language": "SFX",
-    "Hash": "{0CC7C73D-DF9E-9A9B-FE5E-24B954997F28}",
+    "Hash": "{EF835F21-3469-D34D-4BDB-BDBC675D5469}",
     "ObjectPath": "Stop_FlyingPlatform",
     "ShortName": "Stop_FlyingPlatform",
     "Path": "Event/Stop_FlyingPlatform.bnk",
@@ -28,6 +28,6 @@
     ]
    }
   ],
-  "FileHash": "{B180526B-A7AB-5955-48CE-17AC1D3D2757}"
+  "FileHash": "{90573138-E6A7-B747-F5F6-96C3A91C3453}"
  }
 }
