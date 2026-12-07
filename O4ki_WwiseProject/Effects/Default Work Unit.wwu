@@ -32,19 +32,60 @@
 				</Effect>
 				<Effect Name="New_Harmonizer" ID="{0DF5FD82-1460-4D67-8918-F2F562531CFE}" PluginName="Wwise Harmonizer" CompanyID="0" PluginID="138" PluginType="3">
 					<PropertyList>
+						<Property Name="DryLevel" Type="Real32" Value="24"/>
+						<Property Name="SyncDry" Type="bool" Value="False"/>
+						<Property Name="Voice1Gain" Type="Real32" Value="-0.5"/>
 						<Property Name="Voice1Pitch" Type="Real32" Value="-700"/>
 						<Property Name="Voice2Enable" Type="bool" Value="True"/>
 						<Property Name="Voice2Pitch" Type="Real32" Value="500"/>
-						<Property Name="WindowSize" Type="int32" Value="1536"/>
+						<Property Name="WindowSize" Type="int32" Value="2048"/>
 					</PropertyList>
 				</Effect>
 				<Effect Name="New_Flanger" ID="{DD548CB6-44E3-432B-9ED6-05833942B8D3}" PluginName="Wwise Flanger" CompanyID="0" PluginID="125" PluginType="3">
 					<PropertyList>
-						<Property Name="DelayTime" Type="Real32" Value="30.5"/>
-						<Property Name="ModDepth" Type="Real32" Value="24.5"/>
-						<Property Name="ModFrequency" Type="Real32" Value="4.46"/>
+						<Property Name="DelayTime" Type="Real32" Value="50.1"/>
+						<Property Name="FeedBackLevel" Type="Real32" Value="0.6"/>
+						<Property Name="ModDepth" Type="Real32" Value="19.3"/>
+						<Property Name="ModFrequency" Type="Real32" Value="1.52"/>
 						<Property Name="ModSmoothing" Type="Real32" Value="42"/>
+						<Property Name="OutputLevel" Type="Real32" Value="-2"/>
+						<Property Name="WetDryMix" Type="Real32" Value="0"/>
 					</PropertyList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<RTPC Name="" ID="{9B80BD6F-FAB4-482D-9F2D-6B8B050F5284}" ShortID="226079620">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="WetDryMix"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="Karlikovost" ID="{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{A72C6BF0-05AE-430E-AA64-A9138C3BEA01}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="1"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>0</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>100</XPos>
+														<YPos>0</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+						</ObjectList>
+					</ObjectLists>
 				</Effect>
 				<Effect Name="New_Expander" ID="{F9C5A6BD-0317-4E00-BC48-CAEE9A2744F0}" PluginName="Wwise Expander" CompanyID="0" PluginID="109" PluginType="3">
 					<PropertyList>
@@ -52,6 +93,91 @@
 						<Property Name="Ratio" Type="Real32" Value="1.5"/>
 						<Property Name="Threshold" Type="Real32" Value="-96.3"/>
 					</PropertyList>
+				</Effect>
+				<Effect Name="New_Pitch_Shifter" ID="{5B249851-039F-4938-911F-2BFC1DB2184B}" PluginName="Wwise Pitch Shifter" CompanyID="0" PluginID="136" PluginType="3">
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<RTPC Name="" ID="{6F8E25B6-F533-4D65-BE96-862620EE5A95}" ShortID="930856499">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="Pitch"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="Speed" ID="{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{3F1F3D4A-7234-4055-AAD4-30E67DDCDBA4}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="1"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>0</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>600</XPos>
+														<YPos>0</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+						</ObjectList>
+					</ObjectLists>
+				</Effect>
+				<Effect Name="New_Harmonizer_01" ID="{F5BC8255-5FAA-4B1D-8895-724AEE8E4317}" PluginName="Wwise Harmonizer" CompanyID="0" PluginID="138" PluginType="3">
+					<PropertyList>
+						<Property Name="Voice1Pitch" Type="Real32" Value="-500"/>
+						<Property Name="Voice2Enable" Type="bool" Value="True"/>
+						<Property Name="Voice2Pitch" Type="Real32" Value="300"/>
+						<Property Name="WetLevel" Type="Real32" Value="-96"/>
+					</PropertyList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<RTPC Name="" ID="{6F204FF5-8525-4D16-B0B6-1DBD1E522831}" ShortID="920169680">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="WetLevel"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="Gravity" ID="{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}" WorkUnitID="{208D43D2-5799-43D6-9BC7-E37C39FEC550}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{685EA4C5-BF74-4BE8-811C-2E855B3501EF}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="3"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>-96</XPos>
+														<YPos>-96</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>-0.989690721649481</XPos>
+														<YPos>-96</YPos>
+														<Flags>0</Flags>
+													</Point>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>0</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+						</ObjectList>
+					</ObjectLists>
 				</Effect>
 			</ChildrenList>
 		</WorkUnit>

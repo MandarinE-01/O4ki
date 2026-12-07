@@ -1,3 +1,4 @@
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -82,18 +83,15 @@ public class SoundManager : MonoBehaviour
     public void StartSymbiosis(GameObject source)
     {
         _symbiosisLoopEvent.Post(source);
-        //_symbiosisState.SetValue();
     }
 
     public void StopSymbiosis(GameObject source)
     {
         _symbiosisStopEvent.Post(source);
-        //_normalState.SetValue();
     }
     public void SuccesfulSymbiosis(GameObject source)
     {
         _symbiosisSuccesfulEvent.Post(source);
-        //_normalState.SetValue();
     }
 
     public void PlayMenuMusic()
@@ -169,17 +167,26 @@ public class SoundManager : MonoBehaviour
         _timelineResume.Post(gameObject);
     }
 
-    public void SetEffectSpeed(float effect)
+    public void SetEffectSpeed(bool boolean, float speed = 0.5f)
     {
-        _symbiosisSpeedEffect.SetGlobalValue(effect);
+        if(boolean)
+            ChangeValue(_symbiosisSpeedEffect.GetGlobalValue(), 600f, speed, _symbiosisGravityEffect);
+        else
+            ChangeValue(_symbiosisSpeedEffect.GetGlobalValue(), 600f, speed, _symbiosisGravityEffect);
     }
-    public void SetEffectGravity(float effect)
+    public void SetEffectGravity(bool boolean, float speed = 0.5f)
     {
-        _symbiosisGravityEffect.SetGlobalValue(effect);
+        if (boolean)
+            ChangeValue(_symbiosisGravityEffect.GetGlobalValue(), 0f, speed, _symbiosisGravityEffect);
+        else
+            ChangeValue(_symbiosisGravityEffect.GetGlobalValue(), -96f, speed, _symbiosisGravityEffect);
     }
-    public void SetEffectKarlikovost(float effect)
+    public void SetEffectKarlikovost(bool boolean, float speed = 0.5f)
     {
-        _symbiosisKarlikovostEffect.SetGlobalValue(effect);
+        if (boolean)
+            ChangeValue(_symbiosisKarlikovostEffect.GetGlobalValue(), 100f, speed, _symbiosisGravityEffect);
+        else
+            ChangeValue(_symbiosisKarlikovostEffect.GetGlobalValue(), 0f, speed, _symbiosisGravityEffect);
     }
     public void platformStartMove(GameObject source)
     {
@@ -200,5 +207,16 @@ public class SoundManager : MonoBehaviour
     public void platformDrop(GameObject source)
     {
         _DropPlatformEvent.Post(source);
+    }
+
+    IEnumerator ChangeValue(float from, float to, float duration, AK.Wwise.RTPC rtpc)
+    {
+        for (float t = 0f; t < duration; t += Time.deltaTime)
+        {
+            float value = Mathf.Lerp(from, to, t / duration);
+            rtpc.SetGlobalValue(value);
+            yield return null;
+        }
+        rtpc.SetGlobalValue(to);
     }
 }

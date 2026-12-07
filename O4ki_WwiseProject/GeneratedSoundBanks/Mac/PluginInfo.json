@@ -39,6 +39,13 @@
     "StaticLib": "AkGuitarDistortionFX"
    },
    {
+    "LibName": "Wwise Pitch Shifter",
+    "LibId": "8912899",
+    "Type": "Effect",
+    "DLL": "AkPitchShifter",
+    "StaticLib": "AkPitchShifterFX"
+   },
+   {
     "LibName": "Wwise Harmonizer",
     "LibId": "9043971",
     "Type": "Effect",
@@ -56,6 +63,6 @@
     "Type": "AudioDevice"
    }
   ],
-  "FileHash": "{DBB6B552-109E-F4B8-E4B1-F2A7C3C5B30A}"
+  "FileHash": "{15333D8C-7837-48D5-4387-397F463B5492}"
  }
 }

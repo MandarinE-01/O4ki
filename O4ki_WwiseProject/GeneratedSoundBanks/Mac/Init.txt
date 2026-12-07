@@ -17,10 +17,11 @@ Audio Bus	ID	Name			Wwise Object Path	Notes
 Effect plug-ins	ID	Name	Type				Notes
 	388158871	RoomVerb (Custom)	Wwise RoomVerb			
 	455947096	Parametric EQ (Custom)	Wwise Parametric EQ			
+	642532550	New_Pitch_Shifter	Wwise Pitch Shifter			
 	893002905	Compressor (Custom)	Wwise Compressor			
 	1259256166	New_RoomVerb	Wwise RoomVerb			
 	1668731267	New_Flanger	Wwise Flanger			
-	1764884337	New_Harmonizer	Wwise Harmonizer			
+	2858870717	New_Harmonizer_01	Wwise Harmonizer			
 	3435419520	New_Guitar_Distortion	Wwise Guitar Distortion			
 
 Audio Devices	ID	Name	Type				Notes

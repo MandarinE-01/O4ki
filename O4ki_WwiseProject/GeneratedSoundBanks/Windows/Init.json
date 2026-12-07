@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B4F81976-22C5-921A-C80C-F328AD0A7BE5}",
+    "Hash": "{13182616-FDF3-AAFA-5459-434BED5127B3}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -43,6 +43,14 @@
      ],
      "ShareSets": [
       {
+       "Id": "642532550",
+       "Name": "New_Pitch_Shifter",
+       "ObjectPath": "\\Effects\\Default Work Unit\\New_Pitch_Shifter",
+       "GUID": "{5B249851-039F-4938-911F-2BFC1DB2184B}",
+       "LibName": "Wwise Pitch Shifter",
+       "LibId": "8912899"
+      },
+      {
        "Id": "1259256166",
        "Name": "New_RoomVerb",
        "ObjectPath": "\\Effects\\Default Work Unit\\New_RoomVerb",
@@ -59,10 +67,10 @@
        "LibId": "8192003"
       },
       {
-       "Id": "1764884337",
-       "Name": "New_Harmonizer",
-       "ObjectPath": "\\Effects\\Default Work Unit\\New_Harmonizer",
-       "GUID": "{0DF5FD82-1460-4D67-8918-F2F562531CFE}",
+       "Id": "2858870717",
+       "Name": "New_Harmonizer_01",
+       "ObjectPath": "\\Effects\\Default Work Unit\\New_Harmonizer_01",
+       "GUID": "{F5BC8255-5FAA-4B1D-8895-724AEE8E4317}",
        "LibName": "Wwise Harmonizer",
        "LibId": "9043971"
       },
@@ -103,10 +111,13 @@
       "PluginRefs": {
        "ShareSets": [
         {
+         "Id": "642532550"
+        },
+        {
          "Id": "1668731267"
         },
         {
-         "Id": "1764884337"
+         "Id": "2858870717"
         }
        ]
       }
@@ -173,7 +184,7 @@
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Speed",
       "GUID": "{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}",
       "Min": "0",
-      "Max": "1",
+      "Max": "600",
       "DefaultValue": "0"
      },
      {
@@ -200,7 +211,7 @@
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Karlikovost",
       "GUID": "{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}",
       "Min": "0",
-      "Max": "1",
+      "Max": "100",
       "DefaultValue": "0"
      },
      {
@@ -208,8 +219,8 @@
       "Name": "Gravity",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Gravity",
       "GUID": "{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}",
-      "Min": "0",
-      "Max": "1",
+      "Min": "-96",
+      "Max": "0",
       "DefaultValue": "0"
      },
      {
@@ -233,6 +244,6 @@
     ]
    }
   ],
-  "FileHash": "{2BE0B2EF-ED92-F2D7-74A0-D5C9D1635FA0}"
+  "FileHash": "{0C6DCC7F-4A1D-9408-5E90-33C5228B1655}"
  }
 }
