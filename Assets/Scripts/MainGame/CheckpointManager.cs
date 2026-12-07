@@ -1,19 +1,43 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class CheckpointManager
+public class CheckpointManager : MonoBehaviour
 {
-    //public static bool HasCheckpoint { get; private set; }
-    //public static Vector3 SpawnPosition { get; private set; }
-    //public static Quaternion SpawnRotation { get; private set; }
-    public static void SaveCheckpoint(Vector3 position, Quaternion rotation)
+    [SerializeField] private Transform checkpointPoint;
+
+    public void SaveCheckpoint()
     {
+        Transform point = checkpointPoint != null ? checkpointPoint : transform;
+        CheckpointData.SaveCheckpoint(point.position, point.rotation);
+    }
+
+    public void ClearCheckpoint()
+    {
+        CheckpointData.ClearCheckpoint();
+    }
+}
+
+public static class CheckpointData
+{
+    private const float CheckpointPositionTolerance = 0.01f;
+
+    public static bool SaveCheckpoint(Vector3 position, Quaternion rotation)
+    {
+        string activeSceneName = SceneManager.GetActiveScene().name;
+        if (HasSavedGame() &&
+            GetSavedSceneName() == activeSceneName &&
+            (GetSpawnPosition() - position).sqrMagnitude <= CheckpointPositionTolerance * CheckpointPositionTolerance)
+        {
+            return false;
+        }
+
         PlayerPrefs.SetFloat("SpawnX", position.x);
         PlayerPrefs.SetFloat("SpawnY", position.y);
         PlayerPrefs.SetFloat("SpawnZ", position.z);
-        PlayerPrefs.SetString("SavedScene", SceneManager.GetActiveScene().name);
+        PlayerPrefs.SetString("SavedScene", activeSceneName);
         PlayerPrefs.Save();
         Debug.Log($"Чекпоинт сохранен в координатах: {position}");
+        return true;
     }
     public static void ClearCheckpoint()
     {

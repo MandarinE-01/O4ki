@@ -2455,6 +2455,8 @@ MonoBehaviour:
   effectDuration: 10
   holdDuration: 1
   animationDuration: 0.4
+  mushroomEffectDistance: 6
+  maximumMushroomLeanAngle: 35
 --- !u!65 &116554706
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5802,11 +5804,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &291730579 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2773210932849500751, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-  m_PrefabInstance: {fileID: 8444263916897325395}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &300224158
 GameObject:
   m_ObjectHideFlags: 0
@@ -8822,6 +8819,7 @@ MonoBehaviour:
   effectDuration: 60
   holdDuration: 1
   animationDuration: 0.4
+  mushroomEffectDistance: 6
 --- !u!65 &495474513
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -15214,6 +15212,9 @@ MonoBehaviour:
   speedDuration: 15
   duration: 3
   animationDuration: 0.4
+  mushroomEffectDistance: 6
+  maximumMushroomShakeAngle: 12
+  mushroomShakeInterval: 0.12
 --- !u!65 &960525617
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -36969,6 +36970,14 @@ PrefabInstance:
       propertyPath: animationObject
       value: 
       objectReference: {fileID: 1291543584}
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: mushroomShakeInterval
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: mushroomEffectDistance
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 5657431427285278854, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: m_Name
       value: SpeedSymbios (1)
@@ -37296,6 +37305,75 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!1001 &6667514434581487163
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: animationDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: mushroomEffectDistance
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: maximumMushroomLeanAngle
+      value: 68
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.4143314
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.7500006
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.9667573
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8143857200598123360, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: m_Name
+      value: GravitySymbios (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
 --- !u!1 &7010880264963956090
 GameObject:
   m_ObjectHideFlags: 0
@@ -37530,7 +37608,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2683327593791783815, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_fontSize
-      value: 108.1
+      value: 114.5
       objectReference: {fileID: 0}
     - target: {fileID: 3153453303904108985, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_AnchorMax.y
@@ -37673,67 +37751,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 606cc81175ac398469545205a036fc41, type: 3}
---- !u!1001 &8444263916897325395
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: animationObject
-      value: 
-      objectReference: {fileID: 291730579}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 4.4143314
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.7500006
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -6.9667573
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8143857200598123360, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
-      propertyPath: m_Name
-      value: GravitySymbios (1)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
 --- !u!1 &8625820220607821537
 GameObject:
   m_ObjectHideFlags: 0
@@ -37825,6 +37842,14 @@ PrefabInstance:
       propertyPath: animationObject
       value: 
       objectReference: {fileID: 350067180}
+    - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
+      propertyPath: animationDuration
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
+      propertyPath: mushroomEffectDistance
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4732596307558409358, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.573805
@@ -37994,6 +38019,6 @@ SceneRoots:
   - {fileID: 51749298}
   - {fileID: 1009956888}
   - {fileID: 834624385}
-  - {fileID: 8444263916897325395}
+  - {fileID: 6667514434581487163}
   - {fileID: 4667531176140759808}
   - {fileID: 9040875997707218585}

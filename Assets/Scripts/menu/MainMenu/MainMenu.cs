@@ -19,7 +19,7 @@ public class MainMenu : MonoBehaviour
         // Показываем кнопку "Продолжить" только если есть сохранение
         if (_continueButton != null)
         {
-            _continueButton.SetActive(CheckpointManager.HasSavedGame());
+            _continueButton.SetActive(CheckpointData.HasSavedGame());
         }
     }
 
@@ -28,7 +28,7 @@ public class MainMenu : MonoBehaviour
     {
         if (SoundManager.Instance != null) SoundManager.Instance.PlayUIButtonSound();
 
-        CheckpointManager.ClearCheckpoint();
+        CheckpointData.ClearCheckpoint();
 
         // Передаем глитч в последовательность
         StartCoroutine(PlaySequence(_nameScene, glitch));
@@ -39,7 +39,7 @@ public class MainMenu : MonoBehaviour
     {
         if (SoundManager.Instance != null) SoundManager.Instance.PlayUIButtonSound();
 
-        string savedScene = CheckpointManager.GetSavedSceneName();
+        string savedScene = CheckpointData.GetSavedSceneName();
 
         if (!string.IsNullOrEmpty(savedScene))
         {
