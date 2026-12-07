@@ -10608,6 +10608,150 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!21 &81341311
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mat_EyeController
+  m_Shader: {fileID: -6465566751694194690, guid: 3033b8d3d48e1d84cab61f47b6b94136, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2950
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _BUILTIN_QueueControl: 0
+    - _BUILTIN_QueueOffset: -50
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _ColorMask: 15
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _Float: -1
+    - _Fullscreen_AlphaBlendOperation: 0
+    - _Fullscreen_BlendMode: 1
+    - _Fullscreen_ColorBlendOperation: 0
+    - _Fullscreen_DepthWrite: 0
+    - _Fullscreen_DstAlphaBlend: 10
+    - _Fullscreen_DstColorBlend: 10
+    - _Fullscreen_SrcAlphaBlend: 1
+    - _Fullscreen_SrcColorBlend: 5
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _Surface: 0
+    - _UIMaskSoftnessX: 1
+    - _UIMaskSoftnessY: 1
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - White: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &82487901
 GameObject:
   m_ObjectHideFlags: 0
@@ -25038,7 +25182,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: speedDuration
-      value: 28
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 5657431427285278854, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: m_Name
@@ -32599,6 +32743,10 @@ PrefabInstance:
       propertyPath: effectDuration
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
+      objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
       value: 45.63009
@@ -36276,6 +36424,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: effectDuration
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
+      objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
       value: -31.033173
@@ -55897,6 +56053,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
+      propertyPath: effectDuration
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 4732596307558409358, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.61816
@@ -61152,7 +61312,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -35.585655
+      value: -35.57
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.y
@@ -61160,7 +61320,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 14.397296
+      value: 12.368
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalRotation.w
@@ -84290,11 +84450,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3256743630574303980, guid: 8b8b8c9c06010584e957aa1a138daea0, type: 3}
       propertyPath: m_Size.y
-      value: 0.6509885
+      value: 0.6671856
       objectReference: {fileID: 0}
     - target: {fileID: 3256743630574303980, guid: 8b8b8c9c06010584e957aa1a138daea0, type: 3}
       propertyPath: m_Center.y
-      value: -0.17450546
+      value: -0.16640691
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -90292,7 +90452,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: effectDuration
-      value: 28
+      value: 31
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -91060,11 +91224,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3256743630574303980, guid: 8b8b8c9c06010584e957aa1a138daea0, type: 3}
       propertyPath: m_Size.y
-      value: 0.6082937
+      value: 0.5903954
       objectReference: {fileID: 0}
     - target: {fileID: 3256743630574303980, guid: 8b8b8c9c06010584e957aa1a138daea0, type: 3}
       propertyPath: m_Center.y
-      value: -0.19585285
+      value: -0.20480202
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -104017,6 +104181,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
+      propertyPath: effectDuration
+      value: 14
+      objectReference: {fileID: 0}
     - target: {fileID: 4732596307558409358, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 17.907618
@@ -120800,6 +120968,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: duration
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: speedDuration
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5657431427285278854, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: m_Name
       value: SpeedSymbios (5)
@@ -122392,6 +122568,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: duration
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: speedDuration
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5657431427285278854, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: m_Name
       value: SpeedSymbios (3)
@@ -125258,6 +125442,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: floatGravity
+      value: -3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: effectDuration
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
+      objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.715645
@@ -131413,7 +131609,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: effectDuration
-      value: 25
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -139974,6 +140170,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: effectDuration
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
+      objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
       value: -24.643505
@@ -141762,6 +141966,10 @@ PrefabInstance:
     - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: effectDuration
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -146305,8 +146513,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: duration
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: speedDuration
-      value: 8
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 5657431427285278854, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: m_Name
@@ -178089,7 +178301,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -31.574984
+      value: -32.09
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.y
@@ -178097,7 +178309,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -84.0173
+      value: -86.07
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalRotation.w
@@ -193287,6 +193499,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: effectDuration
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
+      objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.62523
@@ -201407,7 +201627,7 @@ GameObject:
   - component: {fileID: 1399657516}
   - component: {fileID: 1399657515}
   - component: {fileID: 1399657514}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cube (23)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -202832,6 +203052,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
+      propertyPath: effectDuration
+      value: 35
+      objectReference: {fileID: 0}
     - target: {fileID: 4732596307558409358, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.65351
@@ -220313,6 +220537,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
+      propertyPath: effectDuration
+      value: 28
+      objectReference: {fileID: 0}
     - target: {fileID: 4732596307558409358, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.351
@@ -221403,6 +221631,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: duration
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: speedDuration
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 5657431427285278854, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: m_Name
       value: SpeedSymbios (4)
@@ -223242,6 +223478,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
+      propertyPath: effectDuration
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 4732596307558409358, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -24.442
@@ -231599,6 +231839,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: effectDuration
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1036546088771462256, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
+      propertyPath: fastFallGravity
+      value: -4
+      objectReference: {fileID: 0}
     - target: {fileID: 2452102875596953928, guid: e9a6e4d022d2ae5418997cbb09435d69, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8.23831
@@ -261538,6 +261786,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: duration
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1696170747242936408, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
+      propertyPath: speedDuration
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 5657431427285278854, guid: 01c9e5faf01596040ac40b11791b6975, type: 3}
       propertyPath: m_Name
       value: SpeedSymbios (6)
@@ -277873,7 +278129,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2576797871874415777, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: effectDuration
-      value: 18
+      value: 25
       objectReference: {fileID: 0}
     - target: {fileID: 4732596307558409358, guid: 72b4bca94ce81e14a85fa9c934ed9f9d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -300156,7 +300412,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -34.692497
+      value: -34.53
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.y
@@ -300164,7 +300420,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -92.41547
+      value: -94.75
       objectReference: {fileID: 0}
     - target: {fileID: 8596252314352254625, guid: f9dac26de2c6ad643bbb9f8609a56677, type: 3}
       propertyPath: m_LocalRotation.w
@@ -302397,27 +302653,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.01
+      value: 1.0100005
       objectReference: {fileID: 0}
     - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.2399997
+      value: -1.2399998
       objectReference: {fileID: 0}
     - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.9855047
+      value: 0.9855046
       objectReference: {fileID: 0}
     - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.1696485
+      value: 0.16964857
       objectReference: {fileID: 0}
     - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.00000000888875
+      value: -0.0000000088887475
       objectReference: {fileID: 0}
     - target: {fileID: 537903315075483689, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.0000000015301428
+      value: 0.0000000015301433
       objectReference: {fileID: 0}
     - target: {fileID: 693283805469382744, guid: 606cc81175ac398469545205a036fc41, type: 3}
       propertyPath: m_UiScaleMode
@@ -304891,150 +305147,6 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
---- !u!21 &2004105903
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: Mat_EyeController
-  m_Shader: {fileID: -6465566751694194690, guid: 3033b8d3d48e1d84cab61f47b6b94136, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 2950
-  stringTagMap: {}
-  disabledShaderPasses:
-  - MOTIONVECTORS
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _BaseMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _BumpMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _DetailAlbedoMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _DetailMask:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _DetailNormalMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _EmissionMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _MetallicGlossMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _OcclusionMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _ParallaxMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SpecGlossMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - unity_Lightmaps:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - unity_LightmapsInd:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - unity_ShadowMasks:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _AddPrecomputedVelocity: 0
-    - _AlphaClip: 0
-    - _AlphaToMask: 0
-    - _BUILTIN_QueueControl: 0
-    - _BUILTIN_QueueOffset: -50
-    - _Blend: 0
-    - _BlendModePreserveSpecular: 1
-    - _BumpScale: 1
-    - _ClearCoatMask: 0
-    - _ClearCoatSmoothness: 0
-    - _ColorMask: 15
-    - _Cull: 2
-    - _Cutoff: 0.5
-    - _DetailAlbedoMapScale: 1
-    - _DetailNormalMapScale: 1
-    - _DstBlend: 0
-    - _DstBlendAlpha: 0
-    - _EnvironmentReflections: 1
-    - _Float: -1
-    - _Fullscreen_AlphaBlendOperation: 0
-    - _Fullscreen_BlendMode: 1
-    - _Fullscreen_ColorBlendOperation: 0
-    - _Fullscreen_DepthWrite: 0
-    - _Fullscreen_DstAlphaBlend: 10
-    - _Fullscreen_DstColorBlend: 10
-    - _Fullscreen_SrcAlphaBlend: 1
-    - _Fullscreen_SrcColorBlend: 5
-    - _GlossMapScale: 0
-    - _Glossiness: 0
-    - _GlossyReflections: 0
-    - _Metallic: 0
-    - _OcclusionStrength: 1
-    - _Parallax: 0.005
-    - _QueueOffset: 0
-    - _ReceiveShadows: 1
-    - _ScreenSpaceReflections: 1
-    - _ScreenSpaceReflectionsContributeTransparent: 1
-    - _Smoothness: 0.5
-    - _SmoothnessTextureChannel: 0
-    - _SpecularHighlights: 1
-    - _SrcBlend: 1
-    - _SrcBlendAlpha: 1
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _Surface: 0
-    - _UIMaskSoftnessX: 1
-    - _UIMaskSoftnessY: 1
-    - _WorkflowMode: 1
-    - _XRMotionVectorsPass: 1
-    - _ZWrite: 1
-    m_Colors:
-    - White: {r: 1, g: 1, b: 1, a: 1}
-    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1001 &2008679658
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -312197,7 +312309,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 2004105903}
+  m_Material: {fileID: 81341311}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
