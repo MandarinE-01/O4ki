@@ -1217,9 +1217,12 @@
 						</Folder>
 						<Sound Name="FlyingPlatform" ID="{7651BC85-9E3F-4960-A5BF-837A6964A74D}" ShortID="157022848">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-9</Value>
+										<Value>-15</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -1244,6 +1247,65 @@
 								<ActiveSource Name="FlyingPlatform" ID="{31BB8C4D-6E10-4134-AAC9-20DD5CA0166C}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+						<Folder Name="DropPlate" ID="{53EE2C10-6F9A-4586-988F-2A263912E8D2}" ShortID="920310098">
+							<ChildrenList>
+								<Sound Name="DropPlatform" ID="{95E91190-6ACF-439D-BC8F-84D88B64A68B}" ShortID="293049496">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="OverridePositioning" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DropPlatform" ID="{7786DA46-6F09-49FB-9616-BD8D7179C866}">
+											<Language>SFX</Language>
+											<AudioFile>DropPlatform.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="189582512"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DropPlatform" ID="{7786DA46-6F09-49FB-9616-BD8D7179C866}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="ShakeDropPlate" ID="{C98D186E-6CF7-440D-A632-D8B094FD0C31}" ShortID="78199093">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="OverridePositioning" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{54AEA7E2-A124-4D02-872E-9226F1BEE54F}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{30CA7A55-55C0-4458-8D0C-80A7D38BC345}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ShakeDropPlate" ID="{ED61EF49-305A-46EB-ADB4-E5F03097494B}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ShakeDropPlate.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="506054373"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ShakeDropPlate" ID="{ED61EF49-305A-46EB-ADB4-E5F03097494B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 					<PositioningInfo>
 						<Position Name="" ID="{3F61827C-469E-466C-B3CB-39740EC2577F}"/>

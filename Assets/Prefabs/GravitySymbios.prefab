@@ -667,7 +667,9 @@ MonoBehaviour:
   heightLimit: 3
   effectDuration: 10
   holdDuration: 1
-  animationDuration: 0.4
+  animationDuration: 0.3
+  mushroomEffectDistance: 4
+  maximumMushroomLeanAngle: 69
 --- !u!1 &8805624387714539107
 GameObject:
   m_ObjectHideFlags: 0

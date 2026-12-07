@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{11EFB6DD-F2AC-470C-A509-A958AC6F8B22}",
     "Language": "SFX",
-    "Hash": "{0FE5D132-5F2F-A931-D89A-089BE77B2AA3}",
+    "Hash": "{1C31CC5C-376E-989A-5EC0-B6B17236CA73}",
     "ObjectPath": "Play_FlyingPlatform",
     "ShortName": "Play_FlyingPlatform",
     "Path": "Event/Play_FlyingPlatform.bnk",
@@ -22,7 +22,7 @@
       "Location": "Loose",
       "ShortName": "FlyingPlatform.wav",
       "Path": "Media/1040117516.wem",
-      "CachePath": "18/{18FA0165-0E6F-E08E-9F37-C52CFA217EDC}.wem"
+      "CachePath": "80/{8078E599-3EFF-2827-FEB0-210D66EB491A}.wem"
      }
     ],
     "Events": [
@@ -31,9 +31,7 @@
       "Name": "Play_FlyingPlatform",
       "ObjectPath": "\\Events\\Default Work Unit\\FlyingPlatform\\Play_FlyingPlatform",
       "GUID": "{11EFB6DD-F2AC-470C-A509-A958AC6F8B22}",
-      "DurationType": "OneShot",
-      "DurationMin": "2",
-      "DurationMax": "2",
+      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "1040117516"
@@ -43,6 +41,6 @@
     ]
    }
   ],
-  "FileHash": "{9BD3937D-6208-B347-1BE6-DF176D86B09E}"
+  "FileHash": "{DB7E23E4-8E9C-2C56-A24F-BD81EA9605D4}"
  }
 }
