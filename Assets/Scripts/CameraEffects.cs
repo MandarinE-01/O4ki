@@ -1,27 +1,30 @@
 using System.Collections;
 using UnityEngine;
-using Unity.Cinemachine; // Для Cinemachine 3.x в Unity 6
+using Unity.Cinemachine;
+using UnityEngine.Rendering; // Обязательно для работы с Volume
 
 public class CameraEffects : MonoBehaviour
 {
     [Header("Ссылки на камеру")]
-    public CinemachineCamera cinemachineCamera; // Сюда перетащить FreeLook Camera
-    public CinemachineFollowZoom followZoom;    // Сюда перетащить компонент Cinemachine Follow Zoom (с той же камеры)
+    public CinemachineCamera cinemachineCamera;
+    public CinemachineFollowZoom followZoom;
 
-    [Header("Volume Эффекты")]
-    public GameObject bloomVolume;              // Volume с Bloom (для гравитации)
-    public GameObject vignetteVolume;           // Volume с Vignette (для карликовости)
+    [Header("Volume Эффекты (перетащить компоненты Volume, а не GameObject!)")]
+    public Volume bloomVolume;              // Компонент Volume для Bloom
+    public Volume vignetteVolume;           // Компонент Volume для Vignette
 
     [Header("Настройки FOV")]
-    public float normalFOV = 71f;               // Твой стандартный FOV (по скриншоту 71)
-    public float speedFOV = 85f;                // FOV при ускорении (поставь побольше, например 85 или 90)
+    public float normalFOV = 71f;
+    public float speedFOV = 85f;
 
-    // Корутины, чтобы эффекты не перебивали друг друга
+    [Header("Настройки плавности")]
+    public float fadeDuration = 0.5f; // За сколько секунд эффект появляется и исчезает
+
     private Coroutine speedRoutine;
     private Coroutine gravityRoutine;
     private Coroutine scaleRoutine;
 
-    // 1. ЭФФЕКТ СКОРОСТИ (Меняет FOV)
+    // 1. ЭФФЕКТ СКОРОСТИ
     public void StartSpeedEffect(float duration)
     {
         if (speedRoutine != null) StopCoroutine(speedRoutine);
@@ -30,20 +33,21 @@ public class CameraEffects : MonoBehaviour
 
     private IEnumerator SpeedEffectRoutine(float duration)
     {
-        // Отключаем зум, чтобы он не сбрасывал наш FOV
         if (followZoom != null) followZoom.enabled = false;
 
-        SetFOV(speedFOV); // Мгновенно расширяем обзор
+        // Плавно расширяем FOV
+        yield return StartCoroutine(ChangeFOVRoutine(speedFOV, fadeDuration));
 
+        // Ждем действия эффекта
         yield return new WaitForSeconds(duration);
 
-        SetFOV(normalFOV); // Мгновенно возвращаем обратно
+        // Плавно возвращаем FOV
+        yield return StartCoroutine(ChangeFOVRoutine(normalFOV, fadeDuration));
 
-        // Включаем зум обратно
         if (followZoom != null) followZoom.enabled = true;
     }
 
-    // 2. ЭФФЕКТ ГРАВИТАЦИИ (Включает Bloom)
+    // 2. ЭФФЕКТ ГРАВИТАЦИИ (Плавный Bloom)
     public void StartGravityEffect(float duration)
     {
         if (gravityRoutine != null) StopCoroutine(gravityRoutine);
@@ -52,12 +56,16 @@ public class CameraEffects : MonoBehaviour
 
     private IEnumerator GravityEffectRoutine(float duration)
     {
-        if (bloomVolume != null) bloomVolume.SetActive(true);
+        // Плавно включаем Bloom (weight от 0 до 1)
+        yield return StartCoroutine(FadeVolumeRoutine(bloomVolume, 1f, fadeDuration));
+
         yield return new WaitForSeconds(duration);
-        if (bloomVolume != null) bloomVolume.SetActive(false);
+
+        // Плавно выключаем Bloom (weight от 1 до 0)
+        yield return StartCoroutine(FadeVolumeRoutine(bloomVolume, 0f, fadeDuration));
     }
 
-    // 3. ЭФФЕКТ КАРЛИКОВОСТИ (Включает Vignette)
+    // 3. ЭФФЕКТ КАРЛИКОВОСТИ (Плавный Vignette)
     public void StartScaleEffect(float duration)
     {
         if (scaleRoutine != null) StopCoroutine(scaleRoutine);
@@ -66,17 +74,48 @@ public class CameraEffects : MonoBehaviour
 
     private IEnumerator ScaleEffectRoutine(float duration)
     {
-        if (vignetteVolume != null) vignetteVolume.SetActive(true);
+        yield return StartCoroutine(FadeVolumeRoutine(vignetteVolume, 1f, fadeDuration));
         yield return new WaitForSeconds(duration);
-        if (vignetteVolume != null) vignetteVolume.SetActive(false);
+        yield return StartCoroutine(FadeVolumeRoutine(vignetteVolume, 0f, fadeDuration));
     }
 
-    // Вспомогательный метод для изменения FOV
-    private void SetFOV(float newFOV)
+    // --- ВСПОМОГАТЕЛЬНЫЕ МЕТОДЫ ДЛЯ ПЛАВНОСТИ ---
+
+    // Плавное изменение FOV
+    private IEnumerator ChangeFOVRoutine(float targetFov, float time)
     {
-        if (cinemachineCamera != null)
+        if (cinemachineCamera == null) yield break;
+
+        float startFov = cinemachineCamera.Lens.FieldOfView;
+        float elapsed = 0f;
+
+        while (elapsed < time)
         {
-            cinemachineCamera.Lens.FieldOfView = newFOV;
+            elapsed += Time.deltaTime;
+            float t = elapsed / time;
+
+            cinemachineCamera.Lens.FieldOfView = Mathf.Lerp(startFov, targetFov, t);
+            yield return null;
         }
+        cinemachineCamera.Lens.FieldOfView = targetFov; // Фиксируем точное значение в конце
+    }
+
+    // Плавное изменение веса Volume
+    private IEnumerator FadeVolumeRoutine(Volume volume, float targetWeight, float time)
+    {
+        if (volume == null) yield break;
+
+        float startWeight = volume.weight;
+        float elapsed = 0f;
+
+        while (elapsed < time)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / time;
+
+            volume.weight = Mathf.Lerp(startWeight, targetWeight, t);
+            yield return null;
+        }
+        volume.weight = targetWeight; // Фиксируем точное значение в конце
     }
 }
