@@ -270,7 +270,7 @@ Transform:
   m_GameObject: {fileID: 281706430705420576}
   serializedVersion: 2
   m_LocalRotation: {x: 0.16964866, y: -5.224221e-22, z: 8.993181e-23, w: 0.9855046}
-  m_LocalPosition: {x: 5.3139997, y: -12.257999, z: 14.436001}
+  m_LocalPosition: {x: 0, y: 1.01, z: -1.2399998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -580,6 +580,55 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!1 &387140334808540480
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 520593244304516205}
+  - component: {fileID: 6461681751977945089}
+  m_Layer: 0
+  m_Name: MushroomEffectsVolume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &520593244304516205
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387140334808540480}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 4.4943314, y: -0.36799943, z: 7.2732425}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7124024971170920607}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6461681751977945089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387140334808540480}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: 978554d49b474c24a97175398d1b6919, type: 2}
 --- !u!1 &465773954743411511
 GameObject:
   m_ObjectHideFlags: 0
@@ -5253,6 +5302,7 @@ GameObject:
   - component: {fileID: 3643746605210719300}
   - component: {fileID: 7618635325699910302}
   - component: {fileID: 2179186964380732808}
+  - component: {fileID: 7151546616692039557}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -5280,6 +5330,7 @@ Transform:
   - {fileID: 5429931065992274797}
   - {fileID: 5486854156671279384}
   - {fileID: 6380128924758005341}
+  - {fileID: 520593244304516205}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!143 &3643746605210719300
@@ -5363,6 +5414,23 @@ MonoBehaviour:
   promptUI: {fileID: 4377228472125141117}
   progressBar: {fileID: 4343507923287595373}
   symbiosTag: Symbiosis
+--- !u!114 &7151546616692039557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3760201551505428501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30eb820b048bf984f89f96835dcc62f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraEffects
+  targetCamera: {fileID: 6317965478149768508}
+  mushroomVolume: {fileID: 387140334808540480}
+  normalFOV: 71
+  effectFOV: 90
+  transitionSpeed: 2
 --- !u!1 &3812484461526819952
 GameObject:
   m_ObjectHideFlags: 0
