@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{13182616-FDF3-AAFA-5459-434BED5127B3}",
+    "Hash": "{5BFD144B-FBC3-555D-5EC6-AD510552F049}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -184,7 +184,7 @@
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Speed",
       "GUID": "{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}",
       "Min": "0",
-      "Max": "600",
+      "Max": "1",
       "DefaultValue": "0"
      },
      {
@@ -211,7 +211,7 @@
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Karlikovost",
       "GUID": "{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}",
       "Min": "0",
-      "Max": "100",
+      "Max": "1",
       "DefaultValue": "0"
      },
      {
@@ -219,8 +219,8 @@
       "Name": "Gravity",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Symbiosys\\Gravity",
       "GUID": "{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}",
-      "Min": "-96",
-      "Max": "0",
+      "Min": "0",
+      "Max": "1",
       "DefaultValue": "0"
      },
      {
@@ -244,6 +244,6 @@
     ]
    }
   ],
-  "FileHash": "{0C6DCC7F-4A1D-9408-5E90-33C5228B1655}"
+  "FileHash": "{AA7DA7F8-3E24-C2A1-0434-F847E9EACC98}"
  }
 }

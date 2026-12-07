@@ -74,8 +74,8 @@
 														<Flags>5</Flags>
 													</Point>
 													<Point>
-														<XPos>100</XPos>
-														<YPos>0</YPos>
+														<XPos>1</XPos>
+														<YPos>100</YPos>
 														<Flags>37</Flags>
 													</Point>
 												</PointList>
@@ -118,8 +118,8 @@
 														<Flags>5</Flags>
 													</Point>
 													<Point>
-														<XPos>600</XPos>
-														<YPos>0</YPos>
+														<XPos>1</XPos>
+														<YPos>600</YPos>
 														<Flags>37</Flags>
 													</Point>
 												</PointList>
@@ -133,10 +133,11 @@
 				</Effect>
 				<Effect Name="New_Harmonizer_01" ID="{F5BC8255-5FAA-4B1D-8895-724AEE8E4317}" PluginName="Wwise Harmonizer" CompanyID="0" PluginID="138" PluginType="3">
 					<PropertyList>
-						<Property Name="Voice1Pitch" Type="Real32" Value="-500"/>
+						<Property Name="Voice1FilterFrequency" Type="Real32" Value="906"/>
+						<Property Name="Voice1Pitch" Type="Real32" Value="-800"/>
 						<Property Name="Voice2Enable" Type="bool" Value="True"/>
-						<Property Name="Voice2Pitch" Type="Real32" Value="300"/>
-						<Property Name="WetLevel" Type="Real32" Value="-96"/>
+						<Property Name="Voice2Pitch" Type="Real32" Value="600"/>
+						<Property Name="WindowSize" Type="int32" Value="2048"/>
 					</PropertyList>
 					<ObjectLists>
 						<ObjectList Name="RTPC">
@@ -156,17 +157,12 @@
 												</PropertyList>
 												<PointList>
 													<Point>
-														<XPos>-96</XPos>
+														<XPos>0</XPos>
 														<YPos>-96</YPos>
 														<Flags>5</Flags>
 													</Point>
 													<Point>
-														<XPos>-0.989690721649481</XPos>
-														<YPos>-96</YPos>
-														<Flags>0</Flags>
-													</Point>
-													<Point>
-														<XPos>0</XPos>
+														<XPos>1</XPos>
 														<YPos>0</YPos>
 														<Flags>37</Flags>
 													</Point>

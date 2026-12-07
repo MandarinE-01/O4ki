@@ -70,6 +70,11 @@ public class SoundManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
+    public void StopAll()
+    {
+        AkUnitySoundEngine.StopAll();
+    }
+
     public void PlayFootstep(GameObject source)
     {
         _footstepEvent.Post(source);
@@ -169,24 +174,20 @@ public class SoundManager : MonoBehaviour
 
     public void SetEffectSpeed(bool boolean, float speed = 0.5f)
     {
-        if(boolean)
-            ChangeValue(_symbiosisSpeedEffect.GetGlobalValue(), 600f, speed, _symbiosisGravityEffect);
-        else
-            ChangeValue(_symbiosisSpeedEffect.GetGlobalValue(), 600f, speed, _symbiosisGravityEffect);
+        float target = boolean ? 1f : 0f;
+        StartCoroutine(ChangeValue(_symbiosisSpeedEffect.GetGlobalValue(), target, speed, _symbiosisSpeedEffect));
     }
+
     public void SetEffectGravity(bool boolean, float speed = 0.5f)
     {
-        if (boolean)
-            ChangeValue(_symbiosisGravityEffect.GetGlobalValue(), 0f, speed, _symbiosisGravityEffect);
-        else
-            ChangeValue(_symbiosisGravityEffect.GetGlobalValue(), -96f, speed, _symbiosisGravityEffect);
+        float target = boolean ? 1f : 0f;
+        StartCoroutine(ChangeValue(_symbiosisGravityEffect.GetGlobalValue(), target, speed, _symbiosisGravityEffect));
     }
+
     public void SetEffectKarlikovost(bool boolean, float speed = 0.5f)
     {
-        if (boolean)
-            ChangeValue(_symbiosisKarlikovostEffect.GetGlobalValue(), 100f, speed, _symbiosisGravityEffect);
-        else
-            ChangeValue(_symbiosisKarlikovostEffect.GetGlobalValue(), 0f, speed, _symbiosisGravityEffect);
+        float target = boolean ? 1f : 0f;
+        StartCoroutine(ChangeValue(_symbiosisKarlikovostEffect.GetGlobalValue(), target, speed, _symbiosisKarlikovostEffect));
     }
     public void platformStartMove(GameObject source)
     {
@@ -218,5 +219,7 @@ public class SoundManager : MonoBehaviour
             yield return null;
         }
         rtpc.SetGlobalValue(to);
+
+        Debug.Log($"from={from}, to={to}, current={rtpc.GetGlobalValue()}");
     }
 }

@@ -35,19 +35,19 @@
 						<GameParameter Name="Speed" ID="{CEEBAAF9-0D58-436F-AD02-37D7A7D10D0D}">
 							<PropertyList>
 								<Property Name="InitialValue" Type="Real64" Value="0"/>
-								<Property Name="Max" Type="Real64" Value="600"/>
+								<Property Name="Max" Type="Real64" Value="1"/>
 							</PropertyList>
 						</GameParameter>
 						<GameParameter Name="Gravity" ID="{323E2A79-BD3F-4416-A4E4-E00120AEB5B9}">
 							<PropertyList>
 								<Property Name="InitialValue" Type="Real64" Value="0"/>
-								<Property Name="Max" Type="Real64" Value="0"/>
-								<Property Name="Min" Type="Real64" Value="-96"/>
+								<Property Name="Max" Type="Real64" Value="1"/>
 							</PropertyList>
 						</GameParameter>
 						<GameParameter Name="Karlikovost" ID="{CCF0C3BB-F5EA-47F5-BE16-B3EADAB1A0AA}">
 							<PropertyList>
 								<Property Name="InitialValue" Type="Real64" Value="0"/>
+								<Property Name="Max" Type="Real64" Value="1"/>
 							</PropertyList>
 						</GameParameter>
 					</ChildrenList>

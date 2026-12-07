@@ -430,7 +430,7 @@
 								<Action Name="" ID="{BAEF6F47-51B4-4CC1-B5B3-A124F9609174}" ShortID="265175342">
 									<PropertyList>
 										<Property Name="ActionType" Type="int16" Value="38"/>
-										<Property Name="GameParameterValue" Type="Real64" Value="-0.989690721649481"/>
+										<Property Name="GameParameterValue" Type="Real64" Value="0.989690721649485"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">

@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{D288779A-DDAB-42AF-B0D0-801D4ACD9D35}",
     "Language": "SFX",
-    "Hash": "{1DE5FD36-2F07-602C-7E1D-A86D3DB2F9DC}",
+    "Hash": "{B175D858-F544-B9D7-9520-B20ECECD53BC}",
     "ObjectPath": "Set_Game_Parameter_Gravity",
     "ShortName": "Set_Game_Parameter_Gravity",
     "Path": "Event/Set_Game_Parameter_Gravity.bnk",
@@ -28,6 +28,6 @@
     ]
    }
   ],
-  "FileHash": "{F6936782-FB65-39FD-78C4-B91C473E0DB7}"
+  "FileHash": "{54FD6D71-2E81-C471-8B15-72E1AB157499}"
  }
 }
