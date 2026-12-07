@@ -589,7 +589,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 520593244304516205}
-  - component: {fileID: 6461681751977945089}
+  - component: {fileID: 2119800423374280319}
   m_Layer: 0
   m_Name: GravityVolume
   m_TagString: Untagged
@@ -612,7 +612,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 7124024971170920607}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &6461681751977945089
+--- !u!114 &2119800423374280319
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -627,7 +627,7 @@ MonoBehaviour:
   m_IsGlobal: 1
   priority: 0
   blendDistance: 0
-  weight: 1
+  weight: 0
   sharedProfile: {fileID: 11400000, guid: 978554d49b474c24a97175398d1b6919, type: 2}
 --- !u!1 &465773954743411511
 GameObject:
@@ -751,7 +751,7 @@ MonoBehaviour:
   m_IsGlobal: 1
   priority: 0
   blendDistance: 0
-  weight: 1
+  weight: 0
   sharedProfile: {fileID: 11400000, guid: c17caa04af5d7fa4991e4aaab6af9991, type: 2}
 --- !u!1 &893490330624152616
 GameObject:
@@ -5479,10 +5479,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraEffects
   cinemachineCamera: {fileID: 7289364607543347040}
   followZoom: {fileID: 3392676430418828801}
-  bloomVolume: {fileID: 387140334808540480}
-  vignetteVolume: {fileID: 602034948313228590}
+  bloomVolume: {fileID: 2119800423374280319}
+  vignetteVolume: {fileID: 1493326901696341643}
   normalFOV: 71
   speedFOV: 90
+  fadeDuration: 0.5
 --- !u!1 &3812484461526819952
 GameObject:
   m_ObjectHideFlags: 0
@@ -6757,7 +6758,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -0.31689453, y: 0.58496094}
+  m_AnchoredPosition: {x: -0.31695557, y: 0.58496094}
   m_SizeDelta: {x: 228.28, y: 21.037}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &3424093962249215439
@@ -10900,7 +10901,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55.7
+  m_fontSize: 150
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
