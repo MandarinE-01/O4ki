@@ -631,6 +631,9 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="ALARM" ID="{BCDD50C7-52BD-4518-9C1E-5089599B91E7}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>ALARM.wav</AudioFile>
 											<MediaIDList>

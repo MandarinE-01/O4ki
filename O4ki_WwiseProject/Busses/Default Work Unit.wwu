@@ -29,7 +29,7 @@
 									<PropertyList>
 										<Property Name="BusVolume" Type="Real64">
 											<ValueList>
-												<Value>3</Value>
+												<Value>12</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -75,6 +75,23 @@
 													</Reference>
 												</ReferenceList>
 											</EffectSlot>
+											<EffectSlot Name="" ID="{31176BA5-EA6A-42BB-9643-441C87413773}" ShortID="745907736">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="RoomVerb (Custom)" ID="{053EDD60-38D3-4F83-92AD-83F1B7E67723}" ShortID="388158871" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+																<PropertyList>
+																	<Property Name="DecayTime" Type="Real32" Value="1"/>
+																	<Property Name="Density" Type="Real32" Value="100"/>
+																	<Property Name="ERPattern" Type="int32" Value="22"/>
+																	<Property Name="HFDamping" Type="Real32" Value="3.25"/>
+																	<Property Name="PreDelay" Type="Real32" Value="4"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
 											<EffectSlot Name="" ID="{FA4035D6-10FA-4941-98A9-E9FE81553E21}" ShortID="400784536">
 												<PropertyList>
 													<Property Name="Bypass" Type="bool" Value="True"/>
@@ -82,23 +99,6 @@
 												<ReferenceList>
 													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
 														<ObjectRef Name="New_RoomVerb" ID="{F9EE667A-1258-44DC-97C6-31BE08725875}" WorkUnitID="{A00FD07A-82A2-4C68-9123-D5AA89EE6BC6}"/>
-													</Reference>
-												</ReferenceList>
-											</EffectSlot>
-											<EffectSlot Name="" ID="{31176BA5-EA6A-42BB-9643-441C87413773}" ShortID="745907736">
-												<ReferenceList>
-													<Reference Name="Effect">
-														<Custom>
-															<Effect Name="RoomVerb (Custom)" ID="{053EDD60-38D3-4F83-92AD-83F1B7E67723}" ShortID="388158871" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
-																<PropertyList>
-																	<Property Name="DecayTime" Type="Real32" Value="1.3"/>
-																	<Property Name="Density" Type="Real32" Value="100"/>
-																	<Property Name="ERPattern" Type="int32" Value="22"/>
-																	<Property Name="HFDamping" Type="Real32" Value="3.25"/>
-																	<Property Name="PreDelay" Type="Real32" Value="10"/>
-																</PropertyList>
-															</Effect>
-														</Custom>
 													</Reference>
 												</ReferenceList>
 											</EffectSlot>

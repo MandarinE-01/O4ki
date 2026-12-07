@@ -19,6 +19,7 @@ namespace AK
         static const AkUniqueID PLAY_BROKEN_BONES = 408341197U;
         static const AkUniqueID PLAY_BUTTON = 2099555730U;
         static const AkUniqueID PLAY_DOOR = 2547633870U;
+        static const AkUniqueID PLAY_DROPPLATFORM = 2528074556U;
         static const AkUniqueID PLAY_FLYINGPLATFORM = 2044433186U;
         static const AkUniqueID PLAY_JUMPDOWN = 3882297794U;
         static const AkUniqueID PLAY_JUMPUP = 1733390305U;
@@ -26,6 +27,7 @@ namespace AK
         static const AkUniqueID PLAY_MUSIC_MAINMENU = 1566693136U;
         static const AkUniqueID PLAY_PLATEDOWN = 784930498U;
         static const AkUniqueID PLAY_PLATEUP = 2816759009U;
+        static const AkUniqueID PLAY_SHAKEDROPPLATE = 29931417U;
         static const AkUniqueID PLAY_SIMBIOZ_VOICE = 3429482700U;
         static const AkUniqueID PLAY_SIMBIOZ_VOICE_001 = 2898761016U;
         static const AkUniqueID PLAY_SIMBIOZ_VOICE_002 = 2898761019U;
@@ -49,6 +51,7 @@ namespace AK
         static const AkUniqueID STOP_AMBIENT = 3850878248U;
         static const AkUniqueID STOP_FLYINGPLATFORM = 3871080400U;
         static const AkUniqueID STOP_MUSIC_MAINMENU = 3152554426U;
+        static const AkUniqueID STOP_SHAKEDROPPLATE = 2287044975U;
         static const AkUniqueID STOP_SYMBIOS = 724807852U;
         static const AkUniqueID STOP_WIND = 3173136834U;
     } // namespace EVENTS

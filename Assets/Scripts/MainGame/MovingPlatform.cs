@@ -52,6 +52,8 @@ public class MovingPlatform : MonoBehaviour
     private IEnumerator MoveRoutine(Vector3 target, bool newState)
     {
         _isMoving = true;
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.platformStartMove(gameObject);
 
         Vector3 from = transform.position;
         float t = 0f;
@@ -63,6 +65,9 @@ public class MovingPlatform : MonoBehaviour
             yield return null;
         }
         transform.position = target;
+
+        if (SoundManager.Instance != null)
+            SoundManager.Instance.platformStopMove(gameObject);
 
         _isMove = newState;
         _isMoving = false;
