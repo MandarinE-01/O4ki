@@ -10,11 +10,27 @@ public class SymbiosisKarlikovost : MonoBehaviour, IInteractable
     [SerializeField] private float effectDuration = 10f;
     [SerializeField] private float holdDuration = 3f;
     [SerializeField] private float animationDuration = 0.4f;
+    [SerializeField, Min(0.1f)] private float mushroomEffectDistance = 6f;
 
+    private MushroomProximityAnimation _mushroomAnimation;
     bool completed = false;
     MovementScript _subscribedMovement;
     private GameObject _animationTarget;
     private Vector3 _animationOriginalScale;
+
+    private void Start()
+    {
+        Transform mushroomRoot = animationObject != null ? animationObject.transform : objectFlora;
+        _mushroomAnimation = new MushroomProximityAnimation(
+            mushroomRoot, MushroomProximityAnimation.EffectType.DwarfismPulse,
+            mushroomEffectDistance, 0f);
+    }
+
+    private void Update()
+    {
+        Transform player = MovementScript.Instance != null ? MovementScript.Instance.transform : null;
+        _mushroomAnimation?.Update(player, Time.deltaTime);
+    }
 
     public Transform GetTransform()
     {
@@ -89,6 +105,7 @@ public class SymbiosisKarlikovost : MonoBehaviour, IInteractable
 
     private void OnDestroy()
     {
+        _mushroomAnimation?.Restore();
         Unsubscribe();
     }
 }

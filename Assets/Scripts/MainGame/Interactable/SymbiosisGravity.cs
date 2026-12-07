@@ -14,11 +14,28 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
     [SerializeField] private float holdDuration = 3f; // скок держвать
 
     [SerializeField] private float animationDuration = 0.4f;
+    [SerializeField, Min(0.1f)] private float mushroomEffectDistance = 6f;
+    [SerializeField, Range(0f, 90f)] private float maximumMushroomLeanAngle = 35f;
 
+    private MushroomProximityAnimation _mushroomAnimation;
     bool completed = false;
     private MovementScript _subscribedMovement;
     private GameObject _animationTarget;
     private Vector3 _animationOriginalScale;
+
+    private void Start()
+    {
+        Transform mushroomRoot = animationObject != null ? animationObject.transform : objectFlora;
+        _mushroomAnimation = new MushroomProximityAnimation(
+            mushroomRoot, MushroomProximityAnimation.EffectType.GravityLean,
+            mushroomEffectDistance, maximumMushroomLeanAngle);
+    }
+
+    private void Update()
+    {
+        Transform player = MovementScript.Instance != null ? MovementScript.Instance.transform : null;
+        _mushroomAnimation?.Update(player, Time.deltaTime);
+    }
 
     public Transform GetTransform()
     {
@@ -94,6 +111,7 @@ public class SymbiosisGravity : MonoBehaviour, IInteractable
 
     private void OnDestroy()
     {
+        _mushroomAnimation?.Restore();
         Unsubscribe();
     }
 }

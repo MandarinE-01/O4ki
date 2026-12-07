@@ -9,22 +9,28 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
     [SerializeField] private float speedDuration = 5f;
     [SerializeField] private float duration = 3f;
     [SerializeField] private float animationDuration = 0.4f;
+    [SerializeField, Min(0.1f)] private float mushroomEffectDistance = 6f;
+    [SerializeField, Range(0f, 90f)] private float maximumMushroomShakeAngle = 12f;
+    [SerializeField, Min(0.02f)] private float mushroomShakeInterval = 0.12f;
 
+    private MushroomProximityAnimation _mushroomAnimation;
     bool completed = false; 
     MovementScript _subscribedMovement;
     private GameObject _animationTarget;
     private Vector3 _animationOriginalScale;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
-        
+        Transform mushroomRoot = animationObject != null ? animationObject.transform : objectFlora;
+        _mushroomAnimation = new MushroomProximityAnimation(
+            mushroomRoot, MushroomProximityAnimation.EffectType.SpeedShake,
+            mushroomEffectDistance, maximumMushroomShakeAngle, mushroomShakeInterval);
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+        Transform player = MovementScript.Instance != null ? MovementScript.Instance.transform : null;
+        _mushroomAnimation?.Update(player, Time.deltaTime);
     }
 
     public Transform GetTransform()
@@ -100,6 +106,7 @@ public class SymbiosisSpeed : MonoBehaviour, IInteractable
 
     private void OnDestroy()
     {
+        _mushroomAnimation?.Restore();
         Unsubscribe();
     }
 }
