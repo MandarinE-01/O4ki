@@ -627,7 +627,7 @@ MonoBehaviour:
   m_IsGlobal: 1
   priority: 10
   blendDistance: 0
-  weight: 0
+  weight: 1
   sharedProfile: {fileID: 11400000, guid: 978554d49b474c24a97175398d1b6919, type: 2}
 --- !u!1 &465773954743411511
 GameObject:
