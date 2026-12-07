@@ -5,16 +5,19 @@ public class SettingsManager : MonoBehaviour
     public static SettingsManager Instance;
 
     [Header("Wwise Настройки")]
-    // Твой друг дал этот тип. Сюда мы перетащим RTPC из Wwise Picker
     [SerializeField] private AK.Wwise.RTPC masterVolumeRTPC;
     [SerializeField] private AK.Wwise.RTPC musicVolumeRTPC;
     [SerializeField] private AK.Wwise.RTPC SFXVolumeRTPC;
     [SerializeField] private AK.Wwise.RTPC UIVolumeRTPC;
 
+    // Громкости
     public float MasterVolume { get; private set; }
     public float MusicVolume { get; private set; }
     public float SFXVolume { get; private set; }
     public float UIVolume { get; private set; }
+
+    // НОВОЕ: Чувствительность
+    public float Sensitivity { get; private set; }
 
     private void Awake()
     {
@@ -32,11 +35,15 @@ public class SettingsManager : MonoBehaviour
 
     private void LoadSettings()
     {
-        // Загружаем сохранения. По умолчанию ставим 50 (для Wwise это часто 0-100)
+        // Загружаем громкость
         MasterVolume = PlayerPrefs.GetFloat("MasterVolume", 100f);
         MusicVolume = PlayerPrefs.GetFloat("MusicVolume", 100f);
         SFXVolume = PlayerPrefs.GetFloat("SFXVolume", 100f);
         UIVolume = PlayerPrefs.GetFloat("UIVolume", 100f);
+
+        // Загружаем сенсу (по умолчанию 1)
+        Sensitivity = PlayerPrefs.GetFloat("Sensitivity", 1f);
+
         ApplySettings();
     }
 
@@ -65,9 +72,15 @@ public class SettingsManager : MonoBehaviour
         ApplySettings();
     }
 
+    // НОВОЕ: Сохранение сенсы
+    public void SetSensitivity(float sensitivity)
+    {
+        Sensitivity = sensitivity;
+        PlayerPrefs.SetFloat("Sensitivity", sensitivity);
+    }
+
     private void ApplySettings()
     {
-        // Применяем громкость через Wwise
         if (masterVolumeRTPC != null)
         {
             masterVolumeRTPC.SetGlobalValue(MasterVolume);

@@ -270,7 +270,7 @@ Transform:
   m_GameObject: {fileID: 281706430705420576}
   serializedVersion: 2
   m_LocalRotation: {x: 0.16964866, y: -5.224221e-22, z: 8.993181e-23, w: 0.9855046}
-  m_LocalPosition: {x: 5.3139997, y: -12.257999, z: 14.436001}
+  m_LocalPosition: {x: 0, y: 1.01, z: -1.2399998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1681,6 +1681,7 @@ GameObject:
   - component: {fileID: 5401562838444990907}
   - component: {fileID: 3392676430418828801}
   - component: {fileID: 7488190113054242755}
+  - component: {fileID: 8944365392406931437}
   m_Layer: 0
   m_Name: FreeLook Camera
   m_TagString: Untagged
@@ -1967,6 +1968,18 @@ MonoBehaviour:
     NearLimit: 0.1
     FarLimit: 30
     MaxQualityBoost: 0.2
+--- !u!114 &8944365392406931437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1880546180511062642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b79fa0e3e231a694eb33764f8a57b472, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraSensitivity
 --- !u!1 &2070597031679996498
 GameObject:
   m_ObjectHideFlags: 0
@@ -6248,6 +6261,7 @@ MonoBehaviour:
   MusicVolumeSlider: {fileID: 8024449262043900543}
   SFXVolumeSlider: {fileID: 2891876102163122353}
   UIVolumeSlider: {fileID: 7482601613413839245}
+  SensitivitySlider: {fileID: 0}
 --- !u!1 &4560556371185784904
 GameObject:
   m_ObjectHideFlags: 0
@@ -6925,7 +6939,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -0.31695557, y: 0.58496094}
+  m_AnchoredPosition: {x: -0.31689453, y: 0.58496094}
   m_SizeDelta: {x: 228.28, y: 21.037}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &3424093962249215439
@@ -11205,7 +11219,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 114.5
+  m_fontSize: 74.75
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
