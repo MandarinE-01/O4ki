@@ -1,6 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	1020223172	Play_Wind			\Default Work Unit\Wind\Play_Wind	
-
-Game Parameter	ID	Name			Wwise Object Path	Notes
-	58042747	FallSpeed			\Default Work Unit\FallSpeed	
-
