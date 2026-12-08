@@ -270,7 +270,7 @@ Transform:
   m_GameObject: {fileID: 281706430705420576}
   serializedVersion: 2
   m_LocalRotation: {x: 0.16964866, y: -5.224221e-22, z: 8.993181e-23, w: 0.9855046}
-  m_LocalPosition: {x: 5.3139997, y: -12.257999, z: 14.436001}
+  m_LocalPosition: {x: 0, y: 1.01, z: -1.2399998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -650,7 +650,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.009687501, y: 0}
   m_AnchorMax: {x: 1, y: 0.043788563}
-  m_AnchoredPosition: {x: -20.139, y: 0.30303955}
+  m_AnchoredPosition: {x: -20.138977, y: 0.30303955}
   m_SizeDelta: {x: 20.4, y: -23.057}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &7307246974788350090
@@ -4632,7 +4632,7 @@ MonoBehaviour:
   bloomVolume: {fileID: 2119800423374280319}
   vignetteVolume: {fileID: 1493326901696341643}
   normalFOV: 71
-  speedFOV: 90
+  speedFOV: 97
   fadeDuration: 0.5
 --- !u!1 &3812484461526819952
 GameObject:
@@ -9122,7 +9122,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 84.7
+  m_fontSize: 114.5
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1

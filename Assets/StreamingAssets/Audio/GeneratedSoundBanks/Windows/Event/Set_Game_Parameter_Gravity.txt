@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	662702363	Set_Game_Parameter_Gravity			\Default Work Unit\GameParametrs_Symbiot\Set_Game_Parameter_Gravity	
-

@@ -35,10 +35,10 @@ MonoBehaviour:
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0.64
+    m_Value: 0.53
   smoothness:
     m_OverrideState: 1
-    m_Value: 0.5
+    m_Value: 0.643
   rounded:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0

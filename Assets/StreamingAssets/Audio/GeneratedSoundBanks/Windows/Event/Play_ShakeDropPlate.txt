@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	29931417	Play_ShakeDropPlate			\Default Work Unit\DropPlate\Play_ShakeDropPlate	
-

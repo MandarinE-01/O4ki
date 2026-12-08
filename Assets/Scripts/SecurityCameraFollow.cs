@@ -1,8 +1,11 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class SecurityCameraFollow : MonoBehaviour
 {
+    [SerializeField] private Light pointlight;
+
     [Header("Target")]
     [SerializeField] private string playerTag = "Player";
     [SerializeField] private Vector3 targetOffset = new Vector3(0f, 1.5f, 0f);
@@ -27,6 +30,7 @@ public class SecurityCameraFollow : MonoBehaviour
     private float _sqrMaxDetectionDistance;
     private Coroutine _trackingRoutine;
     private WaitForSeconds _wait;
+    
 
     // Быстрая проверка для внешних систем (например, звук тревоги)
     public bool HasTarget => _target != null;
@@ -44,7 +48,7 @@ public class SecurityCameraFollow : MonoBehaviour
 
     private void Start()
     {
-        // Ищем игрока один раз при старте. Если не нашли — ищем на каждом тике.
+        StartCoroutine(LightRoutine());
         TryFindPlayer();
         StartTracking();
     }
@@ -77,7 +81,6 @@ public class SecurityCameraFollow : MonoBehaviour
 
     private void TryFindPlayer()
     {
-        // FindGameObjectWithTag — дорогая операция, поэтому вызываем редко
         GameObject playerObj = GameObject.FindGameObjectWithTag(playerTag);
         if (playerObj != null)
         {
@@ -90,18 +93,18 @@ public class SecurityCameraFollow : MonoBehaviour
     {
         while (true)
         {
-            yield return _wait;   // спим, пока камера не нужна
+            yield return _wait;
 
-            // Игрок мог быть уничтожен/пересоздан — переискиваем
             if (_target == null)
             {
+                Debug.Log("find " + gameObject.GetEntityId());
                 TryFindPlayer();
                 if (_target == null) continue;
             }
+            Debug.Log("Has " + gameObject.GetEntityId());
 
             Vector3 toPlayer = _target.position + targetOffset - transform.position;
 
-            // Дистанция без sqrt — просто сравнение квадратов
             if (toPlayer.sqrMagnitude > _sqrMaxDetectionDistance)
                 continue;
 
@@ -117,10 +120,18 @@ public class SecurityCameraFollow : MonoBehaviour
         }
     }
 
+    private IEnumerator LightRoutine()
+    {
+        while (true)
+        {
+            yield return new WaitForSeconds(1);
+            pointlight.enabled = !pointlight.enabled;
+        }
+    }
+
+
     private void LateUpdate()
     {
-        // Дешёвая операция: только интерполяция к уже вычисленной цели.
-        // RotateTowards не делает sqrt-ов и тригонометрии — чистая математика кватернионов.
         if (rotationSpeed > 0f)
             transform.rotation = Quaternion.RotateTowards(
                 transform.rotation, _targetRotation, rotationSpeed * Time.deltaTime);

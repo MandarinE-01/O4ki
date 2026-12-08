@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	2583344502	Resume_SFX_Speaker			\Default Work Unit\Resume_SFX_Speaker	
-

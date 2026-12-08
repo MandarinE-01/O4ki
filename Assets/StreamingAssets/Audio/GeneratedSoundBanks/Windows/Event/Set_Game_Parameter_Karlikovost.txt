@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	4180885672	Set_Game_Parameter_Karlikovost			\Default Work Unit\GameParametrs_Symbiot\Set_Game_Parameter_Karlikovost	
-
